@@ -1,0 +1,238 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+<!-- $Id: download.html,v 1.48 2001/08/07 17:34:47 dannybackx Exp $ -->
+<!-- BEGINNING of header -->
+<html>
+
+<head>
+  <META NAME="AUTHOR"      CONTENT="LessTif Core Team <lesstif@lesstif.org>">
+  <META NAME="COPYRIGHT"   CONTENT="LessTif Core Team <lesstif@lesstif.org>">
+  <META NAME="DESCRIPTION" CONTENT="Downloading LessTif">
+  <META NAME="KEYWORDS"    CONTENT="LessTif, Download, Installation, Sources">
+
+    <title>Downloading LessTif</title>
+</head>
+
+<body bgcolor="#ffffff" text="#000000">
+
+<!-- BEGINNING of opening -->
+    <table border=0 width="100%">
+      <tr>
+        <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+        <td>
+
+<H1 ALIGN=CENTER>
+Downloading LessTif
+</H1>
+
+
+If you want to use our ftp server, go to
+<a href="ftp://ftp.hungry.com/pub/hungry/lesstif/">ftp.hungry.com</a>
+(located in San Francisco, CA, USA) or (preferably) use one of our
+<a href="mirrors.html"><STRONG>mirrors</STRONG></a>.
+
+<p>
+Binary releases are available in the
+<a href="ftp://ftp.hungry.com/pub/hungry/lesstif/bindist/">bindist</a>
+directory.
+
+<p>
+Source releases are available in the
+<a href="ftp://ftp.hungry.com/pub/hungry/lesstif/srcdist/">srcdist</a>
+directory.
+
+<p>
+Unless you want to live on the bleeding edge, you should use one
+of the released versions.
+However, the most current source is always available from
+anonymous <A HREF="cvs.html">CVS</A>.
+
+<p>
+<STRONG>
+If you have trouble with a specific release, you may
+wish to see the <a href="known.html">known problems</a> file.
+Also make sure you have read the
+<A HREF="FAQ.html">FAQ</A> as well as the
+<A HREF="INSTALL.html">Installation instructions</A>!
+<BR>
+You should check these files before sending mail to the developers.
+</STRONG>
+
+      </tr>
+    </table><br>
+<!-- END of opening -->
+
+<hr>
+
+
+<H2 ALIGN=CENTER>
+Latest Release
+</H2>
+The <STRONG>latest</STRONG> LessTif release is
+
+<!-- make_release start -->
+<!-- ANYTHING IN THIS BLOCK THAT RESEMBLES [0-9][0-9]*.[0-9][0-9]*.[0-9][0-9]
+     IS REPLACED BY THE CURRENT VERSION.  THE LINE WITH THE DATE IS 
+     TOTALLY REPLACED --> 
+
+<BIG>
+0.93.0
+</BIG>.
+It has been available since August  7, 2001.
+<!-- make_release end -->
+
+<HR>
+
+<H2 ALIGN=CENTER>
+Available Packages
+</H2>
+
+These are the various files that may be available at the ftp sites
+for a given release. 
+Binary distributions are available only - if at all - for a small
+number of platforms:
+Linux, OS/2 and FreeBSD.
+<BR>
+You may however check for additional
+<A HREF="#other_bins">contributed binaries</A>.
+<BR>
+If there's no binary distribution for your system, you can always
+get the source and build yourself!
+
+<p>
+
+<table border=1>
+<tr>
+<th>
+Operating System
+<th>
+Package
+<th>
+Description
+
+<tr>
+<td rowspan=2>
+ Source Code
+ <br>
+  (platform independent)
+
+ <td>
+ lesstif-0.XX.X.tar.gz
+ <td>
+ Tar archive (compressed with GNU Zip)
+ <tr>
+ <td>
+ lesstif-0.XX.X.tar.bz2
+ <td>
+ Tar archive (compressed with
+ <A HREF="http://sources.redhat.com/bzip2/index.html">bzip2</A>)
+
+<tr>
+<td rowspan=6>
+ Red Hat Linux 5.x (glibc2-based Linux on x86)
+
+ <td>
+ lesstif-0.XX.X-linux-glibc2.tar.gz
+ <td>
+ Pre-built binary for all
+ LessTif programs and libraries for glibc2-based x86 linux systems.
+
+<tr>
+ <td>
+ lesstif-0.XX.X-1.i386.rpm
+ <td>
+ RPM for the LessTif dynamic libraries. To run "foreign" binary applications
+ dynamically linked against LessTif, this is all you need.
+
+<tr>
+ <td>
+ lesstif-mwm-0.XX.X-1.i386.rpm
+ <td>
+ RPM for the LessTif clone of the Motif Window Manager.
+ Requires lesstif-0.XX.X-1.i386.rpm.
+ If you don't want to run mwm, you don't need this.
+
+<tr>
+ <td>
+ lesstif-devel-0.XX.X-1.i386.rpm
+ <td>
+ This RPM contains the LessTif header files required to develop
+ Motif-1.2-based applications.
+ Package also contains development documentation in html
+ (LessDox), and mxmkmf for LessTif.
+
+<!--
+<tr>
+ <td>
+ lesstif-static-0.XX.X-1.i386.rpm
+ <td>
+ This RPM contains the LessTif static libraries.
+ In most cases, you don't need this.
+-->
+<tr>
+ <td>
+ lesstif-clients-0.XX.X-1.i386.rpm
+ <td>
+ RPM for the xmbind and uil programs.
+
+<tr>
+ <td>
+ lesstif-0.XX.X-1.src.rpm
+ <td>
+ The source RPM for all of the above binary RPM's.
+
+<tr>
+ <td>
+ Linux (libc5)
+ <td>
+ lesstif-0.XX.X-linux-libc5.tar.gz
+ <td>
+ Pre-built binary for x86 linux systems under libc5.
+
+<tr>
+ <td>
+ FreeBSD
+ <td>
+ lesstif-0.XX.X-freebsd.tar.gz
+ <td>     
+ Pre-built binary for x86 systems running FreeBSD.
+
+<tr>
+ <td>
+ OS/2
+ <td>
+ lesstif-0.XX.X-OS2.zip
+ <td>
+ Pre-built binaries for OS/2 systems running XFree86. 
+	  
+</table>
+
+<HR>
+
+<H2 ALIGN=CENTER>
+Other Binaries
+</H2>
+
+<A NAME="other_bins">Additional contributed binaries</A>
+may be found on the
+<A HREF="http://sourceforge.net/project/showfiles.php?group_id=8596">
+file section</A> of our SF website, e.g. a package for Cygwin.
+
+<BR>
+Also you could download there source and binary releases older than
+the current ones, but why should anybody do that? :-)
+
+<!-- +++++++++++++++++++++ Generic HTML footer +++++++++++++++++++++++++++ -->
+
+<HR>
+<address>                                                                              
+  <a href="http://validator.w3.org/check/referer"><img                                 
+     src="images/vh32.jpg" height=31 width=88                      
+     align=right border=0 alt="Valid HTML 3.2!"></a>                                   
+  <a href="feedback.html">Feedback</a><br>
+  <SMALL>
+  Last modified on $Date: 2001/08/07 17:34:47 $
+ </SMALL>
+</address>
+
+</BODY>
+</HTML>

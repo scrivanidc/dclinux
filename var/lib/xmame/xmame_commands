@@ -1,0 +1,33 @@
+>> Scrivani TEMPLATES <<
+
+alias fb='fbset -depth 16'
+
+alias MAME='xmame.SDL'
+
+alias LS='ls /var/lib/xmame'
+
+alias LSM='ls /var/lib/xmame/MORE'
+
+
+xmame.SDL "Donkey Kong (US)"
+
+xmame.SDL "Asteroids Deluxe (rev 2)"
+
+
+xmame.SDL -listgames | grep -i pacman
+
+xmame.SDL -listgames > listgames_new
+
+xmame.SDL -verifyroms pacman
+
+xmame.SDL -verifyroms
+
+xmame.SDL -rompath /var/lib/xmame/MORE -verifyroms
+
+xmame.SDL -x11mode 1 -geometry 640x480
+-x11mode 0: normal window
+-x11mode 1: fullscreen
+-x11mode 2: DGA
+-x11mode 3: SDL
+
+cat /usr/lib/xmame/xmamerc

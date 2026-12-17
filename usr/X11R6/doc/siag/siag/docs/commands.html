@@ -1,0 +1,592 @@
+<html>
+<head>
+<title>Siag - Menu Commands</title>
+</head>
+<body>
+<h1>Menu Commands</h1>
+<ul>
+	<li><a href="#mnuFileMenu">File Menu Commands</a>
+	<ul>
+		<li><a href="#mnuNew">New</a>
+		<li><a href="#mnuOpen">Open</a>
+		<li><a href="#mnuSave">Save</a>
+		<li><a href="#mnuSaveAs">Save As</a>
+		<li><a href="#mnuPreview">Preview</a>
+		<li><a href="#mnuPrint">Print</a>
+		<li><a href="#mnuLoadExternal">Load External</a>
+		<li><a href="#mnuSaveExternal">Save External</a>
+		<li><a href="#mnuExit">Exit</a>
+	</ul>
+	<li><a href="#mnuEditMenu">Edit Menu Commands</a>
+	<ul>
+		<li><a href="#mnuUndo">Undo</a>
+		<li><a href="#mnuDelete">Delete</a>
+		<li><a href="#mnuInsertLine">Insert Line</a>
+		<li><a href="#mnuRemoveLine">Remove Line</a>
+		<li><a href="#mnuInsertColumn">Insert Column</a>
+		<li><a href="#mnuRemoveColumn">Remove Column</a>
+		<li><a href="#mnuSelectAll">Select All</a>
+		<li><a href="#mnuFind">Find</a>
+		<li><a href="#mnuFindBackward">Find Backward</a>
+		<li><a href="#mnuLabel">Label</a>
+		<li><a href="#mnuSiodExpression">SIOD Expression</a>
+		<li><a href="#mnuCExpression">C Expression</a>
+		<li><a href="#mnuGuileExpression">Guile Expression</a>
+		<li><a href="#mnuTclExpression">Tcl Expression</a>
+		<li><a href="#mnuChangeDefaultInterpreter">Change Default Interpreter</a>
+		<li><a href="#mnuEmbedObject">Embed Object</a>
+		<li><a href="#mnuRemoveObject">Remove Object</a>
+		<li><a href="#mnuOpenObject">Open Object</a>
+		<li><a href="#mnuSaveObject">Save Object</a>
+	</ul>
+	<li><a href="#mnuBlockMenu">Block Menu Commands</a>
+	<ul>
+		<li><a href="#mnuSetMark">Set Mark</a>
+		<li><a href="#mnuSetBlock">Set Block</a>
+		<li><a href="#mnuUnsetBlock">Unset Block</a>
+		<li><a href="#mnuCopyBlock">Copy Block</a>
+		<li><a href="#mnuDeleteBlock">Delete Block</a>
+		<li><a href="#mnuFillBlock">Fill Block</a>
+		<li><a href="#mnuBlockSum">Block Sum</a>
+		<li><a href="#mnuBlockMinimum">Block Minimum</a>
+		<li><a href="#mnuBlockMaximum">Block Maximum</a>
+		<li><a href="#mnuBlockAverage">Block Average</a>
+		<li><a href="#mnuBorders">Borders</a>
+		<li><a href="#mnuGrid">Grid</a>
+		<li><a href="#mnuUnderline">Underline</a>
+		<li><a href="#mnuNone">None</a>
+	</ul>
+	<li><a href="#mnuFormatMenu">Format Menu Commands</a>
+	<ul>
+		<li><a href="#mnuColumnWidth">Column Width</a>
+		<li><a href="#mnuFitWidth">Fit Block Width</a>
+		<li><a href="#mnuRowHeight">Row Height</a>
+		<li><a href="#mnuFitHeight">Fit Block Height</a>
+		<li><a href="#mnuCellFormat">Cell Format</a>
+		<li><a href="#mnuBlockFormat">Block Format</a>
+		<li><a href="#mnuCellStyle">Cell Style</a>
+		<li><a href="#mnuBlockStyle">Block Style</a>
+		<li><a href="#mnuDefineStyle">Define Style</a>
+		<li><a href="#mnuCellColor">Cell Color</a>
+		<li><a href="#mnuBlockColor">Block Color</a>
+	</ul>
+	<li><a href="#mnuDataMenu">Data Menu Commands</a>
+	<ul>
+		<li><a href="#mnuEditRecord">Edit Record</a>
+		<li><a href="#mnuDataEntry">Data Entry</a>
+		<li><a href="#mnuSiagNet">Siag Net</a>
+	</ul>
+	<li><a href="#mnuWindowMenu">Window Menu Commands</a>
+	<ul>
+		<li><a href="#mnuChangeBuffer">Change Buffer</a>
+		<li><a href="#mnuDeleteBuffer">Delete Buffer</a>
+		<li><a href="#mnuSplitWindow">Split Window</a>
+		<li><a href="#mnuRemoveWindow">Remove Window</a>
+		<li><a href="#mnuOneWindow">One Window</a>
+		<li><a href="#mnuChangeWindow">Change Window</a>
+		<li><a href="#mnuProtectCells">Protect Cells</a>
+		<li><a href="#mnuRemoveProtection">Remove Protection</a>
+		<li><a href="#mnuGridLines">Grid Lines</a>
+		<li><a href="#mnuDisableHelptexts">Disable Helptexts</a>
+	</ul>
+	<li><a href="#mnuPlotMenu">Plot Menu Commands</a>
+	<ul>
+		<li><a href="#mnuLines">Lines</a>
+		<li><a href="#mnuPoints">Points</a>
+		<li><a href="#mnuLinespoints">Linespoints</a>
+		<li><a href="#mnuImpulses">Impulses</a>
+		<li><a href="#mnuDots">Dots</a>
+		<li><a href="#mnuSteps">Steps</a>
+		<li><a href="#mnuBoxes">Boxes</a>
+		<li><a href="#mnuSurface">Surface</a>
+		<li><a href="#mnuAdvanced">Advanced</a>
+	</ul>
+	<li><a href="#mnuToolsMenu">Tools Menu Commands</a>
+	<ul>
+		<li><a href="#mnuSiodCommand">SIOD Command</a>
+		<li><a href="#mnuCCommand">C Command</a>
+		<li><a href="#mnuGuileCommand">Guile Command</a>
+		<li><a href="#mnuTclCommand">Tcl Command</a>
+		<li><a href="#mnuTerminal">Terminal</a>
+		<li><a href="#mnuFileManager">File Manager</a>
+		<li><a href="#mnuPatheticWriter">Pathetic Writer</a>
+		<li><a href="#mnuSiag">Siag</a>
+		<li><a href="#mnuEgonAnimator">Egon Animator</a>
+		<li><a href="#mnuWebserver">Webserver</a>
+		<li><a href="#mnuMail">Mail</a>
+		<li><a href="#mnuFileManager2">File Manager</a>
+	</ul>
+	<li><a href="#mnuHelpMenu">Help Menu Commands</a>
+	<ul>
+		<li><a href="#mnuContents">Contents</a>
+		<li><a href="#mnuSearch">Search</a>
+		<li><a href="#mnuCopying">Copying</a>
+		<li><a href="#mnuHelpForHelp">Help for Help</a>
+		<li><a href="#mnuAboutSiag">About Siag</a>
+	</ul>
+</ul>
+<hr>
+<a name="mnuFileMenu">
+<h2>File Menu</h2>
+The File menu contains commands for opening and saving
+documents, as well as starting new instances of Siag
+and exiting running ones.
+<a name="mnuNew">
+<h3>New</h3>
+Opens a new empty Siag window.
+<a name="mnuOpen">
+<h3>Open</h3>
+Asks for a file name and opens the file with that name as a
+Siag document.
+<a name="mnuSave">
+<h3>Save</h3>
+Saves the currently open document
+using the most recently used filename. If no name has been
+given to the document, the name "noname" is used.
+<a name="mnuSaveAs">
+<h3>Save As</h3>
+Asks for a filename and saves the currently open document
+using that filename.
+<a name="mnuPreview">
+<h3>Preview</h3>
+Preview the contents of the current buffer.
+<a name="mnuPrint">
+<h3>Print</h3>
+Prints the current buffer using the <b>lpr</b> command.
+<a name="mnuLoadExternal">
+<h3>Load External</h3>
+Calls an external program to load a document. This can be used to
+load over a network, using a program like httpget. The program
+must print the document on stdout.
+<a name="mnuSaveExternal">
+<h3>Save External</h3>
+Calls an external program to save a document. The program must
+read the document from stdin.
+<a name="mnuExit">
+<h3>Exit</h3>
+Quits from Siag. If there are any changes that have not
+been saved, Siag asks if they should be saved.
+<hr>
+<a name="mnuEditMenu">
+<h2>Edit Menu</h2>
+The Edit menu contains commands for deleting, cutting and
+pasting, as well as for inserting and removing lines
+and columns.
+<a name="mnuUndo">
+<h3>Undo</h3>
+Undoes the latest undoable operation. Not all operations can be
+undone; in particular, operations involving very large ranges of
+cells can require so much space that it is not realistic to store
+the previous state. Also, some commands simply don't implement undo.
+<a name="mnuDelete">
+<h3>Delete</h3>
+Delete the contents of the current cell.
+<a name="mnuInsertLine">
+<h3>Insert Line</h3>
+Insert a line into the document, shifting the rest of the document
+down.
+<a name="mnuRemoveLine">
+<h3>Remove Line</h3>
+Remove one line, shifting the rest of the document up.
+<a name="mnuInsertColumn">
+<h3>Insert Column</h3>
+Insert one column, shifting the rest of the document right.
+<a name="mnuRemoveColumn">
+<h3>Remove Column</h3>
+Remove one column, shifting the rest of the document left.
+<a name="mnuSelectAll">
+<h3>Select All</h3>
+Select every cell in the grid.
+<a name="mnuFind">
+<h3>Find</h3>
+Search the grid for a cell where the text matches a string.
+<a name="mnuFindBackward">
+<h3>Find Backward</h3>
+Like Find, but search backwards.
+<a name="mnuLabel">
+<h3>Label</h3>
+Asks for a label to insert into the current cell.
+<a name="mnuSiodExpression">
+<h3>SIOD Expression</h3>
+Asks for a SIOD expression to insert into the current cell.
+<a name="mnuCExpression">
+<h3>C Expression</h3>
+Asks for a C expression to insert into the current cell.
+<a name="mnuGuileExpression">
+<h3>Guile Expression</h3>
+Asks for a Guile expression to insert into the current cell.
+Requires the optional Guile interpreter.
+<a name="mnuTclExpression">
+<h3>Tcl Expression</h3>
+Asks for a Tcl expression to insert into the current cell.
+Requires the optional Tcl interpreter.
+<a name="mnuChangeDefaultInterpreter">
+<h3>Change Default Interpreter</h3>
+Changes which interpreter should be used when entering expressions
+by pressing '='.
+<a name="mnuEmbedObject">
+<h3>Embed Object</h3>
+Asks for the name of a file in X11 bitmap format to display in the
+current cell.
+<a name="mnuRemoveObject">
+<h3>Remove Object</h3>
+If there is an image displayed in the current cell, it is removed.
+<a name="mnuOpenObject">
+<h3>Open Object</h3>
+If the image file had been created by Siag, Pathetic Writer or
+Egon Animator, it contains information on how to open the original
+document with the original application. Otherwise, the bitmap is
+simply opened with the Bitmap application.
+<a name="mnuSaveObject">
+<h3>Save Object</h3>
+The currently visible grid is saved in X11 bitmap format. Comments
+are added so that an application following the Independent Object
+Architecture can open the original file with the original
+application. Other than those comments, it is a plain bitmap which
+can be loaded into any application that handles such files.
+<hr>
+<a name="mnuBlockMenu">
+<h2>Block Menu</h2>
+The block menu contains commands to manipulate the rectangular
+area of the document which is called the <em>block</em>.
+<a name="mnuSetMark">
+<h3>Set Mark</h3>
+Moves the mark to the current cell.
+<a name="mnuSetBlock">
+<h3>Set Block</h3>
+Sets the block to be the rectangular area between the mark and
+the current cell.
+<a name="mnuUnsetBlock">
+<h3>Unset Block</h3>
+Clears the block from the grid.
+<a name="mnuCopyBlock">
+<h3>Copy Block</h3>
+Copies the contents of the block to the area to the right and
+below the current cell.
+<a name="mnuDeleteBlock">
+<h3>Delete Block</h3>
+Deletes all the cells in the block.
+<a name="mnuFillBlock">
+<h3>Fill Block</h3>
+Fill every cell in the selection with a single value or a pattern
+of values.
+<a name="mnuBlockSum">
+<h3>Block Sum</h3>
+Inserts a formula calculating the sum of the cells in the block
+into the current cell.
+<a name="mnuBlockMinimum">
+<h3>Block Minimum</h3>
+Inserts a formula calculating the smallest value of the cells in the block
+into the current cell.
+<a name="mnuBlockMaximum">
+<h3>Block Maximum</h3>
+Inserts a formula calculating the largest value of the cells in the block
+into the current cell.
+<a name="mnuBlockAverage">
+<h3>Block Average</h3>
+Inserts a formula calculating the average of the cells in the block
+into the current cell.
+<a name="mnuBorders">
+<h3>Borders</h3>
+Puts borders around the block.
+<a name="mnuGrid">
+<h3>Grid</h3>
+Puts borders around every cell in the block.
+<a name="mnuUnderline">
+<h3>Underline</h3>
+Puts borders under the last line of the block.
+<a name="mnuNone">
+<h3>None</h3>
+Removes borders from every cell in the block.
+<hr>
+<a name="mnuFormatMenu">
+<h2>Format Menu</h2>
+The format menu contain commands that control the appearance of the cells,
+on the screen as well
+as on paper.
+<a name="mnuColumnWidth">
+<h3>Column Width</h3>
+Sets the width in pixels of the current column.
+<a name="mnuFitWidth">
+<h3>Fit Block Width</h3>
+Sets the width of every column in the selection to be just wide
+enough for the values that are to be displayed.
+<a name="mnuRowHeight">
+<h3>Row Height</h3>
+Sets the height in pixels of the current row.
+<a name="mnuFitHeight">
+<h3>Fit Block Height</h3>
+Sets the height of every row in the selection to be just
+high enough for the values that are to be displayed.
+<a name="mnuCellFormat">
+<h3>Cell Format</h3>
+Displays a dialog which allows setting a number of options for the current
+cell.
+<ul>
+<li>Font
+	<ul>
+	<li>Courier
+	<li>Helvetica
+	<li>New Century Schoolbook
+	<li>Times
+	</ul>
+<li>Borders
+	<ul>
+	<li>Top
+	<li>Bottom
+	<li>Left
+	<li>Right
+	</ul>
+<li>Size
+	<ul>
+	<li>8
+	<li>10
+	<li>12
+	<li>14
+	<li>18
+	<li>24
+	<li>20
+	<li>30
+	</ul>
+<li>Vertical adjustment
+	<ul>
+	<li>Top
+	<li>Center
+	<li>Bottom
+	</ul>
+<li>Horizontal adjustment
+	<ul>
+	<li>Left
+	<li>Center
+	<li>Right
+	</ul>
+<li>Attributes
+	<ul>
+	<li>Bold
+	<li>Italic
+	</ul>
+</ul>
+<a name="mnuBlockFormat">
+<h3>Block Format</h3>
+Allows setting display options for the entire block.
+<a name="mnuCellStyle">
+<h3>Cell Style</h3>
+Selects how values in a cell are displayed. Available
+styles are:
+<dl>
+<dt><b>Default</b>
+	<dd>Siag tries to guess the right number of decimals
+		to display.
+<dt><b>Invisible</b>
+	<dd>The values are not displayed at all.
+<dt><b>Integer</b>
+	<dd>The values are displayed as integer values.
+<dt><b>Scientific</b>
+	<dd>Values are displayed as floating point numbers.
+<dt><b>Fixed</b>
+	<dd>A predetermined number of decimals are displayed.
+<dt><b>Date</b>
+	<dd>The number is interpreted as seconds since Jan 1, 1970
+		and the result is displayed as a date.
+<dt><b>Time</b>
+	<dd>Like Date, but the time is displayed instead.
+<dt><b>Comma</b>
+	<dd>Groups thousands, millions and so on. Not implemented.
+<dt><b>Percent</b>
+	<dd>Displays the value as a percentage, where 1 is 100%.
+<dt><b>Hex</b>
+	<dd>The value is displayed in hexadecimal.
+<dt><b>Currency</b>
+	<dd>Adds the currency symbol and displays two digits.
+<dt><b>User 1 - 5</b>
+	<dd>Five styles are reserved for the user's own purposes.
+</dl>
+
+<a name="mnuBlockStyle">
+<h3>Block Style</h3>
+Sets the style for all the cells in the selection at once.
+<a name="mnuDefineStyle">
+<h3>Define Style</h3>
+All the styles can be redefined, given a little care and understanding
+of how printf works. Most formats are simply variations of floating
+point, but Integer and Hex are by definition integer and are called
+with integer arguments. Date and Time are really weird and should
+be more flexible.
+<a name="mnuCellColor">
+<h3>Cell Color</h3>
+Selects a colour for the current cell.
+<a name="mnuBlockColor">
+<h3>Block Color</h3>
+Selects a colour for the block.
+<hr>
+<a name="mnuDataMenu">
+<h2>Data Menu</h2>
+Siag has certain features that allow it to be used as a trivial
+data base. There is nothing in the way of transaction tracking,
+access control or any other of the features one would expect in
+a real database. The data is stored as labels, as that is the
+most general type of data in Siag.
+<a name="mnuEditRecord">
+<h3>Edit Record</h3>
+Enter values into a record, where the field names are taken from the
+first line of the block. This way, all a user has to do is to set the
+block where the database is to be, put the cursor on the line where
+he wants to edit a record and select Data - Edit Record.
+<a name="mnuDataEntry">
+<h3>Data Entry</h3>
+This function is useful when entering data into many cells. After
+a record has been edited, the program automatically moves down one
+line and continues with the next.
+<a name="mnuSiagNet">
+<h3>Siag-Net</h3>
+Starts a trivial TCP based data server which listens on port 8080
+and understands the following commands:
+<dl>
+<dt><b>PUT r1 c1 r2 c2</b>
+	<dd>Reads one label per line and puts them into r1c1..r2c2.
+<dt><b>GET r1 c1 r2 c2</b>
+	<dd>Prints one label per line from the range r1c1..r2c2.
+<dt><b>QUIT</b>
+	<dd>Exits the server and returns to Siag.
+</dl>
+Note that once the server is started, Siag no longer responds to
+user input until it recieves a QUIT command.
+<hr>
+<a name="mnuWindowMenu">
+<h2>Window Menu</h2>
+Siag can handle multiple windows and buffers.
+The Window menu contains commands for manipulating buffers and windows.
+<a name="mnuChangeBuffer">
+<h3>Change Buffer</h3>
+Change which buffer is displayed in the current window.
+<a name="mnuDeleteBuffer">
+<h3>Delete Buffer</h3>
+Delete the current buffer.
+<a name="mnuSplitWindow">
+<h3>Split Window</h3>
+Split the current buffer in two.
+<a name="mnuRemoveWindow">
+<h3>Remove Window</h3>
+Remove the current window and give its space to its neighbors.
+<a name="mnuOneWindow">
+<h3>One Window</h3>
+Remove all windows except the current one.
+<a name="mnuChangeWindow">
+<h3>Change Window</h3>
+Make the next window current.
+<a name="mnuProtectCells">
+<h3>Protect Cells</h3>
+Prevents the point from moving into any of the cells above and to
+the left of it. Also makes those lines and columns stay on the
+window so that they are visible even if the grid is scrolled.
+<a name="mnuRemoveProtection">
+<h3>Remove Protection</h3>
+Removes the protection previously set by Window - Protect Cells.
+<a name="mnuGridLines">
+<h3>Grid Lines</h3>
+Toggles visibility of the grid lines on the screen. This does not
+in any way affect the output when the sheet is printed.
+<a name="mnuDisableHelptexts">
+<h3>Disable Helptexts</h3>
+Removes the yellow popup bubbles when the mouse pointer is moved over
+the toolbar buttons. See also the function (helptext-mode N).
+<hr>
+<a name="mnuPlotMenu">
+<h2>Plot Menu</h2>
+The Plot menu contins commands for plotting using Siag and Gnuplot.
+<a name="mnuLines">
+<h3>Lines</h3>
+Plots a graph using lines.
+<a name="mnuPoints">
+<h3>Points</h3>
+Plots a graph using points.
+<a name="mnuLinespoints">
+<h3>Linespoints</h3>
+Plots a graph using lines and points.
+<a name="mnuImpulses">
+<h3>Impulses</h3>
+Plots a graph using impulses.
+<a name="mnuDots">
+<h3>Dots</h3>
+Plots a graph using tiny dots.
+<a name="mnuSteps">
+<h3>Steps</h3>
+Plots a graph using steps.
+<a name="mnuBoxes">
+<h3>Boxes</h3>
+Plots a graph using boxes.
+<a name="mnuSurface">
+<h3>Surface</h3>
+Makes a surface plot using lines.
+<a name="mnuAdvanced">
+<h3>Advanced</h3>
+This is not yet implemented in any useful way.
+<hr>
+<a name="mnuToolsMenu">
+<h2>Tools Menu</h2>
+The Tools menu comtains miscellaneous commands that are either
+experimental or don't fit anywhere else. As a result, this menu
+is more likely to change so that the documentation becomes incorrect.
+<a name="mnuSiodCommand">
+<h3>SIOD Command</h3>
+Enter a command to be executed by the SIOD interpreter.
+<a name="mnuCCommand">
+<h3>C Command</h3>
+Enter a command to be executed by the C interpreter. This currently
+is not operational.
+<a name="mnuGuileCommand">
+<h3>Guile Command</h3>
+Enter a command to be executed by the optional Guile interpreter.
+<a name="mnuTclCommand">
+<h3>Tcl Command</h3>
+Enter a command to be executed by the optional Tcl interpreter.
+<a name="mnuTerminal">
+<h3>Terminal</h3>
+Starts an Xterm window.
+<a name="mnuFileManager">
+<h3>File Manager</h3>
+Starts the Files file manager. Files is DND (drag and drop) compliant,
+so that files can be dragged from Files and dropped on Siag and have
+Siag start with the document loaded.
+<a name="mnuPatheticWriter">
+<h3>Pathetic Writer</h3>
+Starts the Pathetic Writer word processor.
+<a name="mnuEgonAnimator">
+<h3>Egon Animator</h3>
+Starts the Egon Animator animation tool.
+<a name="mnuWebserver">
+<h3>Webserver</h3>
+Starts a simple one-shot web server on port 8080.
+<a name="mnuMail">
+<h3>Mail</h3>
+Mails the current document using SMTP. Requires sendmail running on
+the local host.
+<a name="mnuFileManager2">
+<h3>File Manager</h3>
+A simple demo of Siag as a file manager. Adds a few file management
+commands and displays the contents of the current directory in the grid.
+
+<hr>
+<a name="mnuHelpMenu">
+<h2>Help Menu</h2>
+The Help menu contains commands for displaying online help for Siag.
+<a name="mnuContents">
+<h3>Contents</h3>
+Displays the Siag online documentation.
+<a name="mnuSearch">
+<h3>Search</h3>
+This command does nothing.
+<a name="mnuCopying">
+<h3>Copying</h3>
+Displays the GNU public licence.
+<a name="mnuHelpForHelp">
+<h3>Help for Help</h3>
+Displays help for using the online help.
+<a name="mnuAboutSiag">
+<h3>About Siag</h3>
+Displays the current version string.
+<hr>
+<address>Ulric Eriksson - October 1997 - ulric@edu.stockholm.se</address>
+</body>
+</html>
+

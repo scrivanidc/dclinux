@@ -1,0 +1,169 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+<html>
+
+<!-- $Id: Xbae.html,v 1.21 2001/05/31 17:50:59 dannybackx Exp $ -->
+
+<!-- BEGINNING of header -->
+<head>
+<title>Xbae widget set</title>
+</head>
+<body bgcolor="#ffffff" text="#000000">
+
+<!-- BEGINNING of content -->
+
+<h1 ALIGN=CENTER>
+The Xbae Widget Set
+</h1>
+<P>
+The Xbae widget set is a group of three Motif-based widgets,
+originally part of the <U>B</U>ellcore <U>A</U>pplication <U>E</U>nvironment.
+<I>(Note that Bellcore has changed its name to 'Telcordia Technologies'.)</I>
+<P>
+The original author was Andrew Wason of Bellcore (up to version 3.8).
+Release 4.0 was made by Kevin Brannen,
+maintenance from then until release 4.7 was in the hands of
+Andrew Lister (lister@syd.net.au).
+In the 4.7 release (July 1999), Andrew indicated that he wanted to
+transfer maintainership to someone else.
+As of then, Xbae is part of the LessTif distributions.
+<P>
+The Xbae Matrix widget has its own <A HREF="Xbae/index.html">home page</A>.
+<P>
+The Xbae widget set currently consists of three widgets :
+<ul>
+<li>
+<STRONG>XbaeMatrix</STRONG>
+
+(see
+<A HREF="images/xbae_matrix.png">Screenshot</A>,
+<A HREF="Xbae/index.html">Home Page</A>)
+<P>
+The XbaeMatrix widget displays a grid of cells
+in the same manner as a spreadsheet.  The cell array is scrollable,
+editable, and otherwise reasonably configurable in appearance. Each
+cell usually displays text, but pixmaps can also be displayed (not
+editable). The XbaeMatrix looks to some extent like a grid of
+XmTextField widgets, but is actually implemented with a single
+XmTextField. This means a big performance improvement due to less
+overhead.
+<P>
+<li>
+<STRONG>XbaeCaption</STRONG>
+<P>
+XbaeCaption is a simple Manager widget used to associate an
+XmLabel (caption) with it's single child. The label may be either an
+XmString or Pixmap and can be displayed in any one of twelve positions
+around the perimeter of the child. XbaeCaption's geometry management
+technique is to simply "shrink wrap" it's child and display the
+caption alongside it.  By using XbaeCaption with an XmFrame child,
+groups of related widgets can be labeled similarly to the IBM CUA
+"Group Box", but with more flexibility.  XbaeCaption is also useful
+for associating labels with individual XmText widgets.
+<P>
+<li>
+<STRONG>XbaeInput</STRONG>
+<P>
+XbaeInput is a widget subclassed from XmText widget and allows keystrokes
+to be validated as well as the final string. It is very handy for
+restricting user input.
+</ul>
+
+<H1 ALIGN=CENTER>
+Download
+</H1>
+You can download the Xbae widget set separately from LessTif,
+or as a part of the LessTif distribution.
+LessTif binary distributions usually contain Xbae.
+With the LessTif source distribution,
+you need to make sure to pass the right option (<i>--enable-build-Xbae</i>)
+to <b>configure</b> in order to compile Xbae.
+<P>
+The Xbae widget set sources can be downloaded from
+<A HREF="ftp://ftp.lesstif.org/pub/hungry/lesstif/srcdist/">the source directory</A>
+on ftp.lesstif.org .
+Version 4.9.0 is at
+<A HREF="ftp://ftp.lesstif.org/pub/hungry/lesstif/srcdist/Xbae-4.9.0.tar.gz">
+ftp://ftp.lesstif.org/pub/hungry/lesstif/srcdist/Xbae-4.9.0.tar.gz</A>.
+You can also use one of the <A HREF="mirrors.html">mirror sites</A>.
+
+<H1 ALIGN=CENTER>
+Documentation
+</H1>
+
+The manual pages for the Xbae widgets are in the distributions,
+and from the web server.
+If all goes well, the links below work in both cases.
+<ul>
+<li> <a href="Lessdox/XbaeMatrix.html">XbaeMatrix</a>
+<li> <a href="Lessdox/XbaeCaption.html">XbaeCaption</a>
+<li> <a href="Lessdox/XbaeInput.html">XbaeInput</a>
+</ul>
+<P>
+<small>
+Otherwise here is where they are at www.lesstif.org :
+<a href="http://www.lesstif.org/Lessdox/XbaeMatrix.html">XbaeMatrix</a>,
+<a href="http://www.lesstif.org/Lessdox/XbaeCaption.html">XbaeCaption</a>,
+<a href="http://www.lesstif.org/Lessdox/XbaeInput.html">XbaeInput</a>;
+and this is their spot on sourceforge.net :
+<a href="http://lesstif.sourceforge.net/Lessdox/XbaeMatrix.html">XbaeMatrix</a>,
+<a href="http://lesstif.sourceforge.net/Lessdox/XbaeCaption.html">XbaeCaption</a>,
+<a href="http://lesstif.sourceforge.net/Lessdox/XbaeInput.html">XbaeInput</a>.
+</small>
+<P>
+There's also a 
+<a href="Lessdox/XbaeFAQ.html">FAQ file</a>.
+
+<H1 ALIGN=CENTER>
+Licensing
+</H1>
+
+It is important to note that the Xbae widgets carry a different license
+from LessTif.
+The Xbae license (shown below) is far more liberal than the LGPL.
+<P>
+We believe it is permitted for us to distribute LessTif and include Xbae
+in the distribution.
+We also want to distribute Xbae as a separate source release.
+<P>
+This is the license that Xbae 4.7 shipped with :
+<p>
+<CITE>
+Copyright (c) 1991, 1992 Bell Communications Research, Inc. (Bellcore)
+Copyright (c) 1995-97 Andrew Lister
+<BR>
+All Rights Reserved.
+<BR>
+Permission  to use, copy, modify  and distribute this material for any
+purpose and  without  fee is  hereby granted,  provided that the above
+copyright notices and this permission notice appear in all copies, and
+that the name  of any author  not be used  in advertising or publicity
+pertaining  to  this material   without  the specific,  prior  written
+permission of an  authorized  representative of Bellcore  and  current
+maintainer.
+<BR>
+BELLCORE AND OTHER CONTRIBUTORS MAKE  NO REPRESENTATIONS AND EXTEND NO
+WARRANTIES, EXPRESS   OR  IMPLIED, WITH  RESPECT  TO  THE INFORMATION,
+INCLUDING, BUT    NOT    LIMITED  TO,  THE   IMPLIED   WARRANTIES   OF
+MERCHANTABILITY  AND FITNESS FOR  ANY   PARTICULAR  PURPOSE, AND   THE
+WARRANTY     AGAINST INFRINGEMENT OF    PATENTS  OR OTHER INTELLECTUAL
+PROPERTY RIGHTS. THE  SOFTWARE IS PROVIDED  "AS  IS", AND IN NO  EVENT
+SHALL ANY AUTHOR OR ANY OF THEIR AFFILIATES BE LIABLE FOR ANY DAMAGES,
+INCLUDING ANY  LOST   PROFITS OR  OTHER INCIDENTAL   OR  CONSEQUENTIAL
+DAMAGES RELATING TO THE INFORMATION.
+</CITE>
+
+<!-- ++++++++++++++++++++ Generic HTML footer ++++++++++++++++++++++++++++ -->
+
+<HR>
+<address>                                                                              
+  <a href="http://validator.w3.org/check/referer"><img                                 
+     src="images/vh32.jpg" height=31 width=88                      
+     align=right border=0 alt="Valid HTML 3.2!"></a>                                   
+  <a href="feedback.html">Feedback</a><br>
+  <SMALL>
+  Last modified on $Date: 2001/05/31 17:50:59 $
+ </SMALL>
+</address>
+
+</BODY>
+</HTML>

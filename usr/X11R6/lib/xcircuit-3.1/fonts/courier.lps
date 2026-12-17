@@ -1,0 +1,1825 @@
+%! PostScript set of library objects for XCircuit
+%  Library name is: psfiles/fonts/courier.lps
+%  Version: 2.0
+%
+%
+
+% XCircuitLib library built-in objects
+/nullchar {
+% 0 0 24 32 bbox
+begingate
+0  1.00 0 0 0 32 24 32 24 0 4 polygon
+endgate
+} def
+
+/Crspace {
+% 0 0 24 26 bbox
+begingate
+endgate
+} def
+
+/Crexclam {
+% 10 1 14 22 bbox
+begingate
+241  1.00 12 3 2 0.00 360.00 xcarc
+0  1.00 13 23 12 8 11 23 3 polygon
+endgate
+} def
+
+/Crquote {
+% 9 21 15 7 bbox
+begingate
+0  1.00 16 28 15 21 14 28 3 polygon
+0  1.00 11 28 10 21 9 28 3 polygon
+endgate
+} def
+
+/Crpound {
+% 2 0 22 26 bbox
+begingate
+1  1.00 4 17 21 17 2 polygon
+1  1.00 12 0 19 26 2 polygon
+1  1.00 4 0 11 26 2 polygon
+1  1.00 2 9 19 9 2 polygon
+endgate
+} def
+
+/Crdollar {
+% 5 0 19 30 bbox
+begingate
+1  1.00 5 8 7 6 11 4 15 4 19 6 21 8 21 10 19 12 7 18 5 20 5 22 7 24 11 26 15 26 
+19 24 21 22 16 polygon
+1  1.00 13 0 13 4 2 polygon
+1  1.00 5 9 5 6 2 polygon
+1  1.00 21 25 21 21 2 polygon
+1  1.00 13 26 13 30 2 polygon
+endgate
+} def
+
+/Crpercent {
+% 4 4 20 18 bbox
+begingate
+1  1.00 14 7 3 0.00 360.00 xcarc
+1  1.00 7 19 3 0.00 360.00 xcarc
+1  1.00 4 8 17 18 2 polygon
+endgate
+} def
+
+/Crampersand {
+% 8 0 16 26 bbox
+% hidden
+begingate
+1  1.00 24 0 10 20 10 24 12 26 16 26 18 24 6 polygon
+1  1.00 24 10 22 6 19 1 16 0 13 0 10 2 8 5 8 10 10 13 13 15 10 polygon
+endgate
+} def
+
+/Crapostrophe {
+% 12 20 12 8 bbox
+begingate
+0  1.00 12 20 16 28 14 28 3 polygon
+endgate
+} def
+
+/Crlparen {
+% 14 -4 10 32 bbox
+% hidden
+begingate
+1  1.00 20 -4 16 1 14 7 14 17 16 23 20 28 6 polygon
+endgate
+} def
+
+/Crrparen {
+% 8 -5 16 32 bbox
+begingate
+1  1.00 8 -5 12 0 14 6 14 16 12 22 8 27 6 polygon
+endgate
+} def
+
+/Crasterisk {
+% 8 13 16 7 bbox
+begingate
+1  1.00 12 16 12 20 2 polygon
+1  1.00 12 16 16 18 2 polygon
+1  1.00 12 16 8 18 2 polygon
+1  1.00 12 16 15 13 2 polygon
+1  1.00 12 16 9 13 2 polygon
+endgate
+} def
+
+/Crplus {
+% 4 8 20 16 bbox
+begingate
+1  1.00 12 8 12 24 2 polygon
+1  1.00 4 16 20 16 2 polygon
+endgate
+} def
+
+/Crcomma {
+% 10 -4 14 8 bbox
+begingate
+0  1.00 12 4 10 -4 14 4 3 polygon
+endgate
+} def
+
+/Crminus {
+% 4 16 20 0 bbox
+begingate
+1  1.00 4 16 20 16 2 polygon
+endgate
+} def
+
+/Crperiod {
+% 10 1 14 4 bbox
+begingate
+241  1.00 12 3 2 0.00 360.00 xcarc
+endgate
+} def
+
+/Crslash {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 0 20 26 2 polygon
+endgate
+} def
+
+/Crzero {
+% 6 0 18 26 bbox
+% hidden
+begingate
+1  1.00 12 0 8 4 6 10 6 16 8 22 12 26 18 26 22 22 24 16 24 10 22 4 18 0 12 0 
+13 polygon
+endgate
+} def
+
+/Crone {
+% 8 0 16 26 bbox
+begingate
+1  1.00 8 0 16 0 2 polygon
+1  1.00 12 0 12 26 8 24 3 polygon
+endgate
+} def
+
+/Crtwo {
+% 4 0 20 26 bbox
+begingate
+1  1.00 22 4 22 0 4 0 12 6 20 12 22 16 22 20 20 24 16 26 12 26 8 24 6 22 
+12 polygon
+endgate
+} def
+
+/Crthree {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 4 6 2 10 0 14 0 18 2 20 6 20 10 16 14 14 14 9 polygon
+1  1.00 16 14 20 18 20 20 18 24 14 26 10 26 6 24 6 24 8 polygon
+endgate
+} def
+
+/Crfour {
+% 4 0 20 26 bbox
+begingate
+1  1.00 16 0 16 26 8 16 4 8 20 8 5 polygon
+1  1.00 12 0 20 0 2 polygon
+endgate
+} def
+
+/Crfive {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 2 8 0 14 0 18 2 20 6 20 10 18 14 14 16 10 16 6 14 6 26 20 26 
+12 polygon
+endgate
+} def
+
+/Crsix {
+% 3 0 21 28 bbox
+begingate
+1  1.00 19 28 13 26 9 24 5 20 3 14 3 8 5 2 9 0 15 0 19 2 21 6 21 10 19 14 15 16 
+9 16 5 14 3 8 17 polygon
+endgate
+} def
+
+/Crseven {
+% 6 0 18 26 bbox
+begingate
+1  1.00 10 0 20 26 6 26 6 24 4 polygon
+endgate
+} def
+
+/Creight {
+% 5 0 19 26 bbox
+begingate
+1  1.00 9 0 7 2 5 4 5 8 7 10 17 16 19 18 19 22 15 26 9 26 5 22 5 18 7 16 17 10 
+19 8 19 4 17 2 15 0 9 0 19 polygon
+endgate
+} def
+
+/Crnine {
+% 4 0 20 26 bbox
+begingate
+1  1.00 6 0 10 0 14 2 18 6 20 12 20 18 18 24 14 26 10 26 6 24 4 20 4 16 6 12 
+10 10 14 10 18 12 20 16 17 polygon
+endgate
+} def
+
+/Crcolon {
+% 10 6 14 14 bbox
+begingate
+241  1.00 12 8 2 0.00 360.00 xcarc
+241  1.00 12 18 2 0.00 360.00 xcarc
+endgate
+} def
+
+/Crsemi {
+% 8 -4 16 20 bbox
+begingate
+241  1.00 12 14 2 0.00 360.00 xcarc
+0  1.00 12 2 8 -4 10 2 3 polygon
+endgate
+} def
+
+/Crless {
+% 4 6 20 12 bbox
+begingate
+1  1.00 16 6 4 12 16 18 3 polygon
+endgate
+} def
+
+/Crequal {
+% 4 12 20 6 bbox
+begingate
+1  1.00 4 12 20 12 2 polygon
+1  1.00 4 18 20 18 2 polygon
+endgate
+} def
+
+/Crmore {
+% 6 6 18 12 bbox
+begingate
+1  1.00 6 6 18 12 6 18 3 polygon
+endgate
+} def
+
+/Crquestion {
+% 5 1 19 25 bbox
+begingate
+241  1.00 11 3 2 0.00 360.00 xcarc
+1  1.00 5 20 5 22 9 26 15 26 19 22 19 18 17 14 11 12 11 10 9 polygon
+endgate
+} def
+
+/Crat {
+% 4 0 20 26 bbox
+begingate
+1  1.00 20 6 18 2 14 0 10 0 6 4 4 12 6 22 10 26 14 26 18 24 20 20 20 10 
+12 polygon
+1  1.00 20 12 16 8 12 8 10 10 10 14 12 18 14 20 19 22 8 polygon
+endgate
+} def
+
+/CrV {
+% 2 0 22 26 bbox
+begingate
+1  1.00 4 26 12 0 20 26 3 polygon
+1  1.00 2 26 8 26 2 polygon
+1  1.00 22 26 16 26 2 polygon
+endgate
+} def
+
+/CrA {
+% 4 0 20 26 bbox
+begingate
+1  1.00 10 10 18 10 2 polygon
+1  1.00 14 26 10 26 2 polygon
+1.00 180 26 26 CrV
+endgate
+} def
+
+/CrB {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 26 14 26 19 25 21 22 21 18 17 14 6 14 7 polygon
+1  1.00 4 0 17 0 21 2 23 6 23 8 21 12 17 14 7 polygon
+1  1.00 6 26 6 0 2 polygon
+endgate
+} def
+
+/CrC {
+% 2 0 22 26 bbox
+begingate
+1  1.00 18 0 10 0 4 4 2 10 2 16 4 22 10 26 16 26 22 22 9 polygon
+1  1.00 18 0 22 4 2 polygon
+1  1.00 22 26 22 22 2 polygon
+endgate
+} def
+
+/CrD {
+% 3 0 21 26 bbox
+begingate
+1  1.00 3 0 14 0 20 4 22 10 22 16 20 22 14 26 3 26 8 polygon
+1  1.00 6 26 6 0 2 polygon
+endgate
+} def
+
+/CrF {
+% 4 0 20 26 bbox
+begingate
+1  1.00 6 0 6 26 2 polygon
+1  1.00 6 14 14 14 2 polygon
+1  1.00 14 17 14 11 2 polygon
+1  1.00 4 26 20 26 20 22 3 polygon
+1  1.00 4 0 10 0 2 polygon
+endgate
+} def
+
+/CrE {
+% 4 0 20 26 bbox
+begingate
+1  1.00 20 4 20 0 10 0 3 polygon
+1.00 0 0 0 CrF
+endgate
+} def
+
+/CrG {
+% 2 0 22 26 bbox
+begingate
+1  1.00 14 0 8 0 4 4 2 10 2 16 4 22 8 26 14 26 20 22 9 polygon
+1  1.00 14 0 18 2 20 4 3 polygon
+1  1.00 20 26 20 22 2 polygon
+1  1.00 20 12 20 2 2 polygon
+1  1.00 22 12 14 12 2 polygon
+endgate
+} def
+
+/CrH {
+% 4 0 20 26 bbox
+begingate
+1  1.00 6 0 6 26 2 polygon
+1  1.00 20 0 20 26 2 polygon
+1  1.00 6 14 20 14 2 polygon
+1  1.00 4 26 10 26 2 polygon
+1  1.00 16 26 22 26 2 polygon
+1  1.00 4 0 10 0 2 polygon
+1  1.00 16 0 22 0 2 polygon
+endgate
+} def
+
+/CrI {
+% 6 0 18 26 bbox
+begingate
+1  1.00 6 0 20 0 2 polygon
+1  1.00 13 0 13 26 2 polygon
+1  1.00 6 26 19 26 2 polygon
+endgate
+} def
+
+/CrJ {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 4 6 2 10 0 12 0 16 2 18 6 18 26 7 polygon
+1  1.00 4 8 4 4 2 polygon
+1  1.00 10 26 22 26 2 polygon
+endgate
+} def
+
+/CrK {
+% 4 0 20 26 bbox
+begingate
+1  1.00 6 0 6 26 2 polygon
+1  1.00 20 26 6 10 2 polygon
+1  1.00 4 0 10 0 2 polygon
+1  1.00 4 26 10 26 2 polygon
+1  1.00 22 26 16 26 2 polygon
+1  1.00 10 14 12 12 18 2 20 0 22 0 5 polygon
+endgate
+} def
+
+/CrL {
+% 4 0 20 26 bbox
+begingate
+1  1.00 8 26 8 0 2 polygon
+1  1.00 4 26 12 26 2 polygon
+1  1.00 4 0 20 0 20 6 3 polygon
+endgate
+} def
+
+/CrM {
+% 2 0 22 26 bbox
+begingate
+1  1.00 4 0 6 26 12 8 18 26 20 0 5 polygon
+1  1.00 2 0 8 0 2 polygon
+1  1.00 16 0 22 0 2 polygon
+1  1.00 2 26 6 26 2 polygon
+1  1.00 18 26 22 26 2 polygon
+endgate
+} def
+
+/CrN {
+% 2 0 22 26 bbox
+begingate
+1  1.00 4 0 4 26 20 0 20 26 4 polygon
+1  1.00 2 0 8 0 2 polygon
+1  1.00 22 26 16 26 2 polygon
+1  1.00 4 26 2 26 2 polygon
+endgate
+} def
+
+/CrO {
+% 2 0 22 26 bbox
+begingate
+1  1.00 15 0 9 0 4 4 2 10 2 16 4 22 9 26 15 26 20 22 22 16 22 10 20 4 15 0 
+13 polygon
+endgate
+} def
+
+/CrP {
+% 4 0 20 26 bbox
+begingate
+1  1.00 8 0 8 26 2 polygon
+1  1.00 4 0 12 0 2 polygon
+1  1.00 8 12 17 12 21 14 23 17 23 20 21 24 17 26 4 26 8 polygon
+endgate
+} def
+
+/CrQ {
+% 3 -2 21 28 bbox
+begingate
+1.00 0 0 0 CrO
+1  1.00 8 -2 12 0 14 0 18 -2 20 -2 22 0 6 polygon
+endgate
+} def
+
+/CrR {
+% 2 0 22 26 bbox
+begingate
+1.00 0 -2 0 CrP
+1  1.00 14 12 16 10 20 0 22 0 4 polygon
+endgate
+} def
+
+/CrS {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 4 6 2 10 0 16 0 20 2 22 6 22 8 18 12 6 14 4 18 4 20 6 24 10 26 14 26 
+18 24 20 22 16 polygon
+1  1.00 20 26 20 22 2 polygon
+1  1.00 4 4 4 0 2 polygon
+endgate
+} def
+
+/CrT {
+% 2 0 22 26 bbox
+begingate
+1  1.00 12 0 12 26 2 polygon
+1  1.00 2 20 2 26 22 26 22 20 4 polygon
+1  1.00 8 0 16 0 2 polygon
+endgate
+} def
+
+/CrU {
+% 2 0 22 26 bbox
+begingate
+1  1.00 4 26 4 7 5 4 7 1 10 0 14 0 17 1 19 4 20 7 20 26 10 polygon
+1  1.00 2 26 8 26 2 polygon
+1  1.00 22 26 16 26 2 polygon
+endgate
+} def
+
+/CrW {
+% 3 0 21 26 bbox
+begingate
+1  1.00 5 26 8 0 13 18 18 0 21 26 5 polygon
+1  1.00 17 26 23 26 2 polygon
+1  1.00 3 26 9 26 2 polygon
+endgate
+} def
+
+/CrX {
+% 3 0 21 26 bbox
+begingate
+1  1.00 5 0 21 26 2 polygon
+1  1.00 5 26 21 0 2 polygon
+1  1.00 3 0 9 0 2 polygon
+1  1.00 23 0 17 0 2 polygon
+1  1.00 23 26 17 26 2 polygon
+1  1.00 3 26 9 26 2 polygon
+endgate
+} def
+
+/CrY {
+% 3 0 21 26 bbox
+begingate
+1  1.00 5 26 13 12 13 0 3 polygon
+1  1.00 21 26 13 12 2 polygon
+1  1.00 3 26 9 26 2 polygon
+1  1.00 23 26 17 26 2 polygon
+1  1.00 9 0 17 0 2 polygon
+endgate
+} def
+
+/CrZ {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 20 4 26 20 26 4 0 20 0 20 6 6 polygon
+endgate
+} def
+
+/Crlbracket {
+% 12 -2 12 30 bbox
+begingate
+1  1.00 18 -2 12 -2 12 28 18 28 4 polygon
+endgate
+} def
+
+/Crbackslash {
+% 4 0 20 26 bbox
+begingate
+1  1.00 20 0 4 26 2 polygon
+endgate
+} def
+
+/Crrbracket {
+% 10 -2 14 30 bbox
+begingate
+1  1.00 10 -2 16 -2 16 28 10 28 4 polygon
+endgate
+} def
+
+/Crcaret {
+% 7 24 17 6 bbox
+begingate
+1  1.00 7 24 12 30 17 24 3 polygon
+endgate
+} def
+
+/Crunderscore {
+% 2 0 22 0 bbox
+begingate
+1  1.00 2 0 22 0 2 polygon
+endgate
+} def
+
+/Cra {
+% 3 0 21 18 bbox
+begingate
+1  1.00 21 0 17 0 17 14 13 18 7 18 5 16 6 polygon
+1  1.00 17 2 13 0 7 0 3 2 3 8 7 10 13 10 17 8 8 polygon
+endgate
+} def
+
+/Crb {
+% 2 0 22 26 bbox
+begingate
+1  1.00 6 0 6 26 2 polygon
+1  1.00 6 2 10 0 16 0 20 2 22 6 22 12 20 16 16 18 10 18 6 14 10 polygon
+1  1.00 2 26 6 26 2 polygon
+1  1.00 6 0 2 0 2 polygon
+endgate
+} def
+
+/Crc {
+% 2 0 22 18 bbox
+begingate
+1  1.00 18 2 14 0 8 0 4 2 2 6 2 12 4 16 8 18 14 18 18 14 10 polygon
+1  1.00 18 18 18 14 2 polygon
+endgate
+} def
+
+/Crd {
+% 2 0 22 26 bbox
+begingate
+1  1.00 18 2 14 0 8 0 4 2 2 6 2 12 4 16 8 18 14 18 18 14 10 polygon
+1  1.00 18 0 18 26 2 polygon
+1  1.00 18 0 22 0 2 polygon
+1  1.00 18 26 14 26 2 polygon
+endgate
+} def
+
+/Cre {
+% 4 0 20 18 bbox
+begingate
+1  1.00 20 4 18 2 14 0 10 0 6 2 4 6 4 12 6 16 10 18 14 18 18 16 20 12 20 10 
+4 10 14 polygon
+endgate
+} def
+
+/Crf {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 0 18 0 2 polygon
+1  1.00 8 0 8 24 11 26 16 26 20 24 5 polygon
+1  1.00 4 16 18 16 2 polygon
+endgate
+} def
+
+/Crg {
+% 3 -7 21 25 bbox
+begingate
+1  1.00 19 4 15 0 9 0 5 2 3 6 3 12 5 16 9 18 15 18 19 14 10 polygon
+1  1.00 8 -6 11 -7 15 -7 19 -3 19 18 5 polygon
+1  1.00 19 18 23 18 2 polygon
+endgate
+} def
+
+/Crh {
+% 2 0 22 26 bbox
+begingate
+1  1.00 6 0 6 26 2 polygon
+1  1.00 6 14 10 18 16 18 20 14 20 0 5 polygon
+1  1.00 22 0 16 0 2 polygon
+1  1.00 2 26 6 26 2 polygon
+1  1.00 2 0 8 0 2 polygon
+endgate
+} def
+
+/Cri {
+% 6 0 18 24 bbox
+begingate
+1  1.00 6 0 18 0 2 polygon
+1  1.00 12 24 12 23 2 polygon
+1  1.00 12 0 12 18 8 18 3 polygon
+endgate
+} def
+
+/Crj {
+% 8 -6 14 30 bbox
+begingate
+1  1.00 8 -6 11 -6 15 -4 16 0 16 16 8 16 6 polygon
+1  1.00 16 24 16 23 2 polygon
+endgate
+} def
+
+/Crk {
+% 2 0 22 26 bbox
+begingate
+1  1.00 6 8 18 18 2 polygon
+1  1.00 20 0 10 10 2 polygon
+1  1.00 2 0 6 0 6 26 2 26 4 polygon
+1  1.00 14 18 20 18 2 polygon
+1  1.00 16 0 22 0 2 polygon
+endgate
+} def
+
+/Crl {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 0 18 0 2 polygon
+1  1.00 12 0 12 26 6 26 3 polygon
+endgate
+} def
+
+/Crm {
+% 2 0 22 18 bbox
+begingate
+1  1.00 2 0 6 0 2 polygon
+1  1.00 4 16 6 18 10 18 12 16 12 0 14 0 6 polygon
+1  1.00 12 16 14 18 17 18 20 15 20 0 22 0 6 polygon
+1  1.00 2 18 4 18 4 0 3 polygon
+endgate
+} def
+
+/Crn {
+% 4 0 20 18 bbox
+begingate
+1  1.00 6 0 6 18 2 polygon
+1  1.00 6 16 10 18 14 18 18 14 18 0 5 polygon
+1  1.00 4 18 6 18 2 polygon
+1  1.00 4 0 8 0 2 polygon
+1  1.00 16 0 20 0 2 polygon
+endgate
+} def
+
+/Cro {
+% 4 0 20 18 bbox
+begingate
+1  1.00 10 0 6 2 4 6 4 12 6 16 10 18 14 18 18 16 20 12 20 6 18 2 14 0 10 0 
+13 polygon
+endgate
+} def
+
+/Crp {
+% 4 -6 20 24 bbox
+begingate
+1  1.00 6 2 10 0 14 0 18 2 20 6 20 12 18 16 14 18 10 18 6 16 10 polygon
+1  1.00 6 18 6 -6 2 polygon
+1  1.00 6 18 4 18 2 polygon
+1  1.00 4 -6 10 -6 2 polygon
+endgate
+} def
+
+/Crq {
+% 4 -6 20 24 bbox
+begingate
+1.00 -1 24 0 Crp
+endgate
+} def
+
+/Crr {
+% 3 0 21 18 bbox
+begingate
+1  1.00 4 0 16 0 2 polygon
+1  1.00 8 0 8 18 3 18 3 polygon
+1  1.00 8 14 14 18 18 18 3 polygon
+1  1.00 18 18 20 16 2 polygon
+endgate
+} def
+
+/Crs {
+% 6 0 18 18 bbox
+begingate
+1  1.00 6 4 10 0 16 0 20 2 20 6 18 8 8 10 6 12 6 16 10 18 16 18 20 14 
+12 polygon
+1  1.00 20 18 20 14 2 polygon
+1  1.00 6 4 6 0 2 polygon
+endgate
+} def
+
+/Crt {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 18 20 18 2 polygon
+1  1.00 10 26 10 2 13 0 16 0 22 3 5 polygon
+endgate
+} def
+
+/Cru {
+% 4 0 20 18 bbox
+begingate
+1  1.00 20 0 20 0 20 18 16 18 4 polygon
+1  1.00 4 18 6 18 6 4 10 0 16 0 20 2 6 polygon
+endgate
+} def
+
+/Crv {
+% 2 0 22 18 bbox
+begingate
+1  1.00 4 18 12 0 20 18 3 polygon
+1  1.00 2 18 8 18 2 polygon
+1  1.00 16 18 22 18 2 polygon
+endgate
+} def
+
+/Crw {
+% 2 0 22 16 bbox
+begingate
+1  1.00 4 18 8 0 12 12 16 0 20 18 5 polygon
+1  1.00 2 18 8 18 2 polygon
+1  1.00 16 18 22 18 2 polygon
+endgate
+} def
+
+/Crx {
+% 4 0 20 18 bbox
+begingate
+1  1.00 6 0 20 18 2 polygon
+1  1.00 6 18 20 0 2 polygon
+1  1.00 4 18 10 18 2 polygon
+1  1.00 16 18 22 18 2 polygon
+1  1.00 4 0 10 0 2 polygon
+1  1.00 16 0 22 0 2 polygon
+endgate
+} def
+
+/Cry {
+% 2 -6 22 24 bbox
+begingate
+1  1.00 4 18 12 2 2 polygon
+1  1.00 20 18 8 -6 2 polygon
+1  1.00 2 18 8 18 2 polygon
+1  1.00 16 18 22 18 2 polygon
+1  1.00 4 -6 12 -6 2 polygon
+endgate
+} def
+
+/Crz {
+% 4 0 20 18 bbox
+begingate
+1  1.00 4 14 4 18 20 18 4 0 20 0 20 4 6 polygon
+endgate
+} def
+
+/Crlbrace {
+% 6 -4 18 32 bbox
+begingate
+1  1.00 14 -4 12 -4 10 -2 10 10 6 12 10 14 10 26 12 28 14 28 9 polygon
+endgate
+} def
+
+/Crvbar {
+% 12 -2 12 30 bbox
+begingate
+1  1.00 12 -2 12 28 2 polygon
+endgate
+} def
+
+/Crrbrace {
+% 8 -4 16 32 bbox
+begingate
+1  1.00 8 -4 10 -4 12 -2 12 10 16 12 12 14 12 26 10 28 8 28 9 polygon
+endgate
+} def
+
+/Crtilde {
+% 6 14 18 2 bbox
+begingate
+1  1.00 6 14 8 16 10 16 14 14 16 14 18 16 6 polygon
+endgate
+} def
+
+/Crupexclam {
+% 10 1 14 22 bbox
+begingate
+1.00 -181 0 24 Crexclam
+endgate
+} def
+
+/Crcent {
+% 4 -6 20 30 bbox
+begingate
+1  1.00 12 18 12 24 2 polygon
+1  1.00 12 0 12 -6 2 polygon
+1.00 0 2 0 Crc
+endgate
+} def
+
+/Crlb {
+% 4 0 20 26 bbox
+begingate
+1  1.00 20 2 18 0 16 0 10 2 8 2 5 polygon
+1  1.00 6 14 18 14 2 polygon
+1  1.00 4 0 8 2 10 6 10 12 8 18 8 22 12 26 16 26 20 24 9 polygon
+endgate
+} def
+
+/Craslash {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 0 18 26 2 polygon
+endgate
+} def
+
+/Cryen {
+% 3 0 21 26 bbox
+begingate
+1  1.00 5 17 10 17 2 polygon
+1  1.00 5 12 21 12 2 polygon
+1  1.00 16 17 21 17 2 polygon
+1.00 0 0 0 CrY
+endgate
+} def
+
+/Critf {
+% 0 -6 24 32 bbox
+begingate
+1  1.00 6 18 16 18 2 polygon
+1  1.00 0 -4 2 -6 6 -6 8 -4 12 24 14 26 18 26 20 24 8 polygon
+endgate
+} def
+
+/Crsy1 {
+% 4 -6 20 32 bbox
+begingate
+1  1.00 18 0 20 2 20 6 8 16 6 20 8 24 12 26 18 26 18 22 9 polygon
+1  1.00 6 20 4 18 4 14 16 4 18 0 16 -4 12 -6 6 -6 6 -2 9 polygon
+endgate
+} def
+
+/Crsy2 {
+% 2 2 22 16 bbox
+begingate
+1  1.00 10 10 6 0.00 360.00 xcarc
+1  1.00 2 18 5 15 2 polygon
+1  1.00 18 18 15 15 2 polygon
+1  1.00 18 2 15 5 2 polygon
+1  1.00 2 2 5 5 2 polygon
+endgate
+} def
+
+/Crapos2 {
+% 10 24 14 8 bbox
+begingate
+0  1.00 12 32 11 24 10 32 3 polygon
+endgate
+} def
+
+/Crlqt {
+% 6 24 18 8 bbox
+begingate
+1.00 180 22 52 Crapostrophe
+1.00 180 28 52 Crapostrophe
+endgate
+} def
+
+/Crlgqt {
+% 4 4 20 14 bbox
+begingate
+1  1.00 10 4 4 11 10 18 3 polygon
+1  1.00 16 4 10 11 16 18 3 polygon
+endgate
+} def
+
+/Crlsang {
+% 8 4 16 14 bbox
+begingate
+1  1.00 14 4 8 11 14 18 3 polygon
+endgate
+} def
+
+/Crrsang {
+% 10 4 14 14 bbox
+begingate
+1  1.00 10 4 16 11 10 18 3 polygon
+endgate
+} def
+
+/Crfi {
+% 2 0 22 26 bbox
+begingate
+1  1.00 6 0 6 24 8 26 12 26 4 polygon
+1  1.00 13 18 16 18 16 0 3 polygon
+1  1.00 16 22 16 23 2 polygon
+1  1.00 10 18 2 18 2 polygon
+1  1.00 2 0 10 0 2 polygon
+1  1.00 12 0 20 0 2 polygon
+endgate
+} def
+
+/Crfl {
+% 4 0 20 26 bbox
+begingate
+1  1.00 8 0 8 24 10 26 18 26 4 polygon
+1  1.00 18 26 18 0 2 polygon
+1  1.00 4 18 12 18 2 polygon
+1  1.00 4 0 12 0 2 polygon
+1  1.00 14 0 22 0 2 polygon
+endgate
+} def
+
+/Crdag {
+% 6 2 18 22 bbox
+begingate
+1  1.00 12 2 12 24 2 polygon
+1  1.00 6 18 18 18 2 polygon
+endgate
+} def
+
+/Crddag {
+% 6 0 18 24 bbox
+begingate
+1  1.00 12 0 12 24 2 polygon
+1  1.00 6 18 18 18 2 polygon
+1  1.00 6 6 18 6 2 polygon
+endgate
+} def
+
+/Crdot {
+% 10 22 14 4 bbox
+begingate
+241  1.00 12 24 2 0.00 360.00 xcarc
+endgate
+} def
+
+/Crpara {
+% 5 2 19 24 bbox
+begingate
+1  1.00 13 2 13 26 2 polygon
+1  1.00 17 2 17 26 2 polygon
+1  1.00 20 26 12 26 2 polygon
+240  1.00 12 19 7 90.00 270.00 xcarc
+endgate
+} def
+
+/Crbullet {
+% 10 15 14 4 bbox
+begingate
+1.00 0 0 -7 Crdot
+endgate
+} def
+
+/Crcomma2 {
+% 10 -6 14 8 bbox
+begingate
+1.00 0 0 -2 Crcomma
+endgate
+} def
+
+/Crrqt2 {
+% 7 -7 17 8 bbox
+begingate
+1.00 180 23 25 Crlqt
+endgate
+} def
+
+/Crrqt {
+% 6 22 18 8 bbox
+begingate
+1.00 180 22 54 Crlqt
+endgate
+} def
+
+/Crrgqt {
+% 8 6 16 14 bbox
+begingate
+1.00 -1 24 2 Crlgqt
+endgate
+} def
+
+/Crdots {
+% 2 1 22 4 bbox
+begingate
+1.00 0 -8 0 Crperiod
+1.00 0 0 0 Crperiod
+1.00 0 8 0 Crperiod
+endgate
+} def
+
+/Crperzer {
+% 3 4 21 18 bbox
+begingate
+1.00 0 -1 0 Crpercent
+1  1.00 22 7 3 0.00 360.00 xcarc
+endgate
+} def
+
+/Cruqest {
+% 6 3 18 25 bbox
+begingate
+1.00 180 25 29 Crquestion
+endgate
+} def
+
+/Crgrave {
+% 9 28 13 4 bbox
+begingate
+0  1.00 9 32 19 28 9 30 3 polygon
+endgate
+} def
+
+/Cracute {
+% 6 28 18 4 bbox
+begingate
+1.00 -1 25 0 Crgrave
+endgate
+} def
+
+/Crhat {
+% 8 28 16 4 bbox
+begingate
+1  1.00 8 28 12 32 16 28 3 polygon
+endgate
+} def
+
+/Crtilchar {
+% 6 29 18 2 bbox
+begingate
+1.00 0 0 15 Crtilde
+endgate
+} def
+
+/Crbar {
+% 8 31 16 0 bbox
+begingate
+1  1.00 8 31 16 31 2 polygon
+endgate
+} def
+
+/Cruu {
+% 6 29 18 3 bbox
+begingate
+1  1.00 6 32 7 30 9 29 13 29 15 30 16 32 6 polygon
+endgate
+} def
+
+/Crumlaut {
+% 7 29 19 2 bbox
+begingate
+1  1.00 8 30 1 0.00 360.00 xcarc
+1  1.00 15 30 1 0.00 360.00 xcarc
+endgate
+} def
+
+/Crcirc {
+% 9 25 15 6 bbox
+begingate
+1  1.00 12 28 3 0.00 360.00 xcarc
+endgate
+} def
+
+/Crcedilla {
+% 10 -6 14 6 bbox
+begingate
+1  1.00 12 0 10 -2 14 -4 12 -6 4 polygon
+endgate
+} def
+
+/Cruml2 {
+% 5 26 19 6 bbox
+begingate
+0  1.00 11 32 5 26 9 32 3 polygon
+0  1.00 17 32 11 26 15 32 3 polygon
+endgate
+} def
+
+/Crced2 {
+% 8 -4 16 4 bbox
+begingate
+1  1.00 12 0 8 -2 10 -4 12 -3 4 polygon
+endgate
+} def
+
+/Crvee {
+% 7 28 17 4 bbox
+begingate
+1  1.00 7 32 11 28 15 32 3 polygon
+endgate
+} def
+
+/CrOslash {
+% 1 0 23 26 bbox
+begingate
+1  1.00 1 0 21 26 2 polygon
+1.00 0 0 0 CrO
+endgate
+} def
+
+/Crosl {
+% 4 0 20 18 bbox
+begingate
+1  1.00 5 0 20 17 2 polygon
+1.00 0 0 0 Cro
+endgate
+} def
+
+/Crsset {
+% 4 0 20 26 bbox
+begingate
+1  1.00 14 16 19 14 22 10 22 4 18 0 14 0 11 1 7 polygon
+1  1.00 4 0 8 0 8 20 10 24 13 26 17 26 20 24 20 20 18 17 14 16 12 16 11 polygon
+endgate
+} def
+
+/CrAgrave {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrA
+1.00 0 -2 2 Crgrave
+endgate
+} def
+
+/CrAacute {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrA
+1.00 0 2 2 Cracute
+endgate
+} def
+
+/CrAcircum {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrA
+1.00 0 2 2 Crhat
+endgate
+} def
+
+/CrAtilde {
+% 4 0 20 31 bbox
+begingate
+1.00 0 0 0 CrA
+1.00 0 2 0 Crtilchar
+endgate
+} def
+
+/CrAdier {
+% 4 0 20 33 bbox
+begingate
+1.00 0 0 0 CrA
+1.00 0 2 2 Crumlaut
+endgate
+} def
+
+/CrAring {
+% 4 0 20 35 bbox
+begingate
+1.00 0 0 0 CrA
+1.00 0 2 4 Crcirc
+endgate
+} def
+
+/CrEgrave {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrE
+1.00 0 -2 2 Crgrave
+endgate
+} def
+
+/CrEacute {
+% 0 0 24 28 bbox
+begingate
+1.00 0 0 0 CrE
+1.00 0 0 2 Cracute
+endgate
+} def
+
+/CrEcircum {
+% 0 0 24 28 bbox
+begingate
+1.00 0 0 0 CrE
+1.00 0 0 2 Crhat
+endgate
+} def
+
+/CrEdier {
+% 6 0 18 31 bbox
+begingate
+1.00 0 0 0 CrE
+1.00 0 0 0 Crumlaut
+endgate
+} def
+
+/CrCcedil {
+% 0 0 24 26 bbox
+begingate
+1.00 0 0 0 CrC
+1.00 0 3 0 Crcedilla
+endgate
+} def
+
+/CrIgrave {
+% 6 0 18 33 bbox
+begingate
+1.00 0 0 0 CrI
+1.00 0 -2 1 Crgrave
+endgate
+} def
+
+/CrIacute {
+% 10 0 14 33 bbox
+begingate
+1.00 0 0 0 CrI
+1.00 0 1 1 Cracute
+endgate
+} def
+
+/CrIcircum {
+% 10 0 14 34 bbox
+begingate
+1.00 0 0 0 CrI
+1.00 0 0 2 Crhat
+endgate
+} def
+
+/CrIdier {
+% 10 0 14 32 bbox
+begingate
+1.00 0 0 0 CrI
+1.00 0 1 1 Crumlaut
+endgate
+} def
+
+/CrOtilde {
+% 2 0 22 31 bbox
+begingate
+1.00 0 0 0 CrO
+1.00 0 0 0 Crtilchar
+endgate
+} def
+
+/CrUgrave {
+% 2 0 22 34 bbox
+begingate
+1.00 0 0 0 CrU
+1.00 0 -2 2 Crgrave
+endgate
+} def
+
+/CrUacute {
+% 2 0 22 34 bbox
+begingate
+1.00 0 0 0 CrU
+1.00 0 2 2 Cracute
+endgate
+} def
+
+/CrUcircum {
+% 2 0 22 34 bbox
+begingate
+1.00 0 0 0 CrU
+1.00 0 0 2 Crhat
+endgate
+} def
+
+/CrUdier {
+% 2 0 22 33 bbox
+begingate
+1.00 0 0 0 CrU
+1.00 0 0 2 Crumlaut
+endgate
+} def
+
+/CrOgrave {
+% 2 0 22 34 bbox
+begingate
+1.00 0 0 0 CrO
+1.00 0 -2 2 Crgrave
+endgate
+} def
+
+/CrOacute {
+% 2 0 22 34 bbox
+begingate
+1.00 0 0 0 CrO
+1.00 0 0 2 Cracute
+endgate
+} def
+
+/CrOcircum {
+% 2 0 22 34 bbox
+begingate
+1.00 0 0 0 CrO
+1.00 0 0 2 Crhat
+endgate
+} def
+
+/CrOdier {
+% 2 0 22 33 bbox
+begingate
+1.00 0 0 0 CrO
+1.00 0 0 2 Crumlaut
+endgate
+} def
+
+/CrNtilde {
+% 2 0 22 31 bbox
+begingate
+1.00 0 0 0 CrN
+1.00 0 0 0 Crtilchar
+endgate
+} def
+
+/CrAE {
+% 4 0 20 26 bbox
+begingate
+1  1.00 16 26 6 0 2 polygon
+1  1.00 16 10 10 10 2 polygon
+1  1.00 16 26 16 0 2 polygon
+1  1.00 12 26 24 26 24 22 3 polygon
+1  1.00 13 0 24 0 24 6 3 polygon
+1  1.00 16 13 22 13 2 polygon
+1  1.00 22 16 22 10 2 polygon
+1  1.00 4 0 9 0 2 polygon
+endgate
+} def
+
+/CrEth {
+% 3 0 21 26 bbox
+begingate
+1.00 0 0 0 CrD
+1  1.00 11 13 3 13 2 polygon
+endgate
+} def
+
+/CrYacute {
+% 3 0 21 34 bbox
+begingate
+1.00 0 0 0 CrY
+1.00 0 2 2 Cracute
+endgate
+} def
+
+/Cragrave {
+% 3 0 21 25 bbox
+begingate
+1.00 0 0 0 Cra
+1.00 0 -3 -7 Crgrave
+endgate
+} def
+
+/Craacute {
+% 3 0 21 25 bbox
+begingate
+1.00 0 0 0 Cra
+1.00 0 0 -7 Cracute
+endgate
+} def
+
+/Cracircum {
+% 3 0 21 25 bbox
+begingate
+1.00 0 0 0 Cra
+1.00 0 -1 -7 Crhat
+endgate
+} def
+
+/Cratilde {
+% 3 0 21 23 bbox
+begingate
+1.00 0 0 0 Cra
+1.00 0 -2 -8 Crtilchar
+endgate
+} def
+
+/Cradier {
+% 3 0 21 24 bbox
+begingate
+1.00 0 0 0 Cra
+1.00 0 -1 -7 Crumlaut
+endgate
+} def
+
+/Craring {
+% 3 0 21 29 bbox
+begingate
+1.00 0 0 0 Cra
+1.00 0 0 -2 Crcirc
+endgate
+} def
+
+/Crntilde {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Crn
+1.00 0 -1 -7 Crtilchar
+endgate
+} def
+
+/Cregrave {
+% 4 0 20 25 bbox
+begingate
+1.00 0 0 0 Cre
+1.00 0 -2 -7 Crgrave
+endgate
+} def
+
+/Creacute {
+% 4 0 20 25 bbox
+begingate
+1.00 0 0 0 Cre
+1.00 0 1 -7 Cracute
+endgate
+} def
+
+/Crecircum {
+% 4 0 20 25 bbox
+begingate
+1.00 0 0 0 Cre
+1.00 0 0 -7 Crhat
+endgate
+} def
+
+/Credier {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Cre
+1.00 0 1 -7 Crumlaut
+endgate
+} def
+
+/Crae {
+% 3 0 21 17 bbox
+begingate
+1  1.00 12 2 9 0 6 0 3 2 3 6 6 9 12 9 7 polygon
+1  1.00 4 15 6 17 10 17 12 15 4 polygon
+1  1.00 12 13 12 5 13 2 15 0 18 0 21 2 6 polygon
+1  1.00 12 13 13 16 15 17 18 17 20 16 21 13 21 9 12 9 8 polygon
+endgate
+} def
+
+/Crigrave {
+% 5 0 19 26 bbox
+begingate
+1.00 0 -4 -6 Crgrave
+1  1.00 6 0 20 0 2 polygon
+1  1.00 8 18 13 18 13 0 3 polygon
+endgate
+} def
+
+/Criacute {
+% 6 0 18 26 bbox
+begingate
+1.00 0 0 -6 Cracute
+1  1.00 6 0 18 0 2 polygon
+1  1.00 8 18 12 18 12 0 3 polygon
+endgate
+} def
+
+/Cricircum {
+% 6 0 18 26 bbox
+begingate
+1.00 0 -2 -6 Crhat
+1  1.00 6 0 18 0 2 polygon
+1  1.00 8 18 12 18 12 0 3 polygon
+endgate
+} def
+
+/Cridier {
+% 4 0 20 25 bbox
+begingate
+1.00 0 -2 -6 Crumlaut
+1  1.00 6 18 10 18 10 0 3 polygon
+1  1.00 4 0 16 0 2 polygon
+endgate
+} def
+
+/Crydier {
+% 2 -6 22 31 bbox
+begingate
+1.00 0 0 0 Cry
+1.00 0 0 -6 Crumlaut
+endgate
+} def
+
+/Cryacute {
+% 2 -6 22 31 bbox
+begingate
+1.00 0 0 0 Cry
+1.00 0 0 -7 Cracute
+endgate
+} def
+
+/Crograve {
+% 4 0 20 25 bbox
+begingate
+1.00 0 0 0 Cro
+1.00 0 -2 -7 Crgrave
+endgate
+} def
+
+/Croacute {
+% 4 0 20 25 bbox
+begingate
+1.00 0 0 0 Cro
+1.00 0 0 -7 Cracute
+endgate
+} def
+
+/Crocircum {
+% 4 0 20 26 bbox
+begingate
+1.00 0 0 0 Cro
+1.00 0 0 -6 Crhat
+endgate
+} def
+
+/Crotilde {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Cro
+1.00 0 0 -7 Crtilchar
+endgate
+} def
+
+/Crodier {
+% 4 0 20 25 bbox
+begingate
+1.00 0 0 0 Cro
+1.00 0 0 -6 Crumlaut
+endgate
+} def
+
+/Creth {
+% 4 0 20 26 bbox
+begingate
+1.00 0 0 0 Cro
+1  1.00 18 16 12 24 6 26 3 polygon
+1  1.00 14 26 8 22 2 polygon
+endgate
+} def
+
+/Crugrave {
+% 4 0 20 26 bbox
+begingate
+1.00 0 0 0 Cru
+1.00 0 -2 -6 Crgrave
+endgate
+} def
+
+/Cruacute {
+% 4 0 20 26 bbox
+begingate
+1.00 0 0 0 Cru
+1.00 0 0 -6 Cracute
+endgate
+} def
+
+/Crucircum {
+% 4 0 20 26 bbox
+begingate
+1.00 0 0 0 Cru
+1.00 0 0 -6 Crhat
+endgate
+} def
+
+/Crudier {
+% 4 0 20 25 bbox
+begingate
+1.00 0 0 0 Cru
+1.00 0 0 -6 Crumlaut
+endgate
+} def
+
+/Crccedil {
+% 4 -6 20 24 bbox
+begingate
+1.00 0 2 0 Crcedilla
+1.00 0 2 0 Crc
+endgate
+} def
+
+/Crordfem {
+% 5 20 19 10 bbox
+begingate
+0.60 0 4 20 Cra
+endgate
+} def
+
+/CrLslash {
+% 6 0 18 26 bbox
+begingate
+1.00 0 4 0 CrL
+1  1.00 18 19 6 11 2 polygon
+endgate
+} def
+
+/Crordmasc {
+% 4 18 20 9 bbox
+begingate
+0.60 0 2 18 Cro
+endgate
+} def
+
+/Crlslash {
+% 10 0 14 26 bbox
+begingate
+1.00 0 6 0 Crl
+1  1.00 21 16 15 12 2 polygon
+endgate
+} def
+
+/CrOE {
+% 4 0 20 26 bbox
+begingate
+1  1.00 24 0 14 0 14 26 24 26 4 polygon
+1  1.00 20 14 14 14 2 polygon
+1  1.00 14 26 10 26 6 22 4 16 4 10 6 4 10 0 14 0 8 polygon
+1  1.00 20 18 20 10 2 polygon
+1  1.00 24 6 24 0 2 polygon
+1  1.00 24 20 24 26 2 polygon
+endgate
+} def
+
+/Croe {
+% 3 0 21 18 bbox
+begingate
+1  1.00 24 4 23 2 21 0 17 0 15 2 14 6 14 12 15 16 17 18 21 18 23 16 24 12 24 10 
+14 10 14 polygon
+1  1.00 14 12 13 16 11 18 7 18 5 16 3 12 3 6 5 2 7 0 11 0 13 2 14 6 12 polygon
+endgate
+} def
+
+/Cremdash {
+% 2 10 22 0 bbox
+begingate
+1  1.00 2 10 22 10 2 polygon
+endgate
+} def
+
+/Crpm {
+% 4 10 20 17 bbox
+begingate
+1.00 0 0 3 Crplus
+1.00 0 0 -6 Crminus
+endgate
+} def
+
+/Cronesup {
+% 8 18 16 15 bbox
+begingate
+0.60 0 4 18 Crone
+endgate
+} def
+
+/Crtwosup {
+% 4 18 20 15 bbox
+begingate
+0.60 0 2 18 Crtwo
+endgate
+} def
+
+/Crthreesup {
+% 4 18 20 15 bbox
+begingate
+0.60 0 2 18 Crthree
+endgate
+} def
+
+/Crquarter {
+% 4 0 20 27 bbox
+begingate
+0.60 0 10 0 Crfour
+0.60 0 0 12 Crone
+1  1.00 4 0 20 24 2 polygon
+endgate
+} def
+
+/Crhalf {
+% 2 0 22 27 bbox
+begingate
+0.60 0 -2 12 Crone
+0.60 0 10 0 Crtwo
+1  1.00 2 0 18 24 2 polygon
+endgate
+} def
+
+/Crthreeq {
+% 2 0 22 27 bbox
+begingate
+0.60 0 0 12 Crthree
+0.60 0 10 0 Crfour
+1  1.00 5 0 21 24 2 polygon
+endgate
+} def
+
+/Crcopy {
+% 2 4 22 20 bbox
+begingate
+0.50 0 5 7 CrC
+1  1.00 12 14 10 0.00 360.00 xcarc
+endgate
+} def
+
+/Crregis {
+% 4 4 20 20 bbox
+begingate
+0.48 0 8 8 CrR
+1  1.00 14 14 10 0.00 360.00 xcarc
+endgate
+} def
+
+/Crmu {
+% 4 -8 20 26 bbox
+begingate
+1.00 0 0 0 Cru
+1  1.00 6 -8 6 4 2 polygon
+endgate
+} def
+
+/Crlognot {
+% 3 8 21 8 bbox
+begingate
+1  1.00 3 16 19 16 19 8 3 polygon
+endgate
+} def
+
+/Crtimes {
+% 5 6 19 12 bbox
+begingate
+1  1.00 5 6 17 18 2 polygon
+1  1.00 5 18 17 6 2 polygon
+endgate
+} def
+
+/Crdivide {
+% 5 4 19 16 bbox
+begingate
+1  1.00 5 12 21 12 2 polygon
+1.00 0 1 15 Crperiod
+1.00 0 1 3 Crperiod
+endgate
+} def
+
+/Crthorn {
+% 2 -6 22 30 bbox
+begingate
+1.00 0 -2 0 Crp
+1  1.00 4 16 4 24 2 24 3 polygon
+endgate
+} def
+
+/CrThorn {
+% 3 0 21 26 bbox
+begingate
+1  1.00 6 7 14 7 18 9 19 13 18 17 14 19 6 19 7 polygon
+1  1.00 3 0 10 0 2 polygon
+1  1.00 6 0 6 26 2 polygon
+1  1.00 3 26 10 26 2 polygon
+endgate
+} def
+
+/Cronesmall {
+% 9 4 15 19 bbox
+begingate
+0.75 0 3 4 Crone
+endgate
+} def
+
+/Crdash {
+% 8 12 16 0 bbox
+begingate
+1  1.00 8 12 16 12 2 polygon
+endgate
+} def
+
+% EndLib

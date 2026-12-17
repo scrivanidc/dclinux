@@ -1,0 +1,134 @@
+Yudit Unicode Editor FAQ
+========================
+Version: 2.0
+Autor: Thomas Wohlfarth <thomas.wohlfart@usa.net>
+Datum: Wittgendorf, den 18.Januar 2001
+
+F1: Wie kann ich diese Seite wieder sehen?
+A1: Schreiben Sie 'help' unten in die Kommandozeile und
+	bestätigen Sie mit der Eingabetaste (Return). Auf ähnliche 
+	Weise können Sie eine Testseite darstellen: 
+	Schreiben Sie einfach 'test' in die Kommandozeile
+
+F2: Wo finde ich die aktuelle Version?
+A2: Im Internet unter http://www.yudit.org/
+
+F3: Ich habe auf [Speichern] gedrückt - nichts passiert. Warum?
+A3: Yudit hat eine Kommandozeile.
+	Überprüfen Sie die Richtigkeit und drücken Sie die 
+	Eingabetaste.
+
+F4: Was bedeutet dieses [Zeilenumbruch] auf der rechten Seite, 
+	welches meist "Unix" anzeigt?
+A4: Die Zeilenendzeichen sind:
+	UNIX='\n'   - Unix Zeilenumbruch
+	DOS='\r\n'  - DOS Zeilenumbruch
+	MAC='\r'    - MAC Zeilenumbruch
+	LS = U+2028 - Unicode Zeilentrenner
+	PS = U+2029 - Unicode Absatztrenner
+	In Yudit können Sie diese Vermischen - Sie können so Dateien
+	schaffen welche UNIX und DOS Zeilen enthalten, jedoch sollte
+	man dies vermeiden.
+
+F5: Wie erhalte ich eine Liste der vorhandenen Kodierungen für 
+	die -e Option?
+A5: Schreiben Sie in ein Konsolenfenster `man uniconv' oder 
+	`uniconv -h'. 
+
+F6: Wie kann ich meine Tastatur-Eingabedatei hinzufügen?
+A6: Die Datei könnte schon sich schon in /usr/share/yudit/data
+	befinden. In diesem Fall müssen Sie den Dateinamen in
+	/usr/share/yudit/config/yudit.properties hinzufügen.
+	
+	Falls nicht, müssen Sie die Quelle der kmap-Datei in das 
+	Binärformat umwandeln:
+
+	mytool -type kmap -kmap Mein.kmap -rkmap Mein.kmap -write Mein.my
+
+	Dann kopieren Sie  Mein.my nach ~/.yudit/data:
+
+	cp Mein.my ~/.yudit/data
+
+	Bitte senden Sie mir Ihre kmap-Datei (Quelle) um Sie in die nächste
+	Version aufzunehmen.
+	Mehr Informationen (bisher englisch) über kmap-Dateien erhalten 
+	Sie in /usr/share/yudit/doc/keymap-format.txt lesen (englisch)
+	Beachten Sie, daß kmap-Dateien auch zur Konvertierung von Texten
+	und als Font-Tabellen verwendet werden können.
+
+F7: Wie Kann ich Meldungen in meiner Sprache erhalten?
+A7: Besorgen Sie sich die Quelldateien (source) und lesen Sie 
+	README.TXT (englisch). Bitte senden Sie uns Ihre Übersetzungen,
+	damit sie hinzugefügt werden können.
+
+F8: Wie kann ich einen TrueType-Font hinzufügen?
+A8: Setzen Sie eine symbolische Verknüpfung (Link) nach 
+	/usr/share/yudit/fonts oder kopieren Sie den Font dorthin.
+ 	Fügen Sie den Namen der Font-Datei zu "editor.fonts.TrueType" 
+	in der Datei /usr/share/yudit/config/yudit.properties
+	oder Ihren ~/.yudit/fonts und ~/.yudit/yudit.properties dazu.
+
+F9: Wird es eine Windowsversion geben?
+A9: Yudit hat ein abstraktes Verfahren um Fenster darzustellen. 
+	Das ermöglicht es, Yudit sehr schnell zu portieren. Für jemanden,
+	der sich mit c++ und Windows auskennt, müßte es in einer Woche 
+	geschafft sein.
+	Das ganze Paket kann man mit Visual Studio übersetzen, die meisten 
+	Kommandos funktionieren in der Kommandozeile. Die Oberfläche geht
+	nicht, da keine Fensterfunktionen implementiert wurden. Dies ist 
+	auch nicht geplant, doch wird jeder zugesandte Code gern
+	veröffentlicht.
+ 
+F10: Wie gut ist Yudit als Unicode-Editor?
+A10: Es wurde versucht den Unicode-Standard zu implementieren, wenn
+	es sinvoll erschien.
+	Es gibt einige Besonderheiten, bitte lesen Sie (englisch)
+	/usr/share/yudit/doc/Yudit.bidi.txt 
+	zur Rechts-Links-Unterstützung. 
+	Die Unterstützung für zusammengesetzte Zeichen kann leicht 
+	hinzugefügt werden (simple/STextData.cpp), aber die Idee finden
+	wir nicht so gut, so werden nur Patches hinzugefügt - falls 
+	wir welche erhalten.
+
+F11: Ich habe drei Dateien in der Kommandozeile angegeben, jedoch 
+	kann ich nur eine sehen.
+A11: Die Eingabe merkt sich die anderen (history buffer). Wenn Sie 
+	in die Kommandozeile wechseln, können Sie mit <Pfeil-hoch> 
+	(oder <Strg>+k) oder <Pfeil-runter> (oder <Strg>-j) zwischen den
+	Dateien wechseln
+
+F12: Welche Tastenkürzel (hot-keys) gibt es?
+A12: Die meisten können Sie sehen - die gelben Kontexthilfen zeigen
+	sie unterstrichen.
+	Der Editor besitzt augenblicklich folgende Zuordnungen der Kürzel.
+
+	Esc - schaltet zwischen Schreib- und Kommandomodus um
+	Pos1 - Sprung zur ersten Position im Dokument
+	<Strg>+
+	b - Seite hoch
+	f - Seite runter
+	k - hoch
+	n,j - runter
+	h - links
+	j - rechts
+	m - ganze Zeile löschen
+	x - auswahl löschen bzw. aussschneiden
+	v - letzte Auswahl einfügen
+
+	Wird beim Bewegen des Schreibcursors <Alt> niedergehalten, wird der
+	Text ausgewählt. Ein Doppelklick mit der Maus wählt das darunter
+	liegende Wort, ein dreifacher Klick die gesamte Zeile.
+
+F13: Wie kann ich den Inhalt einer binären Keymap-Datei lesen?
+A13: Sie können eine Quelldatei folgendermaßen erstellen:
+	mytool -my /usr/share/yudit/data/GreekBible.my \
+	-convert mys -write GreekBible.mys
+
+F14: Wie kann ich schnell ein einzelnes Unicode-Zeichen eingeben?
+A14: Wechseln Sie die Eingabemethode auf [Unicode], und geben Sie den 
+	Code in der Form uxxxx oder Uxxxxxxxx ein - x ist hexadezimal.
+
+F15: Wie kann ich ersetzen?
+A15: In der Kommandozeile geben Sie ein:
+	replace alter_Text neuer_Text
+	drücken Sie <Return> für jede gewünschte Stelle.

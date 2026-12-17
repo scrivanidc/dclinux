@@ -1,0 +1,41 @@
+% XCircuit Font encoding (XFE) file
+name:     Times-RomanISO5
+% file:     times_roman.lps
+file:     times_romaniso5.lps
+family:   Times-Roman
+weight:   normal
+shape:    normal
+type:     PostScript
+encoding: ISOLatin5
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+TRspace TRexclam TRquote TRpound TRdollar TRpercent TRampersand TRapostrophe 
+TRlparen TRrparen TRasterisk TRplus TRcomma TRminus TRperiod TRslash TRzero 
+TRone TRtwo TRthree TRfour TRfive TRsix TRseven TReight TRnine TRcolon TRsemi 
+TRless TRequal TRmore TRquestion TRat TRA TRB TRC TRD TRE TRF TRG TRH TRI TRJ 
+TRK TRL TRM TRN TRO TRP TRQ TRR TRS TRT TRU TRV TRW TRX TRY TRZ TRlbracket 
+TRbackslash TRrbracket TRcaret TRunderscore TRapostrophe TRa TRb TRc TRd TRe 
+TRf TRg TRh TRi TRj TRk TRl TRm TRn TRo TRp TRq TRr TRs TRt TRu TRv TRw TRx 
+TRy TRz TRlbrace TRvbar TRrbrace TRtilde nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar TRonesmall TRgrave TRacute
+TRhat TRtilde TRbar TRuu TRdot TRumlaut nullchar TRcirc TRcedilla nullchar
+TRuml2 TRced2 TRvee TRspace
+TRupexclam TRcent TRlb TRsy2 TRyen TRvbar TRsy1 TRumlaut TRcopy
+TRordfem TRlgqt TRlognot TRdash TRregis TRbar TRcirc TRpm TRtwosup
+TRthreesup TRacute TRmu TRpara TRdot TRcedilla TRonesup TRordmasc
+TRrgqt TRquarter TRhalf TRthreeq TRuqest
+TRAgrave TRAacute TRAcircum TRAtilde TRAdier TRAring TRAE TRCcedil
+TREgrave TREacute TREcircum TREdier TRIgrave TRIacute TRIcircum TRIdier
+TRGuu TRNtilde TROgrave TROacute TROcircum TROtilde TROdier TRtimes
+TROslash TRUgrave TRUacute TRUcircum TRUdier TRIdot TRScedil TRsset
+TRagrave TRaacute TRacircum TRatilde TRadier TRaring TRae TRccedil
+TRegrave TReacute TRecircum TRedier TRigrave TRiacute TRicircum TRidier
+TRguu TRntilde TRograve TRoacute TRocircum TRotilde TRodier TRdivide
+TRosl TRugrave TRuacute TRucircum TRudier TRdotlessi TRscedil TRydier
+
+derived:   Times-BoldISO5       bold     normal     PostScript
+derived:   Times-ItalicISO5     normal   italic     PostScript
+derived:   Times-BoldItalicISO5 bold     italic     PostScript

@@ -1,0 +1,55 @@
+%! PostScript set of library objects for XCircuit
+%  Library name is: helveticaiso5
+%  Version: 2.0
+%
+%
+
+% XCircuitLib library built-in objects
+/HvGuu {
+% 4 0 26 34 bbox
+begingate
+1.00 0 0 0 HvG
+1.00 0 4 2 Hvuu
+endgate
+} def
+
+/HvIdot {
+% 4 0 7 37 bbox
+begingate
+1.00 0 0 0 HvI
+1.00 0 -4 12 Hvdot
+endgate
+} def
+
+/HvScedil {
+% 4 -6 22 32 bbox
+begingate
+1.00 0 0 0 HvS
+1.00 0 4 0 Hvcedilla
+endgate
+} def
+
+/Hvscedil {
+% 4 -6 16 22 bbox
+begingate
+1.00 0 0 0 Hvs
+1.00 0 4 0 Hvcedilla
+endgate
+} def
+
+/Hvguu {
+% 4 -6 16 30 bbox
+begingate
+1.00 0 0 0 Hvg
+1.00 0 2 -8 Hvuu
+endgate
+} def
+
+/Hvdotlessi {
+% 6 0 4 16 bbox
+begingate
+1  1.00 6 0 6 16 2 polygon
+endgate
+} def
+
+% EndLib

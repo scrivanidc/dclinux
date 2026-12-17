@@ -1,0 +1,41 @@
+% XCircuit Font encoding (XFE) file
+name:     HelveticaISO2
+% file:     helvetica.lps
+file:	  helveticaiso2.lps
+family:	  Helvetica
+weight:	  normal
+shape:    normal
+type:     PostScript
+encoding: ISOLatin2
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+Hvspace Hvexclam Hvquote Hvpound Hvdollar Hvpercent Hvampersand Hvapostrophe 
+Hvlparen Hvrparen Hvasterisk Hvplus Hvcomma Hvminus Hvperiod Hvslash Hvzero 
+Hvone Hvtwo Hvthree Hvfour Hvfive Hvsix Hvseven Hveight Hvnine Hvcolon Hvsemi 
+Hvless Hvequal Hvmore Hvquestion Hvat HvA HvB HvC HvD HvE HvF HvG HvH HvI HvJ 
+HvK HvL HvM HvN HvO HvP HvQ HvR HvS HvT HvU HvV HvW HvX HvY HvZ Hvlbracket 
+Hvbackslash Hvrbracket Hvcaret Hvunderscore Hvapostrophe Hva Hvb Hvc Hvd Hve 
+Hvf Hvg Hvh Hvi Hvj Hvk Hvl Hvm Hvn Hvo Hvp Hvq Hvr Hvs Hvt Hvu Hvv Hvw Hvx 
+Hvy Hvz Hvlbrace Hvvbar Hvrbrace Hvtilde nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar
+HvAogonek Hvuu HvLslash Hvsy2 HvLcaron HvSacute Hvsy1
+Hvumlaut HvScaron HvScedil HvTcaron HvZacute Hvdash HvZcaron HvZdot Hvcirc
+Hvaogonek Hvced2 Hvlslash Hvacute Hvlcaron Hvsacute Hvvee Hvcedilla
+Hvscaron Hvscedil Hvtcaron Hvzacute Hvuml2 Hvzcaron Hvzdot
+HvRacute HvAacute HvAcircum HvAbreve HvAdier HvLacute HvCacute HvCcedil
+HvCcaron HvEacute HvEogonek HvEdier HvEcaron HvIacute HvIcircum HvDcaron
+HvEth HvNacute HvNcaron HvOacute HvOcircum HvOuml2 HvOdier Hvtimes
+HvRcaron HvUcirc HvUacute HvUuml2 HvUdier HvYacute HvTcedil Hvsset
+Hvracute Hvaacute Hvacircum Hvabreve Hvadier Hvlacute Hvcacute Hvccedil
+Hvecaron Hveacute Hveogonek Hvedier Hvecaron Hviacute Hvicircum Hvdcaron
+Hvdbar Hvnacute Hvncaron Hvoacute Hvocircum Hvouml2 Hvodier Hvdivide
+Hvrcaron Hvucirc Hvuacute Hvuuml2 Hvudier Hvyacute Hvtogonek Hvdotacc
+
+derived:   Helvetica-BoldISO2        bold     normal     PostScript
+derived:   Helvetica-ObliqueISO2     normal   italic     PostScript
+derived:   Helvetica-BoldObliqueISO2 bold     italic     PostScript

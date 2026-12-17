@@ -1,0 +1,1833 @@
+%! PostScript set of library objects for XCircuit
+%  Library name is: psfiles/fonts/times_roman.lps
+%  Version: 2.0
+%
+%
+
+% XCircuitLib library built-in objects
+/nullchar {
+% 0 0 24 32 bbox
+begingate
+0  1.00 0 0 0 32 24 32 24 0 4 polygon
+endgate
+} def
+
+/TRspace {
+% 0 0 14 26 bbox
+begingate
+endgate
+} def
+
+/TRexclam {
+% 5 1 6 24 bbox
+begingate
+1  1.00 6 2 1 0.00 360.00 xcarc
+1  1.00 6 6 7 24 6 25 5 24 6 6 5 polygon
+endgate
+} def
+
+/TRquote {
+% 6 23 9 7 bbox
+begingate
+0  1.00 8 30 8 28 8 23 7 28 6 30 5 polygon
+0  1.00 13 30 13 28 13 23 12 28 11 30 5 polygon
+endgate
+} def
+
+/TRpound {
+% 5 0 18 26 bbox
+begingate
+1  1.00 5 18 21 18 2 polygon
+1  1.00 15 0 19 26 2 polygon
+1  1.00 7 0 11 26 2 polygon
+1  1.00 5 7 21 7 2 polygon
+endgate
+} def
+
+/TRdollar {
+% 0 0 19 26 bbox
+begingate
+1  1.00 8 0 8 26 2 polygon
+1  1.00 0 8 0 5 5 2 10 2 14 4 16 6 16 8 14 10 2 16 0 18 0 20 2 22 6 24 11 24 
+16 21 16 18 16 polygon
+endgate
+} def
+
+/TRpercent {
+% 4 0 22 26 bbox
+begingate
+1  1.00 18 0 16 2 16 6 18 8 20 8 22 6 22 2 20 0 18 0 9 polygon
+1  1.00 6 0 20 26 2 polygon
+1  1.00 6 18 4 20 4 24 6 26 8 26 10 24 10 20 8 18 6 18 9 polygon
+endgate
+} def
+
+/TRampersand {
+% 0 0 22 26 bbox
+begingate
+1  1.00 9 7 3 19 3 24 5 26 9 26 11 24 12 21 10 18 5 15 1 12 0 8 0 4 4 0 8 0 
+12 3 14 6 16 10 17 polygon
+1  1.00 9 7 14 0 16 0 18 2 4 polygon
+1  1.00 13 10 18 10 2 polygon
+endgate
+} def
+
+/TRapostrophe {
+% 6 24 8 8 bbox
+begingate
+241  1.00 9 28 7 28 6 30 7 32 9 32 10 30 9 28 7 polygon
+1  1.00 7 24 9 26 10 30 3 polygon
+endgate
+} def
+
+/TRlparen {
+% 4 -5 7 32 bbox
+begingate
+1  1.00 10 -5 6 0 4 6 4 16 6 22 10 27 6 polygon
+endgate
+} def
+
+/TRrparen {
+% 4 -5 8 32 bbox
+begingate
+1  1.00 4 -5 8 0 10 6 10 16 8 22 4 27 6 polygon
+endgate
+} def
+
+/TRasterisk {
+% 4 12 14 12 bbox
+begingate
+1  1.00 8 12 8 20 2 polygon
+1  1.00 4 14 12 18 2 polygon
+1  1.00 4 18 12 14 2 polygon
+endgate
+} def
+
+/TRplus {
+% 4 4 16 16 bbox
+begingate
+1  1.00 12 4 12 20 2 polygon
+1  1.00 4 12 20 12 2 polygon
+endgate
+} def
+
+/TRcomma {
+% 6 -4 4 8 bbox
+begingate
+1.00 0 0 -28 TRapostrophe
+endgate
+} def
+
+/TRminus {
+% 6 12 12 0 bbox
+begingate
+1  1.00 6 12 18 12 2 polygon
+endgate
+} def
+
+/TRperiod {
+% 5 0 5 2 bbox
+begingate
+1  1.00 6 0 7 0 8 1 7 2 6 2 5 1 6 0 7 polygon
+endgate
+} def
+
+/TRslash {
+% 4 0 10 26 bbox
+begingate
+1  1.00 4 0 14 26 2 polygon
+endgate
+} def
+
+/TRzero {
+% 4 0 22 26 bbox
+begingate
+1  1.00 10 0 6 4 4 10 4 16 6 22 10 26 16 26 20 22 22 16 22 10 20 4 16 0 10 0 
+13 polygon
+endgate
+} def
+
+/TRone {
+% 4 0 12 26 bbox
+begingate
+1  1.00 8 0 8 26 4 22 3 polygon
+1  1.00 4 0 12 0 2 polygon
+endgate
+} def
+
+/TRtwo {
+% 4 0 22 26 bbox
+begingate
+1  1.00 22 0 4 0 20 12 22 16 22 20 20 24 16 26 12 26 8 24 6 20 10 polygon
+1  1.00 22 0 24 4 2 polygon
+endgate
+} def
+
+/TRthree {
+% 4 0 16 26 bbox
+begingate
+1  1.00 4 3 7 1 10 0 14 0 18 2 20 6 19 11 16 14 13 13 9 polygon
+1  1.00 16 14 19 16 20 20 18 24 14 26 11 26 8 25 6 23 8 polygon
+endgate
+} def
+
+/TRfour {
+% 6 0 16 26 bbox
+begingate
+1  1.00 20 0 20 26 6 10 6 8 22 8 5 polygon
+endgate
+} def
+
+/TRfive {
+% 4 0 18 26 bbox
+begingate
+1  1.00 4 2 8 0 14 0 18 2 20 6 20 10 18 14 14 16 10 17 5 18 8 26 20 26 
+12 polygon
+endgate
+} def
+
+/TRsix {
+% 4 0 20 26 bbox
+begingate
+1  1.00 18 26 14 26 10 24 6 20 4 16 4 8 5 4 10 0 15 0 19 2 22 6 22 11 20 15 
+15 18 10 18 6 16 4 13 17 polygon
+endgate
+} def
+
+/TRseven {
+% 4 0 18 26 bbox
+begingate
+1  1.00 8 0 20 26 6 26 3 polygon
+1  1.00 6 26 4 22 2 polygon
+endgate
+} def
+
+/TReight {
+% 5 0 19 26 bbox
+begingate
+1  1.00 10 0 7 1 5 4 5 8 8 12 18 16 20 19 20 22 16 26 10 26 6 22 6 19 8 16 
+18 12 21 8 21 4 19 1 16 0 10 0 19 polygon
+endgate
+} def
+
+/TRnine {
+% 0 0 20 26 bbox
+begingate
+1  1.00 6 0 10 1 13 3 16 6 17 10 18 18 16 24 12 26 6 26 2 24 0 20 0 15 2 11 6 9 
+11 9 15 11 17 12 17 polygon
+endgate
+} def
+
+/TRcolon {
+% 9 0 4 14 bbox
+begingate
+1.00 0 4 14 TRperiod
+1.00 0 4 0 TRperiod
+endgate
+} def
+
+/TRsemi {
+% 8 -4 7 21 bbox
+begingate
+1.00 0 3 13 TRperiod
+1.00 0 2 -28 TRapostrophe
+endgate
+} def
+
+/TRless {
+% 4 6 20 12 bbox
+begingate
+1  1.00 22 5 4 12 22 19 3 polygon
+endgate
+} def
+
+/TRequal {
+% 4 10 16 4 bbox
+begingate
+1  1.00 4 9 18 9 2 polygon
+1  1.00 4 15 18 15 2 polygon
+endgate
+} def
+
+/TRmore {
+% 6 6 20 12 bbox
+begingate
+1  1.00 6 5 24 12 6 19 3 polygon
+endgate
+} def
+
+/TRquestion {
+% 6 0 20 28 bbox
+begingate
+1  1.00 6 24 10 28 16 28 20 24 20 20 18 16 14 14 12 11 12 8 9 polygon
+1.00 0 5 0 TRperiod
+endgate
+} def
+
+/TRat {
+% 4 0 26 26 bbox
+begingate
+1  1.00 24 2 17 0 12 0 8 2 5 6 4 10 4 16 6 20 10 24 14 26 19 26 24 24 27 20 
+28 16 27 12 25 8 23 6 20 5 18 8 22 20 20 polygon
+1  1.00 21 17 18 20 14 20 11 18 8 14 9 8 12 6 16 6 18 8 9 polygon
+endgate
+} def
+
+/TRA {
+% 2 0 24 26 bbox
+begingate
+1  1.00 4 0 14 26 24 0 3 polygon
+1  1.00 8 8 20 8 2 polygon
+1  1.00 2 0 8 0 2 polygon
+1  1.00 20 0 26 0 2 polygon
+endgate
+} def
+
+/TRB {
+% 4 0 23 26 bbox
+begingate
+1  1.00 8 0 8 26 2 polygon
+1  1.00 4 0 19 0 23 2 25 6 25 8 23 12 19 14 7 polygon
+1  1.00 4 26 16 26 21 24 23 20 23 18 19 14 8 14 7 polygon
+endgate
+} def
+
+/TRC {
+% 4 0 22 26 bbox
+begingate
+1  1.00 18 0 12 0 6 4 4 10 4 16 6 22 12 26 18 26 23 23 9 polygon
+1  1.00 18 0 24 4 2 polygon
+1  1.00 23 26 24 21 2 polygon
+endgate
+} def
+
+/TRD {
+% 4 0 24 26 bbox
+begingate
+1  1.00 4 0 18 0 24 4 26 10 26 16 24 22 18 26 4 26 8 polygon
+1  1.00 8 26 8 0 2 polygon
+endgate
+} def
+
+/TRE {
+% 4 0 22 26 bbox
+begingate
+1  1.00 8 14 18 14 2 polygon
+1  1.00 8 0 8 26 2 polygon
+1  1.00 18 17 18 11 2 polygon
+1  1.00 24 4 22 0 4 0 3 polygon
+1  1.00 4 26 22 26 24 24 3 polygon
+endgate
+} def
+
+/TRF {
+% 6 0 19 26 bbox
+begingate
+1  1.00 10 0 10 26 2 polygon
+1  1.00 10 14 18 14 2 polygon
+1  1.00 6 26 22 26 2 polygon
+1  1.00 18 17 18 11 2 polygon
+1  1.00 6 0 14 0 2 polygon
+1  1.00 22 26 23 23 2 polygon
+endgate
+} def
+
+/TRG {
+% 4 0 25 26 bbox
+begingate
+1  1.00 18 0 12 0 6 4 4 10 4 16 6 22 12 26 18 26 24 23 9 polygon
+1  1.00 24 26 25 20 2 polygon
+1  1.00 27 12 21 12 2 polygon
+1  1.00 18 0 24 4 2 polygon
+1  1.00 24 4 24 12 2 polygon
+endgate
+} def
+
+/TRH {
+% 4 0 20 26 bbox
+begingate
+1  1.00 6 0 6 26 2 polygon
+1  1.00 20 0 20 26 2 polygon
+1  1.00 6 14 20 14 2 polygon
+1  1.00 4 26 10 26 2 polygon
+1  1.00 16 26 22 26 2 polygon
+1  1.00 4 0 10 0 2 polygon
+1  1.00 16 0 22 0 2 polygon
+endgate
+} def
+
+/TRI {
+% 4 0 6 26 bbox
+begingate
+1  1.00 6 0 6 26 2 polygon
+1  1.00 4 0 8 0 2 polygon
+1  1.00 4 26 8 26 2 polygon
+endgate
+} def
+
+/TRJ {
+% 4 0 16 26 bbox
+begingate
+1  1.00 4 4 5 2 8 0 11 0 13 2 15 6 15 26 7 polygon
+1  1.00 12 26 18 26 2 polygon
+endgate
+} def
+
+/TRK {
+% 4 0 22 26 bbox
+begingate
+1  1.00 6 0 6 26 2 polygon
+1  1.00 22 26 6 10 2 polygon
+1  1.00 22 0 9 13 2 polygon
+1  1.00 4 26 10 26 2 polygon
+1  1.00 4 0 10 0 2 polygon
+1  1.00 18 26 24 26 2 polygon
+1  1.00 18 0 24 0 2 polygon
+endgate
+} def
+
+/TRL {
+% 4 0 16 26 bbox
+begingate
+1  1.00 6 26 6 0 2 polygon
+1  1.00 4 26 10 26 2 polygon
+1  1.00 4 0 18 0 2 polygon
+1  1.00 18 0 20 4 2 polygon
+endgate
+} def
+
+/TRM {
+% 4 0 30 26 bbox
+begingate
+1  1.00 6 0 6 26 18 0 30 26 30 0 5 polygon
+1  1.00 4 0 10 0 2 polygon
+1  1.00 26 0 32 0 2 polygon
+1  1.00 30 26 32 26 2 polygon
+1  1.00 6 26 4 26 2 polygon
+endgate
+} def
+
+/TRN {
+% 4 0 26 26 bbox
+begingate
+1  1.00 6 0 6 26 26 0 26 26 4 polygon
+1  1.00 4 0 10 0 2 polygon
+1  1.00 28 26 22 26 2 polygon
+1  1.00 6 26 4 26 2 polygon
+endgate
+} def
+
+/TRO {
+% 4 0 24 26 bbox
+begingate
+1  1.00 18 0 12 0 6 4 4 10 4 16 6 22 12 26 18 26 24 22 9 polygon
+1  1.00 18 0 24 4 26 10 26 16 24 22 5 polygon
+endgate
+} def
+
+/TRP {
+% 4 0 18 26 bbox
+begingate
+1  1.00 6 0 6 26 2 polygon
+1  1.00 4 26 16 26 20 24 22 21 22 17 20 14 16 12 6 12 8 polygon
+1  1.00 4 0 10 0 2 polygon
+endgate
+} def
+
+/TRQ {
+% 6 -4 24 30 bbox
+begingate
+1  1.00 19 0 23 -3 27 -4 3 polygon
+1.00 0 2 0 TRO
+endgate
+} def
+
+/TRR {
+% 4 0 23 26 bbox
+begingate
+1.00 0 0 0 TRP
+1  1.00 14 12 24 0 26 0 3 polygon
+endgate
+} def
+
+/TRS {
+% 3 0 20 26 bbox
+begingate
+1  1.00 4 4 6 2 10 0 16 0 20 2 22 5 22 8 18 12 7 16 4 19 4 22 6 24 10 26 16 26 
+20 24 15 polygon
+1  1.00 20 26 21 22 2 polygon
+1  1.00 3 7 4 1 2 polygon
+endgate
+} def
+
+/TRT {
+% 5 0 20 26 bbox
+begingate
+1  1.00 14 0 14 26 2 polygon
+1  1.00 5 23 6 26 22 26 23 23 4 polygon
+1  1.00 11 0 17 0 2 polygon
+endgate
+} def
+
+/TRU {
+% 4 0 26 26 bbox
+begingate
+1  1.00 6 26 6 8 8 4 10 2 14 0 19 0 23 2 25 4 27 8 27 26 10 polygon
+1  1.00 4 26 10 26 2 polygon
+1  1.00 24 26 30 26 2 polygon
+endgate
+} def
+
+/TRV {
+% 4 0 28 26 bbox
+begingate
+1  1.00 6 26 17 0 28 26 3 polygon
+1  1.00 4 26 10 26 2 polygon
+1  1.00 30 26 24 26 2 polygon
+endgate
+} def
+
+/TRW {
+% 4 0 36 26 bbox
+begingate
+1  1.00 6 26 14 0 21 22 3 polygon
+1  1.00 4 26 10 26 2 polygon
+1  1.00 38 26 32 26 2 polygon
+1  1.00 20 26 28 0 36 26 3 polygon
+1  1.00 16 26 24 26 2 polygon
+endgate
+} def
+
+/TRX {
+% 4 0 26 26 bbox
+begingate
+1  1.00 6 0 26 26 2 polygon
+1  1.00 6 26 26 0 2 polygon
+1  1.00 4 26 10 26 2 polygon
+1  1.00 22 26 28 26 2 polygon
+1  1.00 4 0 10 0 2 polygon
+1  1.00 22 0 28 0 2 polygon
+endgate
+} def
+
+/TRY {
+% 4 0 26 26 bbox
+begingate
+1  1.00 6 26 16 12 16 0 3 polygon
+1  1.00 26 26 16 12 2 polygon
+1  1.00 4 26 10 26 2 polygon
+1  1.00 22 26 28 26 2 polygon
+1  1.00 13 0 19 0 2 polygon
+endgate
+} def
+
+/TRZ {
+% 5 0 20 26 bbox
+begingate
+1  1.00 7 26 24 26 6 0 23 0 4 polygon
+1  1.00 23 0 25 4 2 polygon
+1  1.00 7 26 5 22 2 polygon
+endgate
+} def
+
+/TRlbracket {
+% 4 -2 6 30 bbox
+begingate
+1  1.00 10 -2 4 -2 4 28 10 28 4 polygon
+endgate
+} def
+
+/TRbackslash {
+% 4 0 10 26 bbox
+begingate
+1  1.00 14 0 4 26 2 polygon
+endgate
+} def
+
+/TRrbracket {
+% 4 -2 9 30 bbox
+begingate
+1  1.00 4 -2 10 -2 10 28 4 28 4 polygon
+endgate
+} def
+
+/TRcaret {
+% 4 20 12 6 bbox
+begingate
+1  1.00 4 20 10 26 16 20 3 polygon
+endgate
+} def
+
+/TRunderscore {
+% 4 0 20 0 bbox
+begingate
+1  1.00 4 0 24 0 2 polygon
+endgate
+} def
+
+/TRa {
+% 2 0 15 16 bbox
+begingate
+1  1.00 16 0 14 2 14 14 11 16 7 16 4 14 6 polygon
+1  1.00 14 2 12 0 6 0 3 2 2 6 6 9 14 11 7 polygon
+1  1.00 16 0 18 1 2 polygon
+endgate
+} def
+
+/TRb {
+% 2 0 19 26 bbox
+begingate
+1  1.00 5 2 5 26 2 polygon
+1  1.00 5 2 9 0 13 0 16 2 18 6 18 10 16 14 13 16 9 16 5 14 10 polygon
+1  1.00 2 25 5 26 2 polygon
+endgate
+} def
+
+/TRc {
+% 3 0 15 16 bbox
+begingate
+1  1.00 17 2 13 0 9 0 5 2 3 6 3 10 5 14 9 16 13 16 16 13 15 12 11 polygon
+endgate
+} def
+
+/TRd {
+% 3 0 17 26 bbox
+begingate
+1  1.00 16 2 12 0 8 0 5 2 3 6 3 10 5 14 8 16 12 16 16 12 10 polygon
+1  1.00 19 1 16 0 16 26 13 25 4 polygon
+endgate
+} def
+
+/TRe {
+% 3 0 16 16 bbox
+begingate
+1  1.00 18 5 16 2 13 0 9 0 5 2 3 6 3 10 5 14 9 16 12 16 16 14 18 10 4 10 
+13 polygon
+endgate
+} def
+
+/TRf {
+% 2 0 12 26 bbox
+begingate
+1  1.00 6 0 6 23 8 26 11 26 13 24 5 polygon
+1  1.00 2 18 10 18 2 polygon
+1  1.00 4 0 8 0 2 polygon
+endgate
+} def
+
+/TRg {
+% 3 -8 18 24 bbox
+begingate
+1  1.00 8 5 13 5 16 7 16 11 13 15 9 16 6 15 3 12 3 8 8 5 6 3 15 1 20 -1 20 -5 
+13 -8 7 -8 3 -5 3 -2 4 0 8 2 20 polygon
+1  1.00 15 13 17 13 20 15 3 polygon
+endgate
+} def
+
+/TRh {
+% 2 0 18 26 bbox
+begingate
+1  1.00 5 0 5 26 2 polygon
+1  1.00 5 13 9 16 13 16 16 14 17 10 17 0 6 polygon
+1  1.00 2 24 5 26 2 polygon
+1  1.00 3 0 8 0 2 polygon
+1  1.00 14 0 19 0 2 polygon
+endgate
+} def
+
+/TRi {
+% 3 0 7 22 bbox
+begingate
+1  1.00 5 0 5 16 3 14 3 polygon
+1  1.00 5 21 5 22 2 polygon
+1  1.00 3 0 7 0 2 polygon
+endgate
+} def
+
+/TRj {
+% 0 -6 7 28 bbox
+begingate
+1  1.00 0 -5 2 -6 4 -6 6 -4 6 16 4 14 6 polygon
+1  1.00 6 21 6 22 2 polygon
+endgate
+} def
+
+/TRk {
+% 2 0 18 26 bbox
+begingate
+1  1.00 5 0 5 26 2 polygon
+1  1.00 5 8 16 16 2 polygon
+1  1.00 17 0 9 10 2 polygon
+1  1.00 2 24 5 26 2 polygon
+1  1.00 3 0 8 0 2 polygon
+1  1.00 14 0 19 0 2 polygon
+1  1.00 13 16 19 16 2 polygon
+endgate
+} def
+
+/TRl {
+% 4 0 5 26 bbox
+begingate
+1  1.00 6 0 6 26 4 24 3 polygon
+1  1.00 4 0 8 0 2 polygon
+endgate
+} def
+
+/TRm {
+% 2 0 26 16 bbox
+begingate
+1  1.00 5 0 5 16 2 polygon
+1  1.00 5 14 8 16 12 16 15 13 15 0 5 polygon
+1  1.00 15 14 18 16 22 16 25 13 25 0 5 polygon
+1  1.00 2 14 5 16 2 polygon
+1  1.00 3 0 8 0 2 polygon
+1  1.00 12 0 18 0 2 polygon
+1  1.00 22 0 27 0 2 polygon
+endgate
+} def
+
+/TRn {
+% 2 0 17 16 bbox
+begingate
+1  1.00 5 0 5 16 2 polygon
+1  1.00 5 13 8 15 11 16 14 15 16 12 16 0 6 polygon
+1  1.00 2 14 5 16 2 polygon
+1  1.00 3 0 8 0 2 polygon
+1  1.00 13 0 18 0 2 polygon
+endgate
+} def
+
+/TRo {
+% 2 0 15 16 bbox
+begingate
+1  1.00 8 0 4 2 2 6 2 10 4 14 8 16 10 16 14 14 16 10 16 6 14 2 10 0 8 0 
+13 polygon
+endgate
+} def
+
+/TRp {
+% 2 -6 19 22 bbox
+begingate
+1  1.00 5 2 9 0 13 0 16 2 18 6 18 11 16 14 13 16 9 16 5 14 10 polygon
+1  1.00 5 16 5 -6 2 polygon
+1  1.00 2 14 5 16 2 polygon
+1  1.00 3 -6 8 -6 2 polygon
+endgate
+} def
+
+/TRq {
+% 2 -6 16 22 bbox
+begingate
+1  1.00 15 2 11 0 7 0 4 2 2 6 2 10 4 14 7 16 11 16 15 14 10 polygon
+1  1.00 15 16 15 -6 2 polygon
+1  1.00 17 -6 12 -6 2 polygon
+endgate
+} def
+
+/TRr {
+% 2 0 14 16 bbox
+begingate
+1  1.00 5 0 5 16 2 polygon
+1  1.00 5 14 9 16 13 16 15 14 4 polygon
+1  1.00 2 14 5 16 2 polygon
+1  1.00 3 0 8 0 2 polygon
+endgate
+} def
+
+/TRs {
+% 2 0 15 16 bbox
+begingate
+1  1.00 3 2 6 0 12 0 16 2 16 5 13 8 5 9 3 11 3 14 6 16 12 16 15 14 12 polygon
+1  1.00 15 16 16 13 2 polygon
+1  1.00 2 4 3 0 2 polygon
+endgate
+} def
+
+/TRt {
+% 2 0 10 24 bbox
+begingate
+1  1.00 2 18 10 18 2 polygon
+1  1.00 6 24 6 2 8 0 11 2 4 polygon
+1  1.00 2 18 4 19 6 21 3 polygon
+endgate
+} def
+
+/TRu {
+% 2 0 18 16 bbox
+begingate
+1  1.00 5 16 5 4 7 1 10 0 13 0 16 2 6 polygon
+1  1.00 16 0 16 16 2 polygon
+1  1.00 16 0 19 2 2 polygon
+1  1.00 16 16 13 16 2 polygon
+1  1.00 5 16 2 16 2 polygon
+endgate
+} def
+
+/TRv {
+% 2 0 20 16 bbox
+begingate
+1  1.00 4 16 11 0 19 16 3 polygon
+1  1.00 2 16 8 16 2 polygon
+1  1.00 15 16 21 16 2 polygon
+endgate
+} def
+
+/TRw {
+% 2 0 27 16 bbox
+begingate
+1  1.00 4 16 10 0 15 12 3 polygon
+1  1.00 2 16 8 16 2 polygon
+1  1.00 14 16 20 0 26 16 3 polygon
+1  1.00 28 16 22 16 2 polygon
+1  1.00 12 16 18 16 2 polygon
+endgate
+} def
+
+/TRx {
+% 2 0 19 16 bbox
+begingate
+1  1.00 4 0 18 16 2 polygon
+1  1.00 4 16 18 0 2 polygon
+1  1.00 2 16 8 16 2 polygon
+1  1.00 14 16 20 16 2 polygon
+1  1.00 2 0 8 0 2 polygon
+1  1.00 14 0 20 0 2 polygon
+endgate
+} def
+
+/TRy {
+% 2 -6 19 22 bbox
+begingate
+1  1.00 4 16 12 1 2 polygon
+1  1.00 18 16 10 -4 7 -6 4 -6 4 polygon
+1  1.00 2 16 8 16 2 polygon
+1  1.00 14 16 20 16 2 polygon
+endgate
+} def
+
+/TRz {
+% 2 0 15 16 bbox
+begingate
+1  1.00 3 16 16 16 2 0 15 0 4 polygon
+1  1.00 3 16 2 13 2 polygon
+1  1.00 15 0 16 3 2 polygon
+endgate
+} def
+
+/TRlbrace {
+% 6 -4 9 32 bbox
+begingate
+1  1.00 12 -4 10 -3 8 0 8 10 6 12 8 14 8 24 10 27 12 28 9 polygon
+endgate
+} def
+
+/TRvbar {
+% 6 -2 5 30 bbox
+begingate
+1  1.00 6 -2 6 28 2 polygon
+endgate
+} def
+
+/TRrbrace {
+% 4 -4 9 32 bbox
+begingate
+1  1.00 4 -4 6 -3 8 0 8 10 10 12 8 14 8 24 6 27 4 28 9 polygon
+endgate
+} def
+
+/TRtilde {
+% 4 12 18 2 bbox
+begingate
+1  1.00 4 12 6 14 10 14 14 12 18 12 20 14 6 polygon
+endgate
+} def
+
+/TRupexclam {
+% 7 1 6 24 bbox
+begingate
+1.00 -181 2 26 TRexclam
+endgate
+} def
+
+/TRcent {
+% 6 -6 16 28 bbox
+begingate
+1  1.00 6 -6 20 22 2 polygon
+1.00 0 2 0 TRc
+endgate
+} def
+
+/TRlb {
+% 4 0 18 26 bbox
+begingate
+1  1.00 22 2 20 0 18 0 8 4 6 4 4 2 6 0 8 0 12 6 12 10 10 20 10 22 12 26 16 26 
+20 24 15 polygon
+1  1.00 5 14 17 14 2 polygon
+endgate
+} def
+
+/TRaslash {
+% 4 0 14 26 bbox
+begingate
+1  1.00 4 0 18 26 2 polygon
+endgate
+} def
+
+/TRyen {
+% 6 0 24 26 bbox
+begingate
+1.00 0 2 0 TRY
+1  1.00 9 13 27 13 2 polygon
+1  1.00 9 18 27 18 2 polygon
+endgate
+} def
+
+/TRitf {
+% 2 -6 16 32 bbox
+begingate
+1  1.00 2 -5 6 -6 8 -4 12 24 14 26 16 25 6 polygon
+1  1.00 8 18 14 18 2 polygon
+endgate
+} def
+
+/TRsy1 {
+% 4 -6 15 32 bbox
+begingate
+1  1.00 4 -2 6 -6 10 -6 14 -3 14 0 6 7 4 11 4 14 8 18 9 polygon
+1  1.00 12 2 16 6 16 9 14 13 6 20 6 23 10 26 14 26 16 22 9 polygon
+endgate
+} def
+
+/TRsy2 {
+% 5 0 16 16 bbox
+begingate
+1  1.00 13 8 8 0.00 360.00 xcarc
+1  1.00 5 0 7 2 2 polygon
+1  1.00 19 14 21 16 2 polygon
+1  1.00 5 16 7 14 2 polygon
+1  1.00 19 2 21 0 2 polygon
+endgate
+} def
+
+/TRapos2 {
+% 9 24 2 8 bbox
+begingate
+0  1.00 9 32 9 28 10 24 11 28 11 32 5 polygon
+endgate
+} def
+
+/TRlqt {
+% 7 22 14 8 bbox
+begingate
+1.00 180 17 54 TRapostrophe
+1.00 180 24 54 TRapostrophe
+endgate
+} def
+
+/TRlgqt {
+% 4 4 16 14 bbox
+begingate
+1  1.00 10 4 4 11 10 18 3 polygon
+1  1.00 16 4 10 11 16 18 3 polygon
+endgate
+} def
+
+/TRlsang {
+% 4 4 10 14 bbox
+begingate
+1  1.00 10 4 4 11 10 18 3 polygon
+endgate
+} def
+
+/TRrsang {
+% 6 4 10 14 bbox
+begingate
+1  1.00 6 4 12 11 6 18 3 polygon
+endgate
+} def
+
+/TRfi {
+% 4 0 17 26 bbox
+begingate
+1  1.00 8 0 8 24 10 26 14 26 4 polygon
+1  1.00 4 18 16 18 16 0 3 polygon
+1  1.00 14 26 18 24 2 polygon
+1  1.00 4 0 10 0 2 polygon
+1  1.00 14 0 18 0 2 polygon
+endgate
+} def
+
+/TRfl {
+% 4 0 19 26 bbox
+begingate
+1  1.00 4 18 18 18 2 polygon
+1  1.00 8 0 8 24 10 26 14 26 18 24 5 polygon
+1  1.00 6 0 12 0 2 polygon
+1  1.00 18 26 18 0 2 polygon
+1  1.00 16 0 20 0 2 polygon
+endgate
+} def
+
+/TRdag {
+% 5 2 11 22 bbox
+begingate
+241  1.00 9 24 10 23 9 22 9 20 11 20 12 21 13 20 12 19 11 20 9 20 9 18 10 17 
+9 16 8 17 9 18 9 20 7 20 6 19 5 20 6 21 7 20 9 20 9 22 8 23 9 24 25 polygon
+1  1.00 9 17 9 2 2 polygon
+endgate
+} def
+
+/TRddag {
+% 5 0 13 24 bbox
+begingate
+1  1.00 7 4 6 5 5 4 6 3 7 4 10 4 10 2 9 1 10 0 11 1 10 2 10 4 13 4 14 3 15 4 
+14 5 13 4 10 4 10 11 19 polygon
+1  1.00 7 20 6 19 5 20 6 21 7 20 10 20 10 22 9 23 10 24 11 23 10 22 10 20 13 20 
+14 21 15 20 14 19 13 20 10 20 10 13 19 polygon
+endgate
+} def
+
+/TRdot {
+% 8 25 2 2 bbox
+begingate
+1  1.00 9 25 10 26 9 27 8 26 9 25 5 polygon
+endgate
+} def
+
+/TRpara {
+% 5 0 15 26 bbox
+begingate
+1  1.00 14 0 14 26 2 polygon
+1  1.00 18 0 18 26 2 polygon
+240  1.00 11 20 6 90.00 270.00 xcarc
+1  1.00 14 26 20 26 2 polygon
+240  1.00 11 14 11 26 14 26 14 14 4 polygon
+endgate
+} def
+
+/TRbullet {
+% 5 6 8 8 bbox
+begingate
+241  1.00 9 10 4 0.00 360.00 xcarc
+endgate
+} def
+
+/TRcomma2 {
+% 6 -4 7 8 bbox
+begingate
+1.00 0 0 -28 TRapostrophe
+endgate
+} def
+
+/TRrqt2 {
+% 5 -3 15 8 bbox
+begingate
+1.00 0 -1 -27 TRapostrophe
+1.00 0 6 -27 TRapostrophe
+endgate
+} def
+
+/TRrqt {
+% 5 20 15 8 bbox
+begingate
+1.00 0 -1 -4 TRapostrophe
+1.00 0 6 -4 TRapostrophe
+endgate
+} def
+
+/TRrgqt {
+% 6 4 16 14 bbox
+begingate
+1  1.00 6 4 12 11 6 18 3 polygon
+1  1.00 12 4 18 11 12 18 3 polygon
+endgate
+} def
+
+/TRdots {
+% 5 0 30 2 bbox
+begingate
+1.00 0 0 0 TRperiod
+1.00 0 12 0 TRperiod
+1.00 0 24 0 TRperiod
+endgate
+} def
+
+/TRperzer {
+% 8 0 32 26 bbox
+begingate
+1  1.00 31 0 29 2 29 6 31 8 33 8 35 6 35 2 33 0 31 0 9 polygon
+1.00 0 4 0 TRpercent
+endgate
+} def
+
+/TRuqest {
+% 8 0 16 28 bbox
+begingate
+1.00 180 28 28 TRquestion
+endgate
+} def
+
+/TRgrave {
+% 8 26 4 6 bbox
+begingate
+0  1.00 8 32 12 26 10 32 3 polygon
+endgate
+} def
+
+/TRacute {
+% 10 26 4 6 bbox
+begingate
+1.00 -1 22 0 TRgrave
+endgate
+} def
+
+/TRhat {
+% 6 28 8 4 bbox
+begingate
+1  1.00 6 28 10 32 14 28 3 polygon
+endgate
+} def
+
+/TRtilchar {
+% 6 29 8 3 bbox
+begingate
+1  1.00 6 29 8 32 9 32 11 29 12 29 14 32 6 polygon
+endgate
+} def
+
+/TRbar {
+% 6 30 8 0 bbox
+begingate
+1  1.00 6 30 14 30 2 polygon
+endgate
+} def
+
+/TRuu {
+% 6 29 10 3 bbox
+begingate
+1  1.00 6 32 7 30 10 29 12 29 15 30 16 32 6 polygon
+endgate
+} def
+
+/TRumlaut {
+% 5 29 10 2 bbox
+begingate
+1.00 0 0 29 TRperiod
+1.00 0 7 29 TRperiod
+endgate
+} def
+
+/TRcirc {
+% 7 25 6 6 bbox
+begingate
+1  1.00 10 28 3 0.00 360.00 xcarc
+endgate
+} def
+
+/TRcedilla {
+% 8 -6 4 6 bbox
+begingate
+1  1.00 10 0 8 -2 12 -4 10 -6 4 polygon
+endgate
+} def
+
+/TRuml2 {
+% 6 26 10 6 bbox
+begingate
+1.00 0 -4 0 TRacute
+1.00 0 2 0 TRacute
+endgate
+} def
+
+/TRced2 {
+% 7 -5 5 5 bbox
+begingate
+1  1.00 8 0 7 -3 10 -5 12 -4 4 polygon
+endgate
+} def
+
+/TRvee {
+% 6 28 8 4 bbox
+begingate
+1  1.00 6 32 10 28 14 32 3 polygon
+endgate
+} def
+
+/TROslash {
+% 4 0 22 26 bbox
+begingate
+1  1.00 4 0 24 26 2 polygon
+1.00 0 0 0 TRO
+endgate
+} def
+
+/TRosl {
+% 4 0 14 16 bbox
+begingate
+1  1.00 4 0 18 16 2 polygon
+1.00 0 0 0 TRo
+endgate
+} def
+
+/TRsset {
+% 4 0 16 26 bbox
+begingate
+1  1.00 4 0 6 0 6 22 8 25 12 26 15 26 18 23 18 20 16 18 12 16 16 14 19 11 20 8 
+20 3 16 0 11 0 9 2 17 polygon
+endgate
+} def
+
+/TRAgrave {
+% 4 0 24 34 bbox
+begingate
+1.00 0 2 0 TRA
+1.00 0 6 2 TRgrave
+endgate
+} def
+
+/TRAacute {
+% 4 0 24 34 bbox
+begingate
+1.00 0 2 0 TRA
+1.00 0 4 2 TRacute
+endgate
+} def
+
+/TRAcircum {
+% 4 0 24 32 bbox
+begingate
+1.00 0 2 0 TRA
+1.00 0 6 0 TRhat
+endgate
+} def
+
+/TRAtilde {
+% 6 0 24 32 bbox
+begingate
+1.00 0 4 0 TRA
+1.00 0 8 0 TRtilchar
+endgate
+} def
+
+/TRAdier {
+% 4 0 24 31 bbox
+begingate
+1.00 0 2 0 TRA
+1.00 0 6 0 TRumlaut
+endgate
+} def
+
+/TRAring {
+% 2 0 24 34 bbox
+begingate
+1.00 0 0 0 TRA
+1.00 0 4 3 TRcirc
+endgate
+} def
+
+/TREgrave {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 TRE
+1.00 0 2 2 TRgrave
+endgate
+} def
+
+/TREacute {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 TRE
+1.00 0 2 2 TRacute
+endgate
+} def
+
+/TREcircum {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 TRE
+1.00 0 4 2 TRhat
+endgate
+} def
+
+/TREdier {
+% 4 0 20 31 bbox
+begingate
+1.00 0 0 0 TRE
+1.00 0 4 0 TRumlaut
+endgate
+} def
+
+/TRCcedil {
+% 4 -6 20 32 bbox
+begingate
+1.00 0 0 0 TRC
+1.00 0 3 0 TRcedilla
+endgate
+} def
+
+/TRIgrave {
+% 6 0 4 34 bbox
+begingate
+1.00 0 2 0 TRI
+1.00 0 -2 2 TRgrave
+endgate
+} def
+
+/TRIacute {
+% 6 0 4 34 bbox
+begingate
+1.00 0 2 0 TRI
+1.00 0 -4 2 TRacute
+endgate
+} def
+
+/TRIcircum {
+% 4 0 8 34 bbox
+begingate
+1.00 0 2 0 TRI
+1.00 0 -2 2 TRhat
+endgate
+} def
+
+/TRIdier {
+% 3 0 10 31 bbox
+begingate
+1.00 0 2 0 TRI
+1.00 0 -2 0 TRumlaut
+endgate
+} def
+
+/TROtilde {
+% 4 0 22 32 bbox
+begingate
+1.00 0 0 0 TRO
+1.00 0 6 0 TRtilchar
+endgate
+} def
+
+/TRUgrave {
+% 4 0 26 32 bbox
+begingate
+1.00 0 0 0 TRU
+1.00 0 6 0 TRgrave
+endgate
+} def
+
+/TRUacute {
+% 4 0 26 32 bbox
+begingate
+1.00 0 0 0 TRU
+1.00 0 6 0 TRacute
+endgate
+} def
+
+/TRUcircum {
+% 4 0 26 33 bbox
+begingate
+1.00 0 0 0 TRU
+1.00 0 7 1 TRhat
+endgate
+} def
+
+/TRUdier {
+% 4 0 26 31 bbox
+begingate
+1.00 0 0 0 TRU
+1.00 0 7 0 TRumlaut
+endgate
+} def
+
+/TROgrave {
+% 4 0 22 34 bbox
+begingate
+1.00 0 0 0 TRO
+1.00 0 4 2 TRgrave
+endgate
+} def
+
+/TROacute {
+% 4 0 22 35 bbox
+begingate
+1.00 0 0 0 TRO
+1.00 0 3 3 TRacute
+endgate
+} def
+
+/TROcircum {
+% 4 0 22 34 bbox
+begingate
+1.00 0 0 0 TRO
+1.00 0 5 2 TRhat
+endgate
+} def
+
+/TROdier {
+% 4 0 22 32 bbox
+begingate
+1.00 0 0 0 TRO
+1.00 0 5 1 TRumlaut
+endgate
+} def
+
+/TRNtilde {
+% 4 0 24 32 bbox
+begingate
+1.00 0 0 0 TRN
+1.00 0 4 0 TRtilchar
+endgate
+} def
+
+/TRAE {
+% 4 0 36 26 bbox
+begingate
+1.00 0 16 0 TRE
+1  1.00 24 26 8 0 2 polygon
+1  1.00 24 10 15 10 2 polygon
+1  1.00 4 0 12 0 2 polygon
+endgate
+} def
+
+/TREth {
+% 4 0 22 26 bbox
+begingate
+1.00 0 0 0 TRD
+1  1.00 12 14 4 14 2 polygon
+endgate
+} def
+
+/TRYacute {
+% 4 0 24 32 bbox
+begingate
+1.00 0 0 0 TRY
+1.00 0 4 0 TRacute
+endgate
+} def
+
+/TRagrave {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRa
+1.00 0 0 -8 TRgrave
+endgate
+} def
+
+/TRaacute {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRa
+1.00 0 -2 -8 TRacute
+endgate
+} def
+
+/TRacircum {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRa
+1.00 0 0 -8 TRhat
+endgate
+} def
+
+/TRatilde {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRa
+1.00 0 0 -8 TRtilchar
+endgate
+} def
+
+/TRadier {
+% 4 0 16 23 bbox
+begingate
+1.00 0 0 0 TRa
+1.00 0 0 -8 TRumlaut
+endgate
+} def
+
+/TRaring {
+% 4 0 16 27 bbox
+begingate
+1.00 0 0 0 TRa
+1.00 0 0 -4 TRcirc
+endgate
+} def
+
+/TRntilde {
+% 3 0 16 24 bbox
+begingate
+1.00 0 0 0 TRn
+1.00 0 0 -8 TRtilchar
+endgate
+} def
+
+/TRegrave {
+% 4 0 15 24 bbox
+begingate
+1.00 0 0 0 TRe
+1.00 0 0 -8 TRgrave
+endgate
+} def
+
+/TReacute {
+% 4 0 15 24 bbox
+begingate
+1.00 0 0 0 TRe
+1.00 0 -2 -8 TRacute
+endgate
+} def
+
+/TRecircum {
+% 4 0 15 24 bbox
+begingate
+1.00 0 0 0 TRe
+1.00 0 0 -8 TRhat
+endgate
+} def
+
+/TRedier {
+% 4 0 15 23 bbox
+begingate
+1.00 0 0 0 TRe
+1.00 0 0 -8 TRumlaut
+endgate
+} def
+
+/TRae {
+% 5 0 26 16 bbox
+begingate
+1.00 0 12 0 TRe
+1  1.00 18 2 14 0 8 0 5 2 5 6 8 9 16 10 7 polygon
+1  1.00 6 14 8 16 14 16 17 13 4 polygon
+endgate
+} def
+
+/TRigrave {
+% 4 0 6 26 bbox
+begingate
+1.00 0 -4 -6 TRgrave
+1  1.00 6 0 10 0 2 polygon
+1  1.00 6 14 8 16 8 0 3 polygon
+endgate
+} def
+
+/TRiacute {
+% 6 0 6 26 bbox
+begingate
+1.00 0 -2 -6 TRacute
+1  1.00 8 0 8 16 6 14 3 polygon
+1  1.00 6 0 10 0 2 polygon
+endgate
+} def
+
+/TRicircum {
+% 4 0 8 24 bbox
+begingate
+1.00 0 -2 -8 TRhat
+1  1.00 6 14 8 16 8 0 3 polygon
+1  1.00 6 0 10 0 2 polygon
+endgate
+} def
+
+/TRidier {
+% 5 0 10 23 bbox
+begingate
+1.00 0 0 -8 TRumlaut
+1  1.00 8 14 10 16 10 0 3 polygon
+1  1.00 8 0 12 0 2 polygon
+endgate
+} def
+
+/TRydier {
+% 6 -6 18 29 bbox
+begingate
+1.00 0 0 0 TRy
+1.00 0 2 -8 TRumlaut
+endgate
+} def
+
+/TRyacute {
+% 6 -6 18 30 bbox
+begingate
+1.00 0 0 0 TRy
+1.00 0 2 -8 TRacute
+endgate
+} def
+
+/TRograve {
+% 4 0 14 24 bbox
+begingate
+1.00 0 0 0 TRo
+1.00 0 -2 -8 TRgrave
+endgate
+} def
+
+/TRoacute {
+% 4 0 14 24 bbox
+begingate
+1.00 0 0 0 TRo
+1.00 0 -2 -8 TRacute
+endgate
+} def
+
+/TRocircum {
+% 4 0 14 24 bbox
+begingate
+1.00 0 0 0 TRo
+1.00 0 -1 -8 TRhat
+endgate
+} def
+
+/TRotilde {
+% 4 0 14 23 bbox
+begingate
+1.00 0 0 0 TRo
+1.00 0 -1 -9 TRtilchar
+endgate
+} def
+
+/TRodier {
+% 4 0 14 21 bbox
+begingate
+1.00 0 0 0 TRo
+1.00 0 -1 -10 TRumlaut
+endgate
+} def
+
+/TReth {
+% 4 0 14 24 bbox
+begingate
+1.00 0 0 0 TRo
+1  1.00 14 14 8 22 2 24 3 polygon
+1  1.00 10 24 4 20 2 polygon
+endgate
+} def
+
+/TRugrave {
+% 4 0 17 24 bbox
+begingate
+1.00 0 0 0 TRu
+1.00 0 -2 -8 TRgrave
+endgate
+} def
+
+/TRuacute {
+% 4 0 17 24 bbox
+begingate
+1.00 0 0 0 TRu
+1.00 0 -2 -8 TRacute
+endgate
+} def
+
+/TRucircum {
+% 4 0 17 24 bbox
+begingate
+1.00 0 0 0 TRu
+1.00 0 0 -8 TRhat
+endgate
+} def
+
+/TRudier {
+% 4 0 17 23 bbox
+begingate
+1.00 0 0 0 TRu
+1.00 0 0 -8 TRumlaut
+endgate
+} def
+
+/TRccedil {
+% 4 -6 14 22 bbox
+begingate
+1.00 0 0 0 TRcedilla
+1.00 0 0 0 TRc
+endgate
+} def
+
+/TRordfem {
+% 6 20 11 9 bbox
+begingate
+0.60 0 4 20 TRa
+endgate
+} def
+
+/TRLslash {
+% 4 0 24 26 bbox
+begingate
+1.00 0 4 0 TRL
+1  1.00 16 20 4 12 2 polygon
+endgate
+} def
+
+/TRordmasc {
+% 4 18 10 9 bbox
+begingate
+0.60 0 2 18 TRo
+endgate
+} def
+
+/TRlslash {
+% 9 0 9 26 bbox
+begingate
+1.00 0 6 0 TRl
+1  1.00 15 16 9 12 2 polygon
+endgate
+} def
+
+/TROE {
+% 6 0 32 26 bbox
+begingate
+1  1.00 38 0 24 0 24 26 38 26 4 polygon
+1  1.00 36 14 24 14 2 polygon
+1.00 0 2 0 TRzero
+endgate
+} def
+
+/TRoe {
+% 8 0 32 16 bbox
+begingate
+1.00 0 18 0 TRe
+1.00 0 4 0 TRo
+endgate
+} def
+
+/TRemdash {
+% 2 10 32 0 bbox
+begingate
+1  1.00 2 10 34 10 2 polygon
+endgate
+} def
+
+/TRpm {
+% 6 6 12 15 bbox
+begingate
+1.00 0 2 3 TRplus
+1.00 0 2 -6 TRminus
+endgate
+} def
+
+/TRonesup {
+% 7 18 3 15 bbox
+begingate
+0.60 0 4 18 TRone
+endgate
+} def
+
+/TRtwosup {
+% 4 18 11 15 bbox
+begingate
+0.60 0 2 18 TRtwo
+endgate
+} def
+
+/TRthreesup {
+% 4 18 10 15 bbox
+begingate
+0.60 0 2 18 TRthree
+endgate
+} def
+
+/TRquarter {
+% 5 0 20 27 bbox
+begingate
+0.60 0 12 0 TRfour
+0.60 0 2 12 TRone
+1  1.00 6 0 22 24 2 polygon
+endgate
+} def
+
+/TRhalf {
+% 3 0 24 27 bbox
+begingate
+0.60 0 0 12 TRone
+0.60 0 14 0 TRtwo
+1  1.00 4 0 20 24 2 polygon
+endgate
+} def
+
+/TRthreeq {
+% 4 0 23 27 bbox
+begingate
+0.60 0 2 12 TRthree
+0.60 0 14 0 TRfour
+1  1.00 8 0 24 24 2 polygon
+endgate
+} def
+
+/TRcopy {
+% 4 4 24 24 bbox
+begingate
+0.60 0 7 8 TRC
+1  1.00 16 16 12 0.00 360.00 xcarc
+endgate
+} def
+
+/TRregis {
+% 4 4 24 24 bbox
+begingate
+0.55 0 9 9 TRR
+1  1.00 16 16 12 0.00 360.00 xcarc
+endgate
+} def
+
+/TRmu {
+% 6 -8 16 24 bbox
+begingate
+1.00 0 2 0 TRu
+1  1.00 7 -8 7 4 2 polygon
+endgate
+} def
+
+/TRlognot {
+% 6 8 16 8 bbox
+begingate
+1  1.00 6 16 22 16 22 8 3 polygon
+endgate
+} def
+
+/TRtimes {
+% 6 6 12 12 bbox
+begingate
+1  1.00 6 6 18 18 2 polygon
+1  1.00 6 18 18 6 2 polygon
+endgate
+} def
+
+/TRdivide {
+% 5 5 15 13 bbox
+begingate
+1  1.00 5 12 20 12 2 polygon
+1.00 0 6 16 TRperiod
+1.00 0 6 5 TRperiod
+endgate
+} def
+
+/TRthorn {
+% 2 -6 19 30 bbox
+begingate
+1.00 0 0 0 TRp
+1  1.00 5 16 5 24 2 polygon
+1  1.00 5 24 2 22 2 polygon
+endgate
+} def
+
+/TRThorn {
+% 4 0 13 26 bbox
+begingate
+1.00 0 -2 0 TRI
+1  1.00 4 8 12 8 16 10 17 14 16 18 12 20 4 20 7 polygon
+endgate
+} def
+
+/TRonesmall {
+% 7 4 4 19 bbox
+begingate
+0.75 0 4 4 TRone
+endgate
+} def
+
+/TRdash {
+% 4 12 8 0 bbox
+begingate
+1  1.00 4 12 12 12 2 polygon
+endgate
+} def
+
+% EndLib

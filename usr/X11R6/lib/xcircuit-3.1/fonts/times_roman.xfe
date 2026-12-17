@@ -1,0 +1,39 @@
+% XCircuit Font encoding (XFE) file
+name:     Times-Roman
+file:     times_roman.lps
+family:	  Times-Roman
+weight:	  normal
+shape:	  normal
+type:     PostScript
+encoding: Standard
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+TRspace TRexclam TRquote TRpound TRdollar TRpercent TRampersand TRapostrophe 
+TRlparen TRrparen TRasterisk TRplus TRcomma TRminus TRperiod TRslash TRzero 
+TRone TRtwo TRthree TRfour TRfive TRsix TRseven TReight TRnine TRcolon TRsemi 
+TRless TRequal TRmore TRquestion TRat TRA TRB TRC TRD TRE TRF TRG TRH TRI TRJ 
+TRK TRL TRM TRN TRO TRP TRQ TRR TRS TRT TRU TRV TRW TRX TRY TRZ TRlbracket 
+TRbackslash TRrbracket TRcaret TRunderscore TRapostrophe TRa TRb TRc TRd TRe 
+TRf TRg TRh TRi TRj TRk TRl TRm TRn TRo TRp TRq TRr TRs TRt TRu TRv TRw TRx 
+TRy TRz TRlbrace TRvbar TRrbrace TRtilde nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar TRupexclam TRcent TRlb 
+TRaslash TRyen TRitf TRsy1 TRsy2 TRapos2 TRlqt TRlgqt TRlsang TRrsang TRfi 
+TRfl nullchar TRminus TRdag TRddag TRdot nullchar TRpara TRbullet TRcomma2 
+TRrqt2 TRrqt TRrgqt TRdots TRperzer nullchar TRuqest nullchar TRgrave TRacute 
+TRhat TRtilchar TRbar TRuu TRdot TRumlaut nullchar TRcirc TRcedilla nullchar 
+TRuml2 TRced2 TRvee TRemdash nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar TRAE nullchar TRordfem nullchar nullchar 
+nullchar nullchar TRLslash TROslash TROE TRordmasc nullchar nullchar 
+nullchar nullchar nullchar TRae nullchar nullchar nullchar TRonesup
+nullchar nullchar TRlslash TRosl TRoe TRsset nullchar nullchar nullchar 
+nullchar
+
+derived:   Times-Bold         bold     normal	  PostScript
+derived:   Times-Italic       normal   italic	  PostScript
+derived:   Times-BoldItalic   bold     italic	  PostScript

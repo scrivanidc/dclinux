@@ -42,7 +42,7 @@ while test $# -gt 0; do
       if test ${prefix}/include != /usr/include ; then
         includes=-I${prefix}/include
       fi
-      echo $includes -I${prefix}/include/smpeg `/usr/sh3-linux/bin/sdl-config --cflags`
+      echo $includes -I${prefix}/include/smpeg `/usr/bin/sdl-config --cflags`
       ;;
     --libs)
       if [ "`uname`" = "SunOS" ]; then
@@ -50,7 +50,7 @@ while test $# -gt 0; do
       else
         libdirs="-L${exec_prefix}/lib -Wl,-rpath,${exec_prefix}/lib"
       fi
-      echo $libdirs -lsmpeg `/usr/sh3-linux/bin/sdl-config --libs`
+      echo $libdirs -lsmpeg `/usr/bin/sdl-config --libs`
       ;;
     *)
       echo "${usage}" 1>&2

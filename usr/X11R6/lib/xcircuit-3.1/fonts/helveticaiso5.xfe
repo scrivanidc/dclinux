@@ -1,0 +1,41 @@
+% XCircuit Font encoding (XFE) file
+name:     HelveticaISO5
+% file:     helvetica.lps
+file:     helveticaiso5.lps
+family:   Helvetica
+weight:   normal
+shape:    normal
+type:     PostScript
+encoding: ISOLatin5
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+Hvspace Hvexclam Hvquote Hvpound Hvdollar Hvpercent Hvampersand Hvapostrophe 
+Hvlparen Hvrparen Hvasterisk Hvplus Hvcomma Hvminus Hvperiod Hvslash Hvzero 
+Hvone Hvtwo Hvthree Hvfour Hvfive Hvsix Hvseven Hveight Hvnine Hvcolon Hvsemi 
+Hvless Hvequal Hvmore Hvquestion Hvat HvA HvB HvC HvD HvE HvF HvG HvH HvI HvJ 
+HvK HvL HvM HvN HvO HvP HvQ HvR HvS HvT HvU HvV HvW HvX HvY HvZ Hvlbracket 
+Hvbackslash Hvrbracket Hvcaret Hvunderscore Hvapostrophe Hva Hvb Hvc Hvd Hve 
+Hvf Hvg Hvh Hvi Hvj Hvk Hvl Hvm Hvn Hvo Hvp Hvq Hvr Hvs Hvt Hvu Hvv Hvw Hvx 
+Hvy Hvz Hvlbrace Hvvbar Hvrbrace Hvtilde nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar Hvonesmall Hvgrave Hvacute
+Hvhat Hvtilde Hvbar Hvuu Hvdot Hvumlaut nullchar Hvcirc Hvcedilla nullchar
+Hvuml2 Hvced2 Hvvee Hvspace
+Hvupexclam Hvcent Hvlb Hvsy2 Hvyen Hvvbar Hvsy1 Hvumlaut Hvcopy
+Hvordfem Hvlgqt Hvlognot Hvdash Hvregis Hvbar Hvcirc Hvpm Hvtwosup
+Hvthreesup Hvacute Hvmu Hvpara Hvdot Hvcedilla Hvonesup Hvordmasc
+Hvrgqt Hvquarter Hvhalf Hvthreeq Hvuqest
+HvAgrave HvAacute HvAcircum HvAtilde HvAdier HvAring HvAE HvCcedil
+HvEgrave HvEacute HvEcircum HvEdier HvIgrave HvIacute HvIcircum HvIdier
+HvGuu HvNtilde HvOgrave HvOacute HvOcircum HvOtilde HvOdier Hvtimes
+HvOslash HvUgrave HvUacute HvUcircum HvUdier HvIdot HvScedil Hvsset
+Hvagrave Hvaacute Hvacircum Hvatilde Hvadier Hvaring Hvae Hvccedil
+Hvegrave Hveacute Hvecircum Hvedier Hvigrave Hviacute Hvicircum Hvidier
+Hvguu Hvntilde Hvograve Hvoacute Hvocircum Hvotilde Hvodier Hvdivide
+Hvosl Hvugrave Hvuacute Hvucircum Hvudier Hvdotlessi Hvscedil Hvydier
+
+derived:   Helvetica-BoldISO5        bold     normal     PostScript
+derived:   Helvetica-ObliqueISO5     normal   italic     PostScript
+derived:   Helvetica-BoldObliqueISO5 bold     italic     PostScript

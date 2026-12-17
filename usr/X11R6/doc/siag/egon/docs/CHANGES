@@ -1,0 +1,53 @@
+
+981117	Fixed remaining issues wrt the combo widgets and formats.
+
+981106	Pop up the editor when the program starts. Should reduce confusion.
+
+981106	Hah, the bugger compiles and runs again. Gtk, here we come.
+
+981106	Split code into egon and xegon directories.
+
+981106	Moved all of input.c to window.c and removed input.c.
+
+981104	Same change to Command and Toggle as in siag. Also removed Hsep.
+
+980908	Multilevel menus.
+
+980810	Released 3.0.
+
+980809	Use structured file format to save images.
+
+980807	Use any2xpm to load "any" image format.
+
+980807	Reversed the user interface so that the editing window is the
+	popup.
+
+980807	Killed the "docdir" concept completely; it was never a good idea
+	anyway. Entirely new file format; old format does not work at all,
+	but can possibly be loaded in the new Scheme (.scm) format.
+	Fonts, colours and strings are no long tied to the script, but
+	to the object.
+
+980724	Added man page.
+
+980718	Replaced Form widget with Egon widget for main window layout.
+
+980716	Changed "About Pathetic Writer" to "About Egon Animator" under Help.
+
+980701	Moved icon.[ch] to xcommon.
+
+980307	Changed everything. Version 2.70.
+
+971110	Added recent cosmetics from Siag. Version 2.55.
+
+970809	Made an Animator widget instead of drawing on a Core widget.
+	Allows for better code encapsulation.
+
+970731	Ah, bingo. xa.valuemask was bogus.
+
+970729	Updated documentation and broke out common parts into common/docs.
+
+970728	Broke out common code into subdir common
+
+970720	Started converting Pathetic Writer to Egon Animator.
+

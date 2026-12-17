@@ -1,0 +1,414 @@
+%! PostScript set of library objects for XCircuit
+%  Library name is: helveticaiso2
+%  Version: 2.0
+%
+
+% XCircuitLib font library
+/HvAogonek {
+% 4 -5 24 31 bbox
+begingate
+1.00 0 0 0 HvA
+1.00 0 16 0 Hvced2
+endgate
+} def
+
+/HvLcaron {
+% 4 0 20 27 bbox
+begingate
+1.00 0 12 0 Hvapostrophe
+1.00 0 0 0 HvL
+endgate
+} def
+
+/HvScedil {
+% 4 -6 22 32 bbox
+begingate
+1.00 0 0 0 HvS
+1.00 0 4 0 Hvcedilla
+endgate
+} def
+
+/HvSacute {
+% 4 0 22 36 bbox
+begingate
+1.00 0 0 0 HvS
+1.00 0 4 4 Hvacute
+endgate
+} def
+
+/HvScaron {
+% 4 0 22 34 bbox
+begingate
+1.00 0 0 0 HvS
+1.00 0 4 2 Hvvee
+endgate
+} def
+
+/HvZacute {
+% 4 0 22 34 bbox
+begingate
+1.00 0 0 0 HvZ
+1.00 0 2 2 Hvacute
+endgate
+} def
+
+/HvZcaron {
+% 4 0 22 34 bbox
+begingate
+1.00 0 4 2 Hvvee
+1.00 0 0 0 HvZ
+endgate
+} def
+
+/HvZdot {
+% 4 0 22 35 bbox
+begingate
+1.00 0 0 0 HvZ
+1.00 0 8 32 Hvperiod
+endgate
+} def
+
+/Hvaogonek {
+% 4 -5 19 21 bbox
+begingate
+1.00 0 0 0 Hva
+1.00 0 13 0 Hvced2
+endgate
+} def
+
+/Hvlcaron {
+% 3 0 7 27 bbox
+begingate
+1.00 0 0 0 Hvl
+1.00 0 4 0 Hvapostrophe
+endgate
+} def
+
+/Hvsacute {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvs
+1.00 0 0 -8 Hvacute
+endgate
+} def
+
+/Hvzacute {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvz
+1.00 0 0 -8 Hvacute
+endgate
+} def
+
+/Hvzcaron {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 -8 Hvvee
+1.00 0 0 0 Hvz
+endgate
+} def
+
+/Hvzdot {
+% 4 0 16 25 bbox
+begingate
+1.00 0 6 22 Hvperiod
+1.00 0 0 0 Hvz
+endgate
+} def
+
+/Hvtcaron {
+% 4 0 14 27 bbox
+begingate
+1.00 0 0 0 Hvt
+1.00 0 12 0 Hvapostrophe
+endgate
+} def
+
+/Hvscedil {
+% 4 -6 16 22 bbox
+begingate
+1.00 0 2 0 Hvcedilla
+1.00 0 0 0 Hvs
+endgate
+} def
+
+/HvRcaron {
+% 4 0 23 34 bbox
+begingate
+1.00 0 0 0 HvR
+1.00 0 2 2 Hvvee
+endgate
+} def
+
+/HvRacute {
+% 4 0 23 36 bbox
+begingate
+1.00 0 0 0 HvR
+1.00 0 0 4 Hvacute
+endgate
+} def
+
+/HvAbreve {
+% 4 0 24 32 bbox
+begingate
+1.00 0 0 0 HvA
+1.00 0 4 0 Hvuu
+endgate
+} def
+
+/HvLacute {
+% 4 0 20 36 bbox
+begingate
+1.00 0 0 0 HvL
+1.00 0 -4 4 Hvacute
+endgate
+} def
+
+/HvCacute {
+% 4 0 24 36 bbox
+begingate
+1.00 0 0 0 HvC
+1.00 0 8 4 Hvacute
+endgate
+} def
+
+/HvCcaron {
+% 4 0 24 34 bbox
+begingate
+1.00 0 0 0 HvC
+1.00 0 4 2 Hvvee
+endgate
+} def
+
+/HvEogonek {
+% 4 -5 22 31 bbox
+begingate
+1.00 0 0 0 HvE
+1.00 0 14 0 Hvced2
+endgate
+} def
+
+/HvEcaron {
+% 4 0 22 34 bbox
+begingate
+1.00 0 0 0 HvE
+1.00 0 4 2 Hvvee
+endgate
+} def
+
+/HvDcaron {
+% 4 0 24 34 bbox
+begingate
+1.00 0 0 0 HvD
+1.00 0 2 2 Hvvee
+endgate
+} def
+
+/HvNcaron {
+% 4 0 24 32 bbox
+begingate
+1.00 0 0 0 HvN
+1.00 0 4 0 Hvvee
+endgate
+} def
+
+/HvNacute {
+% 4 0 24 32 bbox
+begingate
+1.00 0 0 0 HvN
+1.00 0 4 0 Hvacute
+endgate
+} def
+
+/HvOuml2 {
+% 4 0 26 34 bbox
+begingate
+1.00 0 0 0 HvO
+1.00 0 8 2 Hvuml2
+endgate
+} def
+
+/HvUcirc {
+% 4 0 25 38 bbox
+begingate
+1.00 0 0 0 HvU
+1.00 0 4 4 Hvcirc
+endgate
+} def
+
+/HvUuml2 {
+% 4 0 25 34 bbox
+begingate
+1.00 0 0 0 HvU
+1.00 0 6 2 Hvuml2
+endgate
+} def
+
+/HvTcedil {
+% 4 -6 22 32 bbox
+begingate
+1.00 0 0 0 HvT
+1.00 0 4 0 Hvcedilla
+endgate
+} def
+
+/Hvracute {
+% 4 0 12 24 bbox
+begingate
+1.00 0 0 0 Hvr
+1.00 0 0 -8 Hvacute
+endgate
+} def
+
+/Hvrcaron {
+% 4 0 12 24 bbox
+begingate
+1.00 0 0 0 Hvr
+1.00 0 0 -8 Hvvee
+endgate
+} def
+
+/Hvabreve {
+% 4 0 18 23 bbox
+begingate
+1.00 0 0 0 Hva
+1.00 0 2 -9 Hvuu
+endgate
+} def
+
+/Hvlacute {
+% 3 0 7 36 bbox
+begingate
+1.00 0 0 0 Hvl
+1.00 0 -4 4 Hvacute
+endgate
+} def
+
+/Hvcacute {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvc
+1.00 0 4 -8 Hvacute
+endgate
+} def
+
+/Hvccaron {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvc
+1.00 0 2 -8 Hvvee
+endgate
+} def
+
+/Hveogonek {
+% 4 -5 18 21 bbox
+begingate
+1.00 0 6 0 Hvced2
+1.00 0 0 0 Hve
+endgate
+} def
+
+/Hvecaron {
+% 4 0 18 24 bbox
+begingate
+1.00 0 0 0 Hve
+1.00 0 2 -8 Hvvee
+endgate
+} def
+
+/Hvdcaron {
+% 4 0 22 27 bbox
+begingate
+1.00 0 0 0 Hvd
+1.00 0 20 0 Hvapostrophe
+endgate
+} def
+
+/Hvdbar {
+% 4 0 18 26 bbox
+begingate
+1.00 0 0 0 Hvd
+1.00 0 8 -8 Hvbar
+endgate
+} def
+
+/Hvncaron {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvn
+1.00 0 0 -8 Hvvee
+endgate
+} def
+
+/Hvnacute {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvn
+1.00 0 2 -8 Hvacute
+endgate
+} def
+
+/Hvucirc {
+% 4 0 16 26 bbox
+begingate
+1.00 0 0 0 Hvu
+1.00 0 2 -8 Hvcirc
+endgate
+} def
+
+/Hvuuml2 {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvu
+1.00 0 4 -8 Hvuml2
+endgate
+} def
+
+/Hvtcedil {
+% 4 -6 11 32 bbox
+begingate
+1.00 0 0 0 Hvt
+1.00 0 4 0 Hvcedilla
+endgate
+} def
+
+/Hvtogonek {
+% 4 -5 11 31 bbox
+begingate
+1.00 0 0 0 Hvt
+1.00 0 5 0 Hvced2
+endgate
+} def
+
+/Hvouml2 {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvo
+1.00 0 4 -8 Hvuml2
+endgate
+} def
+
+/Hvscaron {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvs
+1.00 0 0 -8 Hvvee
+endgate
+} def
+
+/HvTcaron {
+% 4 0 22 33 bbox
+begingate
+1.00 0 0 0 HvT
+1.00 0 3 1 Hvvee
+endgate
+} def
+
+/Hvdotacc {
+% 8 30 3 3 bbox
+begingate
+1.00 0 4 30 Hvperiod
+endgate
+} def
+
+% EndLib

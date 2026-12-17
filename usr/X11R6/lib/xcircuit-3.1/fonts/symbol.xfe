@@ -1,0 +1,42 @@
+% XCircuit Font encoding (XFE) file
+name:     Symbol
+file:     symbol.lps
+family:	  Symbol
+weight:	  normal
+shape:	  normal
+type:     PostScript
+encoding: Standard
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+Syspace Syexclam Syforall Sypound Syevery Sypercent Syampersand Sybacke 
+Sylparen Syrparen Syasterisk Syplus Sycomma Syminus Syperiod Syslash Syzero 
+Syone Sytwo Sythree Syfour Syfive Sysix Syseven Syeight Synine Sycolon Sysemi 
+Syless Syequal Symore Syquestion Syapprox SyAlpha SyBeta SyXi SyDelta 
+SyEpsilon SyPhi SyGamma SyEta SyIota SyaltTheta SyKappa SyLambda SyMu SyNu 
+SyOmicron SyPi SyTheta SyRho SySigma SyTau SyGrY SyaltSigma SyOmega SyChi 
+SyPsi SyZeta Sylbracket Sytherefore Syrbracket Syperp Syunderscore Syupneg 
+Syalpha Sybeta Sychi Sydelta Syepsilon Syphi Sygamma Syeta Syiota Syaltphi 
+Sykappa Sylambda Symu Synu Syomicron Sypi Sytheta Syrho Sysigma Sytau 
+Syupsilon Syaltomega Syomega Syxi Sypsi Syzeta Sylbrace Syvbar Syrbrace 
+Sytilde nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar SyUpsilon Syprime Syleq Syaslash Syinfty Syitf 
+Syclub Sydiamond Syheart Syspade Sylrarrow Sylarrow Syuarrow Syrarrow 
+Sydarrow Sydegree Sypm Sydprime Sygeq Sytimes Syprop Syderiv Sybullet Sydiv 
+Syneq Syteq Sysim Sydots Sylvbar Syhbar Syreturn Syaleph SyIfraktur SyRfraktur 
+Syweiers Sycircmult Sycircplus Sycircslash Syintersect Syunion Sypropsup
+Syreflsup Synotsub Sypropsub Syreflsub Syelement Synotelement
+Syangle Sydel Syrights Sycopy Sytrade Syproduct Sysqrt
+Sycdot Sylognot Syup Sydown Sydlrarrow Sydlarrow Syduparrow Sydrarrow 
+Syddownarrow Sylozenge Sylang Syrights Sycopy Sytrade Sysum
+Sylparentop Sylvbar Sylparenbot Sylbracktop Sylvbar Sylbrackbot
+Sylbracetop Sylvbrace Sylbracebot
+Sylvbar  nullchar Syrang Syint Syinttop Syvint Syintbot 
+Syrparentop Syrvbar Syrparenbot Syrbracktop Syrvbar Syrbrackbot
+Syrbracetop Syrvbrace Syrbracebot nullchar
+
+derived:   Symbol-Oblique      normal   italic     Special

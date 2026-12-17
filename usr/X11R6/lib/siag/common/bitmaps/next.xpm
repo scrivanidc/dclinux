@@ -1,0 +1,23 @@
+/* XPM */
+static char * next_xpm[] = {
+"16 16 4 1",
+" 	c None",
+".	c #FFFFFFFFFFFF",
+"X	c #000000000000",
+"o	c #00000000FFFF",
+"                ",
+" ..           X ",
+" .o..         X ",
+" .ooo..       X ",
+" .ooooo..     X ",
+" .ooooooo..   X ",
+" .ooooooooo.. X ",
+" .ooooooooooo.X ",
+" .oooooooooooXX ",
+" .oooooooooXX X ",
+" .oooooooXX   X ",
+" .oooooXX     X ",
+" .oooXX       X ",
+" .oXX         X ",
+" .X           X ",
+"                "};

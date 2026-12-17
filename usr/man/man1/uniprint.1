@@ -1,0 +1,131 @@
+.\" @(#)uniconv 1.1 97/11/5
+.TH UNIPRINT 1 "Nov 25 1997" "LINUX COMMANDS" "LINUX COMMANDS"
+.SH NAME
+.LP
+uniprint \- produce postscript output from unicode text for printing
+.SH SYNOPSIS
+.LP
+.B uniprint
+[
+.BI -o output-file
+]
+[
+.BI -P printer
+]
+[
+.BI -f truetype-font
+]
+[
+.BI -t tab-stops
+]
+[
+.BI -s font-size
+]
+[
+.BI -S header-font-size
+]
+[
+.BI -e body-encoding
+]
+[
+.BI -E header-encoding
+]
+[
+.BI -H header-string
+]
+[
+.I unicode-input-file
+]
+.LP
+.SH DESCRIPTION
+.LP
+.B  uniprint
+is a program form the yudit distribution. It makes a formatted poscript 
+output that can be saved or directly sent to the printer.
+The program needs a TrueType font that has unicode table in order  to 
+operate.
+.sp
+If you are running Linux you most probably have unicode truetype fonts,
+because there are very few vendors, if any. who give discount if you do not
+buy Windows. If you are running other Unices it is still possible to 
+get a freely available font. I have made ciberbit.ttf a default font for
+uniprint, mainly because it is freely downloadable from 
+http://www.bitstream.com/.
+.sp
+The postcript output contains all drawing information. No extra 
+fonts are needed, and it can be printed on any postscript printer.
+You may encounter probkems with old ghostview or old printers. I used
+this program with ghostscript 5.10 because 2.6.2 gave me stack overflow
+error.
+.LP
+.SH OPTIONS
+.TP
+.BI "-o " ouput-file
+Do not sent the output to the printer, put it in the file instead.
+If the 
+.B '-'
+character is specified, send the postscript data  to the standard output.
+.TP
+.BI "-P " Printer
+Send the postscript output to printer through the 'lpr -P Printer' 
+command. 
+.TP
+.BI "-f " truetype-font
+specifies the font to be used for printing. It must be a truetype font with
+the '.ttf' extension omitted. 
+The fonts are searched using  yudit.fontpath property 
+in ~/.yudit/yudit.properties or /usr/share/yudit/config/yudit.properties.
+directory where the font files are kept. 
+By default /usr/share/yudit/fonts is searched.
+.TP
+.BI "-t " tab-stops
+specifies the tabsize in character units. The character size is set
+to the widest glyph's width.
+.TP
+.BI "-s " font-size
+sets the size of the font for the text body in 
+.B points.
+.TP
+.BI "-S " heder-font-size
+sets the size of the font for the header in 
+.B points.
+If zero size is specified, no header is printed.
+.TP
+.BI "-e " encoding
+is the encoding of the input text. All encodings that are available for
+.B uniconv
+can be used except for 
+.B UCS2BE
+and
+.B UCS2LE.
+The default encoding is UTF8.
+.TP
+.BI "-E " header-encoding
+is the encoding of the header string. Similar to 
+.B -e
+option.
+.TP
+.BI "-H " header-string
+sets the string for the header.
+.TP
+.I unicode-input-file
+is an encoded unicode text file. If omitted the program takes the
+text from its standard input.
+
+.SH FILES
+~/.yudit/yudit.properties or /usr/share/yudit/config/yudit.properties
+can have yudit.fontpath and yudit.datapath properties. 
+The former is where the font files, the latter is where the map files 
+are kept.
+By default /usr/share/yudit/fonts is searched.
+.SH SEE ALSO
+.BR
+uniconv
+.SH AUTHOR
+.LP
+This program  was written by gsinai@iname.com (Gaspar Sinai), 
+using the code of 
+.B ttf2pfa 
+program that was written by Adrew Weeks.
+
+Tokyo, 2 January, 2001.

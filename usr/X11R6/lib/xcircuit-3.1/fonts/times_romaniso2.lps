@@ -1,0 +1,414 @@
+%! PostScript set of library objects for XCircuit
+%  Library name is: times_romaniso2
+%  Version: 2.0
+%
+
+% XCircuitLib font library
+/TRAogonek {
+% 4 -5 24 31 bbox
+begingate
+1.00 0 0 0 TRA
+1.00 0 16 0 TRced2
+endgate
+} def
+
+/TRLcaron {
+% 4 0 20 27 bbox
+begingate
+1.00 0 9 -4 TRapostrophe
+1.00 0 0 0 TRL
+endgate
+} def
+
+/TRScedil {
+% 4 -6 22 32 bbox
+begingate
+1.00 0 0 0 TRS
+1.00 0 4 0 TRcedilla
+endgate
+} def
+
+/TRSacute {
+% 4 0 22 36 bbox
+begingate
+1.00 0 0 0 TRS
+1.00 0 4 4 TRacute
+endgate
+} def
+
+/TRScaron {
+% 4 0 22 34 bbox
+begingate
+1.00 0 0 0 TRS
+1.00 0 4 2 TRvee
+endgate
+} def
+
+/TRZacute {
+% 4 0 22 34 bbox
+begingate
+1.00 0 0 0 TRZ
+1.00 0 2 2 TRacute
+endgate
+} def
+
+/TRZcaron {
+% 4 0 22 34 bbox
+begingate
+1.00 0 4 2 TRvee
+1.00 0 0 0 TRZ
+endgate
+} def
+
+/TRZdot {
+% 4 0 22 35 bbox
+begingate
+1.00 0 0 0 TRZ
+1.00 0 8 32 TRperiod
+endgate
+} def
+
+/TRaogonek {
+% 4 -5 19 21 bbox
+begingate
+1.00 0 0 0 TRa
+1.00 0 9 0 TRced2
+endgate
+} def
+
+/TRlcaron {
+% 3 0 7 27 bbox
+begingate
+1.00 0 0 0 TRl
+1.00 0 4 -4 TRapostrophe
+endgate
+} def
+
+/TRsacute {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRs
+1.00 0 0 -8 TRacute
+endgate
+} def
+
+/TRzacute {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRz
+1.00 0 0 -8 TRacute
+endgate
+} def
+
+/TRzcaron {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 -8 TRvee
+1.00 0 0 0 TRz
+endgate
+} def
+
+/TRzdot {
+% 4 0 16 25 bbox
+begingate
+1.00 0 4 22 TRperiod
+1.00 0 0 0 TRz
+endgate
+} def
+
+/TRtcaron {
+% 4 0 14 27 bbox
+begingate
+1.00 0 0 0 TRt
+1.00 0 8 -4 TRapostrophe
+endgate
+} def
+
+/TRscedil {
+% 4 -6 16 22 bbox
+begingate
+1.00 0 2 0 TRcedilla
+1.00 0 0 0 TRs
+endgate
+} def
+
+/TRRcaron {
+% 4 0 23 34 bbox
+begingate
+1.00 0 0 0 TRR
+1.00 0 2 2 TRvee
+endgate
+} def
+
+/TRRacute {
+% 4 0 23 36 bbox
+begingate
+1.00 0 0 0 TRR
+1.00 0 0 4 TRacute
+endgate
+} def
+
+/TRAbreve {
+% 4 0 24 32 bbox
+begingate
+1.00 0 0 0 TRA
+1.00 0 4 0 TRuu
+endgate
+} def
+
+/TRLacute {
+% 4 0 20 36 bbox
+begingate
+1.00 0 0 0 TRL
+1.00 0 -4 4 TRacute
+endgate
+} def
+
+/TRCacute {
+% 4 0 24 36 bbox
+begingate
+1.00 0 0 0 TRC
+1.00 0 8 4 TRacute
+endgate
+} def
+
+/TRCcaron {
+% 4 0 24 34 bbox
+begingate
+1.00 0 0 0 TRC
+1.00 0 4 2 TRvee
+endgate
+} def
+
+/TREogonek {
+% 4 -5 22 31 bbox
+begingate
+1.00 0 0 0 TRE
+1.00 0 14 0 TRced2
+endgate
+} def
+
+/TREcaron {
+% 4 0 22 34 bbox
+begingate
+1.00 0 0 0 TRE
+1.00 0 4 2 TRvee
+endgate
+} def
+
+/TRDcaron {
+% 4 0 24 34 bbox
+begingate
+1.00 0 0 0 TRD
+1.00 0 2 2 TRvee
+endgate
+} def
+
+/TRNcaron {
+% 4 0 24 32 bbox
+begingate
+1.00 0 0 0 TRN
+1.00 0 4 0 TRvee
+endgate
+} def
+
+/TRNacute {
+% 4 0 24 32 bbox
+begingate
+1.00 0 0 0 TRN
+1.00 0 4 0 TRacute
+endgate
+} def
+
+/TROuml2 {
+% 4 0 26 34 bbox
+begingate
+1.00 0 0 0 TRO
+1.00 0 8 2 TRuml2
+endgate
+} def
+
+/TRUcirc {
+% 4 0 25 38 bbox
+begingate
+1.00 0 0 0 TRU
+1.00 0 7 4 TRcirc
+endgate
+} def
+
+/TRUuml2 {
+% 4 0 25 34 bbox
+begingate
+1.00 0 0 0 TRU
+1.00 0 6 2 TRuml2
+endgate
+} def
+
+/TRTcedil {
+% 4 -6 22 32 bbox
+begingate
+1.00 0 0 0 TRT
+1.00 0 4 0 TRcedilla
+endgate
+} def
+
+/TRracute {
+% 4 0 12 24 bbox
+begingate
+1.00 0 0 0 TRr
+1.00 0 0 -8 TRacute
+endgate
+} def
+
+/TRrcaron {
+% 4 0 12 24 bbox
+begingate
+1.00 0 0 0 TRr
+1.00 0 0 -8 TRvee
+endgate
+} def
+
+/TRabreve {
+% 4 0 18 23 bbox
+begingate
+1.00 0 0 0 TRa
+1.00 0 2 -9 TRuu
+endgate
+} def
+
+/TRlacute {
+% 3 0 7 36 bbox
+begingate
+1.00 0 0 0 TRl
+1.00 0 -4 4 TRacute
+endgate
+} def
+
+/TRcacute {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRc
+1.00 0 4 -8 TRacute
+endgate
+} def
+
+/TRccaron {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRc
+1.00 0 2 -8 TRvee
+endgate
+} def
+
+/TReogonek {
+% 4 -5 18 21 bbox
+begingate
+1.00 0 6 0 TRced2
+1.00 0 0 0 TRe
+endgate
+} def
+
+/TRecaron {
+% 4 0 18 24 bbox
+begingate
+1.00 0 0 0 TRe
+1.00 0 2 -8 TRvee
+endgate
+} def
+
+/TRdcaron {
+% 4 0 22 27 bbox
+begingate
+1.00 0 0 0 TRd
+1.00 0 14 -4 TRapostrophe
+endgate
+} def
+
+/TRdbar {
+% 4 0 18 26 bbox
+begingate
+1.00 0 0 0 TRd
+1.00 0 6 -8 TRbar
+endgate
+} def
+
+/TRncaron {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRn
+1.00 0 0 -8 TRvee
+endgate
+} def
+
+/TRnacute {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRn
+1.00 0 2 -8 TRacute
+endgate
+} def
+
+/TRucirc {
+% 4 0 16 26 bbox
+begingate
+1.00 0 0 0 TRu
+1.00 0 0 -8 TRcirc
+endgate
+} def
+
+/TRuuml2 {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRu
+1.00 0 0 -8 TRuml2
+endgate
+} def
+
+/TRtcedil {
+% 4 -6 11 32 bbox
+begingate
+1.00 0 0 0 TRt
+1.00 0 0 0 TRcedilla
+endgate
+} def
+
+/TRtogonek {
+% 4 -5 11 31 bbox
+begingate
+1.00 0 0 0 TRt
+1.00 0 5 0 TRced2
+endgate
+} def
+
+/TRouml2 {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRo
+1.00 0 0 -8 TRuml2
+endgate
+} def
+
+/TRscaron {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 TRs
+1.00 0 0 -8 TRvee
+endgate
+} def
+
+/TRTcaron {
+% 4 0 22 33 bbox
+begingate
+1.00 0 0 0 TRT
+1.00 0 3 1 TRvee
+endgate
+} def
+
+/TRdotacc {
+% 8 30 3 3 bbox
+begingate
+1.00 0 4 30 TRperiod
+endgate
+} def
+
+% EndLib

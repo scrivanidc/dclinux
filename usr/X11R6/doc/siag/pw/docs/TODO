@@ -1,0 +1,57 @@
+
+Add a flag to each line, telling if it is the beginning of a paragraph.
+Currently this is determined through guessing based on the pattern of the
+text, which just isn't good enough.
+
+Don't allow moving below bottom of sheet.
+
+Improve RTF reader: line heights, colours, styles. The controls
+\colortbl, \cfN, \cbN.
+
+Make RTF writer up to par with the reader.
+
+Zoom.
+
+Keep track of page boundaries.
+
+Adjustable margins.
+
+Print settings, including landscape/portrait mode.
+
+Undo/Redo.
+
+Goto page.
+
+Find/Replace.
+
+Select All.
+
+Page header and footer.
+
+Hard page breaks.
+
+Insert time, date, page number, symbols, bullets, documents, table of contents.
+
+Style dialog for defining styles.
+
+Format dialog to replace fontsel.
+
+Adjustable frames.
+
+Add/remove styles on the fly.
+
+Write a Ruler widget, including adjustable tabs.
+
+Investigate the use of OLE-Storage by schwartz@cs.tu-berlin.de
+to access Microsoft formats
+
+Print sub- and superscript
+
+Individual per-buffer styles
+
+Horizontal adjustment in styles
+
+Print underlined text
+
+Scroll sideways.
+

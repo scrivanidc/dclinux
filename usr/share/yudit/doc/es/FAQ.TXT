@@ -1,0 +1,132 @@
+Preguntas Más Frecuentes sobre el editor unicode Yudit
+======================================================
+$Id: FAQ_ES-utf-8.TXT,v 1.3 2001/02/14 19:58:13 jr Exp jr $
+Versión:    2.3
+Autor:      Gaspar Sinai <gsinai@yudit.org>
+Fecha:      Tokyo 2001-01-20
+Traducción: Juan Rafael Fernández García <jrfern@bigfoot.com>
+
+Q1: ¿Cómo puedo volver a ver este FAQ?
+A1: Escriba ‘help’ en la línea de comandos. Del mismo modo que verá
+ una página de prueba si teclea ‘test’ en la línea de comandos.
+
+Q2: ¿Dónde puedo encontrar actualizaciones?
+A2: Descárguelas de  http://www.yudit.org/
+
+Q3: He pulsado el botón de Guardar y no hace nada. ¿Por qué?
+A3: Yudit tiene una línea de comandos. 
+  Lo más probable es que falte pulsar la tecla Intro.
+
+Q4: ¿Qué significa el mensaje [Salto de línea] que aparece a la derecha 
+  y que dice casi siempre “Unix”?
+A4: Las marcas de fin de línea son:
+ UNIX='\n'   - Salto de línea Unix
+ DOS='\r\n'  - Salto de línea DOS
+ MAC='\r'    - Salto de línea MAC
+ LS = U+2028 - Separador de línea unicode
+ PS = U+2029 - Separador de párrafo unicode
+ En Yudit pueden combinarse - puede crearse un fichero con saltos de 
+ línea DOS y Unix por ejemplo. Sin embargo debe evitarse mezclar los 
+ tipos de salto de línea en la medida de lo posible.
+
+Q5: ¿Cómo puedo averiguar la lista de codificaciones (opciones -e)?
+A5: Teclee ‘man uniconv’ o ‘uniconv -h’ en una ventana de shell. 
+
+Q6: ¿Cómo puedo añadir mi propio mapa de teclado?
+A6: Quizás el fichero ya exista en 
+		    /usr/share/yudit/data
+ en tal caso basta con añadirlo a 
+		    /usr/share/yudit/config/yudit.properties
+
+ De no existir, deberá convertir el fichero kmap fuente al formato 
+ binario:
+		    mytool -type kmap -kmap My.kmap -rkmap My.kmap  -write My.my
+
+ Después deberá copiar My.my a ~/.yudit/data
+		    cp My.my ~/.yudit/data
+
+ Por favor envíeme su fichero kmap fuente para incluirlo en la próxima
+ distribución. Si desea más información sobre los ficheros kmap,
+ consulte 
+	      /usr/share/yudit/doc/HOWTO-keymap.txt
+ El código fuente de los kmaps proporcionados con yudit está en
+	      /usr/share/yudit/src/
+ Advierta que los ficheros kmap pueden utilizarse como conversores
+ de texto y como mapas de fuentes también.
+
+Q7: ¿Cómo puedo ver los mensajes en mi propio idioma?
+A7: Descargue el código fuente y lea el fichero README.TXT. Le explica
+ cómo lograrlo. Por favor envíenme traducciones para que pueda incluirlas
+ en versiones futuras.
+
+Q8: ¿Cómo puedo añadir una fuente TrueType?
+A8: Haga un enlace simbólico o ponga la fuente en
+		    /usr/share/yudit/fonts
+ y añádala a “editor.fonts.TrueType”
+	    	/usr/share/yudit/config/yudit.properties
+ o sus propios ~/.yudit/fonts y ~/.yudit/yudit.properties
+
+Q9: ¿Habrá una versión para Windows?
+A9: Yudit utiliza un conjunto de librerías (toolkit) de ventanas
+ abstracto.
+ Esto hace posible y muy fácil portar Yudit a por ejemplo svgalib. 
+ Alguien al que le guste Windows y conozca c++ no tardaría más de una
+ semana. Visual Studio compila el paquete en su conjunto, las utilidades
+ de línea de comandos funcionan en su mayor parte, pero la interfaz
+ gráfica no lo hace porque no implementé las funciones de ventanas.
+ No tengo planeado hacerlo pero incluiré en las distribuciones de mi
+ programa todas las contribuciones de código que se hagan.
+
+Q10: ¿Qué tal editor unicode es Yudit?
+A10: He tratado de implementar el estándar unicode siempre que tenía
+ sentido.
+ Hay algunos trucos, por favor lea 
+		   /usr/share/yudit/doc/Yudit.bidi.txt
+ con información sobre el cumplimiento del aspecto bidireccional del
+ estándar.
+ La composición sería fácil de implementar (un simple método
+ insertar/STextData.cpp) pero no me gusta la idea
+ así que me limitaré a aplicar parches - si es que recibo alguno.
+
+Q11: He especificado 3 ficheros en la línea de comandos y ahora sólo
+ puedo ver uno.
+A11: Están en el búfer histórico. Si pulsa Flecha-Arriba (o Ctrl-k) o 
+ Flecha-Abajo (o Ctrl-j) en el área de entrada de comandos, puede
+ recorrer el fichero histórico.
+
+Q12: ¿Cuáles son las ligaduras de teclas predefinidas (hot-key
+ bindings)?
+A12: Puede ver la mayor parte de ellas - los cuadros amarillos de ayuda
+ las muestran subrayadas. La mayoría debería funcionar tanto con la tecla
+ Shift como con Alt.
+ El editor actualmente obedece a las siguientes ligaduras:
+
+ Escape - cambiar entre el modo de introducción de comandos y modo de
+          edición
+ Inicio (Home) - ir a la posición 1,1 del cursor
+ b - Página Abajo
+ f - Página Arriba
+ k - Arriba
+ n,j - Abajo
+ h - Izquierda
+ j - Derecha
+ m - Borrar la línea entera
+ x - Borrar selección
+ v - Pegar la última selección
+ Si mantiene presionadas las teclas Shift (o Meta, o ambas) mientras
+ mueve el cursor de texto, el texto quedará seleccionado.
+ Doble click del ratón selecciona una palabra, triple click selecciona
+ toda una línea.
+
+Q13: ¿Cómo puedo leer el contenido de un fichero binario de mapa de teclado?A13: Puede hacer un volcado del fuente del siguiente modo:
+		 mytool -my /usr/share/yudit/data/GreekBible.my \
+  		    -convert mys -write GreekBible.mys
+
+Q14: ¿Cómo puedo introducir fácilmente un caracter unicode?
+A14: Cambie la entrada a [unicode], e introduzca uxxxx o Uxxxxxxxx, donde x es
+ un número hexadecimal. 
+
+Q15: ¿Cómo puedo reemplazar texto?
+A15: En el área de comandos debe teclear
+		  replace texto-antiguo texto-nuevo
+ y pulse Intro para cada caso buscar/reemplazar.

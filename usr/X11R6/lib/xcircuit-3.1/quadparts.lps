@@ -1,0 +1,71 @@
+%! PostScript set of library objects for XCircuit
+%  Version: 2.5
+%  Library name is: quadparts
+%  Author: Tim Edwards <tim@brahms>
+%
+
+% XCircuitLib library built-in objects
+/quadnand {
+(?)  (1)  (1)  (2)  (3)  5 beginparm
+1 1.00 0 -48 -64 -48 -64 48 0 48 4 polygon
+1 1.00 56 0 8 0.00 360.00 xcarc
+1 1.00 0 0 48 -90.00 90.00 xcarc
+1.000 0.000 0.000 scb
+mark v5 {/Times-Roman cf} ctmk 4 0 1.00 64 0 pinlabel
+mark v3 {/Times-Roman cf} ctmk 7 0 1.00 -64 32 pinlabel
+mark v4 {/Times-Roman cf} ctmk 7 0 1.00 -64 -32 pinlabel
+sce
+mark v1 (pcb:U) {/Helvetica cf} ctmk 20 0 1.00 -80 -96 infolabel
+mark v2 (7400-) {/Helvetica cf} ctmk 21 0 0.50 0 0 label
+endgate
+} def
+
+[(?) (2) (4) (5) (6) ] /quadnand libinst
+[(?) (3) (9) (10) (8) ] /quadnand libinst
+[(?) (4) (12) (13) (11) ] /quadnand libinst
+
+/quadnor {
+(?)  (1)  (2)  (3)  (1)  5 beginparm
+1 1.00 -64 48 -35 48 2 polygon
+1 1.00 -64 -48 -35 -48 2 polygon
+1 1.00 -128 0 80 -37.00 37.00 xcarc
+1 1.00 56 0 8 0.00 360.00 xcarc
+1 1.00 -35 -48 96 30.00 90.00 xcarc
+1 1.00 -35 48 96 270.00 330.00 xcarc
+1.000 0.000 0.000 scb
+mark v5 {/Times-Roman cf} ctmk 4 0 1.00 64 0 pinlabel
+mark v3 {/Times-Roman cf} ctmk 7 0 1.00 -56 32 pinlabel
+mark v4 {/Times-Roman cf} ctmk 7 0 1.00 -56 -32 pinlabel
+sce
+mark v1 (pcb:U) {/Helvetica cf} ctmk 20 0 1.00 -64 -96 infolabel
+mark v2 (7402-) {/Helvetica cf} ctmk 21 0 0.50 0 0 label
+endgate
+} def
+
+[(?) (2) (5) (6) (4) ] /quadnor libinst
+[(?) (3) (8) (9) (10) ] /quadnor libinst
+[(?) (4) (11) (12) (13) ] /quadnor libinst
+
+
+/quador {
+(?)  (1)  (1)  (2)  (3)  5 beginparm
+1 1.00 -19 -48 96 30.00 90.00 xcarc
+1 1.00 -19 48 96 270.00 330.00 xcarc
+1 1.00 -112 0 80 -37.00 37.00 xcarc
+1 1.00 -48 48 -19 48 2 polygon
+1 1.00 -48 -48 -19 -48 2 polygon
+1.000 0.000 0.000 scb
+mark v5 {/Times-Roman cf} ctmk 4 0 1.00 64 0 pinlabel
+mark v3 {/Times-Roman cf} ctmk 7 0 1.00 -40 32 pinlabel
+mark v4 {/Times-Roman cf} ctmk 7 0 1.00 -40 -32 pinlabel
+sce
+mark v1 (pcb:U) {/Helvetica cf} ctmk 20 0 1.00 -64 -96 infolabel
+mark v2 (7432-) {/Helvetica cf} ctmk 21 0 0.50 16 0 label
+endgate
+} def
+
+[(?) (2) (4) (5) (6) ] /quador libinst
+[(?) (3) (9) (10) (8) ] /quador libinst
+[(?) (4) (12) (13) (11) ] /quador libinst
+
+% EndLib

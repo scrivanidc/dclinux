@@ -1,0 +1,1711 @@
+%! PostScript set of library objects for XCircuit
+%  Library name is: psfiles/fonts/helvetica.lps
+%  Version: 2.0
+%
+%
+
+% XCircuitLib library built-in objects
+/nullchar {
+% 0 0 24 32 bbox
+begingate
+0  1.00 0 0 0 32 24 32 24 0 4 polygon
+endgate
+} def
+
+/Hvspace {
+% 0 0 14 26 bbox
+begingate
+endgate
+} def
+
+/Hvexclam {
+% 5 -1 4 29 bbox
+begingate
+1  1.00 6 0 1 0.00 360.00 xcarc
+0  1.00 7 28 6 5 5 28 3 polygon
+endgate
+} def
+
+/Hvquote {
+% 5 21 10 6 bbox
+begingate
+0  1.00 5 27 6 21 7 27 3 polygon
+0  1.00 10 27 11 21 12 27 3 polygon
+endgate
+} def
+
+/Hvpound {
+% 3 0 19 26 bbox
+begingate
+1  1.00 4 17 20 17 2 polygon
+1  1.00 14 0 18 26 2 polygon
+1  1.00 6 0 10 26 2 polygon
+1  1.00 3 9 19 9 2 polygon
+endgate
+} def
+
+/Hvdollar {
+% 3 -4 20 30 bbox
+begingate
+1  1.00 4 4 5 2 9 0 13 0 17 2 19 4 19 7 17 10 6 12 3 15 3 18 5 20 9 22 13 22 
+17 20 18 18 16 polygon
+1  1.00 11 -4 11 26 2 polygon
+endgate
+} def
+
+/Hvpercent {
+% 3 0 20 25 bbox
+begingate
+1  1.00 13 0 11 2 11 6 13 8 15 8 17 6 17 2 15 0 13 0 9 polygon
+1  1.00 3 0 17 25 2 polygon
+1  1.00 5 17 3 19 3 23 5 25 7 25 9 23 9 19 7 17 5 17 9 polygon
+endgate
+} def
+
+/Hvampersand {
+% 3 0 20 26 bbox
+begingate
+1  1.00 19 0 5 20 5 24 7 26 11 26 13 24 13 20 11 18 5 14 3 10 3 6 5 2 9 0 11 0 
+15 2 18 5 19 8 17 polygon
+endgate
+} def
+
+/Hvperiod {
+% 4 0 6 3 bbox
+begingate
+240  1.00 4 3 4 0 7 0 7 3 4 polygon
+endgate
+} def
+
+/Hvapostrophe {
+% 3 20 8 7 bbox
+begingate
+1  1.00 4 20 6 22 6 24 3 polygon
+1.00 0 -1 24 Hvperiod
+endgate
+} def
+
+/Hvlparen {
+% 4 -5 7 32 bbox
+begingate
+1  1.00 10 -5 6 0 4 6 4 16 6 22 10 27 6 polygon
+endgate
+} def
+
+/Hvrparen {
+% 4 -5 10 32 bbox
+begingate
+1  1.00 4 -5 8 0 10 6 10 16 8 22 4 27 6 polygon
+endgate
+} def
+
+/Hvasterisk {
+% 3 14 12 18 bbox
+begingate
+1  1.00 8 18 8 22 2 polygon
+1  1.00 8 18 13 20 2 polygon
+1  1.00 8 18 3 20 2 polygon
+1  1.00 8 18 5 14 2 polygon
+1  1.00 8 18 11 14 2 polygon
+endgate
+} def
+
+/Hvplus {
+% 2 6 22 12 bbox
+begingate
+1  1.00 10 4 10 20 2 polygon
+1  1.00 2 12 18 12 2 polygon
+endgate
+} def
+
+/Hvcomma {
+% 8 -4 5 6 bbox
+begingate
+1.00 0 4 -24 Hvapostrophe
+endgate
+} def
+
+/Hvminus {
+% 2 12 20 0 bbox
+begingate
+1  1.00 4 12 16 12 2 polygon
+endgate
+} def
+
+/Hvslash {
+% 4 0 10 26 bbox
+begingate
+1  1.00 4 0 14 26 2 polygon
+endgate
+} def
+
+/Hvzero {
+% 4 0 18 26 bbox
+begingate
+1  1.00 10 0 6 4 4 10 4 16 6 22 10 26 16 26 20 22 22 16 22 10 20 4 16 0 10 0 
+13 polygon
+endgate
+} def
+
+/Hvone {
+% 5 0 9 26 bbox
+begingate
+1  1.00 10 0 10 26 8 22 5 20 4 polygon
+endgate
+} def
+
+/Hvtwo {
+% 4 0 19 26 bbox
+begingate
+1  1.00 22 0 4 0 8 4 20 12 22 16 22 20 20 24 16 26 12 26 8 24 6 22 11 polygon
+endgate
+} def
+
+/Hvthree {
+% 4 0 16 26 bbox
+begingate
+1  1.00 4 4 6 2 10 0 14 0 18 2 20 6 20 10 16 14 12 14 9 polygon
+1  1.00 16 14 20 18 20 20 18 24 14 26 10 26 6 24 4 22 8 polygon
+endgate
+} def
+
+/Hvfour {
+% 4 0 21 26 bbox
+begingate
+1  1.00 20 0 20 26 4 8 22 8 4 polygon
+endgate
+} def
+
+/Hvfive {
+% 4 0 18 26 bbox
+begingate
+1  1.00 4 2 8 0 14 0 18 2 20 6 20 12 18 16 14 18 8 18 4 16 6 26 18 26 
+12 polygon
+endgate
+} def
+
+/Hvsix {
+% 4 0 18 26 bbox
+begingate
+1  1.00 20 24 16 26 10 26 6 22 4 16 4 10 6 4 10 0 16 0 20 2 22 6 22 12 20 16 
+16 18 10 18 6 16 4 14 17 polygon
+endgate
+} def
+
+/Hvseven {
+% 4 0 16 26 bbox
+begingate
+1  1.00 10 0 10 4 12 12 20 26 4 26 5 polygon
+endgate
+} def
+
+/Hveight {
+% 4 0 20 26 bbox
+begingate
+1  1.00 10 0 6 2 4 4 4 8 8 12 18 16 20 20 20 22 16 26 10 26 6 22 6 20 8 16 
+18 12 22 8 22 4 20 2 16 0 10 0 19 polygon
+endgate
+} def
+
+/Hvnine {
+% 4 0 18 26 bbox
+begingate
+1  1.00 6 2 10 0 16 0 20 4 22 10 22 18 20 24 16 26 10 26 6 24 4 20 4 16 6 12 
+10 10 16 10 20 12 22 14 17 polygon
+endgate
+} def
+
+/Hvcolon {
+% 4 0 9 11 bbox
+begingate
+1.00 0 2 14 Hvperiod
+1.00 0 2 0 Hvperiod
+endgate
+} def
+
+/Hvsemi {
+% 4 -4 6 23 bbox
+begingate
+1.00 0 0 16 Hvperiod
+1.00 0 1 -24 Hvapostrophe
+endgate
+} def
+
+/Hvless {
+% 4 6 20 12 bbox
+begingate
+1  1.00 19 5 4 12 19 19 3 polygon
+endgate
+} def
+
+/Hvequal {
+% 2 8 19 6 bbox
+begingate
+1  1.00 4 8 20 8 2 polygon
+1  1.00 4 14 20 14 2 polygon
+endgate
+} def
+
+/Hvmore {
+% 4 6 20 12 bbox
+begingate
+1  1.00 4 5 20 12 4 19 3 polygon
+endgate
+} def
+
+/Hvquestion {
+% 4 0 20 26 bbox
+begingate
+1.00 0 4 0 Hvperiod
+1  1.00 4 22 8 26 14 26 18 22 18 18 16 14 12 12 10 10 10 8 9 polygon
+endgate
+} def
+
+/Hvat {
+% 4 0 30 26 bbox
+begingate
+1  1.00 26 2 18 0 14 0 10 2 6 6 4 10 4 16 6 20 10 24 14 26 20 26 24 24 28 20 
+30 16 30 12 28 8 26 6 24 5 21 5 20 8 22 20 21 polygon
+1  1.00 21 16 20 19 17 20 14 19 11 15 11 10 14 7 17 6 20 7 9 polygon
+endgate
+} def
+
+/HvA {
+% 4 0 24 26 bbox
+begingate
+1  1.00 4 0 14 26 24 0 3 polygon
+1  1.00 8 10 20 10 2 polygon
+endgate
+} def
+
+/HvB {
+% 4 0 23 26 bbox
+begingate
+1  1.00 4 0 4 26 14 26 19 24 21 20 21 18 17 14 4 14 8 polygon
+1  1.00 4 0 17 0 21 2 23 6 23 8 21 12 17 14 7 polygon
+endgate
+} def
+
+/HvC {
+% 4 0 24 26 bbox
+begingate
+1  1.00 18 0 12 0 6 4 4 10 4 16 6 22 12 26 18 26 24 22 9 polygon
+1  1.00 18 0 24 4 2 polygon
+endgate
+} def
+
+/HvD {
+% 4 0 24 26 bbox
+begingate
+1  1.00 4 0 16 0 22 4 24 10 24 16 22 22 16 26 4 26 4 0 9 polygon
+endgate
+} def
+
+/HvE {
+% 4 0 22 26 bbox
+begingate
+1  1.00 22 0 4 0 4 26 22 26 4 polygon
+1  1.00 4 14 18 14 2 polygon
+endgate
+} def
+
+/HvF {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 0 4 26 20 26 3 polygon
+1  1.00 4 14 16 14 2 polygon
+endgate
+} def
+
+/HvG {
+% 4 0 26 26 bbox
+begingate
+1  1.00 18 0 12 0 6 4 4 10 4 16 6 22 12 26 18 26 24 22 9 polygon
+1  1.00 18 0 24 2 26 6 26 12 18 12 5 polygon
+endgate
+} def
+
+/HvH {
+% 4 0 27 26 bbox
+begingate
+1  1.00 4 0 4 26 2 polygon
+1  1.00 23 0 23 26 2 polygon
+1  1.00 4 14 23 14 2 polygon
+endgate
+} def
+
+/HvI {
+% 6 0 5 26 bbox
+begingate
+1  1.00 6 0 6 26 2 polygon
+endgate
+} def
+
+/HvJ {
+% 4 0 21 26 bbox
+begingate
+1  1.00 4 6 6 2 10 0 12 0 16 2 18 6 18 26 7 polygon
+endgate
+} def
+
+/HvK {
+% 4 0 22 26 bbox
+begingate
+1  1.00 4 0 4 26 2 polygon
+1  1.00 22 26 4 10 2 polygon
+1  1.00 22 0 10 14 2 polygon
+endgate
+} def
+
+/HvL {
+% 4 0 20 26 bbox
+begingate
+1  1.00 4 26 4 0 20 0 3 polygon
+endgate
+} def
+
+/HvM {
+% 4 0 28 26 bbox
+begingate
+1  1.00 4 0 4 26 16 0 28 26 28 0 5 polygon
+endgate
+} def
+
+/HvN {
+% 4 0 24 26 bbox
+begingate
+1  1.00 4 0 4 26 24 0 24 26 4 polygon
+endgate
+} def
+
+/HvO {
+% 4 0 26 26 bbox
+begingate
+1  1.00 18 0 12 0 6 4 4 10 4 16 6 22 12 26 18 26 24 22 9 polygon
+1  1.00 18 0 24 4 26 10 26 16 24 22 5 polygon
+endgate
+} def
+
+/HvP {
+% 4 0 21 26 bbox
+begingate
+1  1.00 4 0 4 26 17 26 21 22 21 18 17 14 4 14 7 polygon
+endgate
+} def
+
+/HvQ {
+% 4 0 26 26 bbox
+begingate
+1  1.00 23 0 14 6 2 polygon
+1.00 0 0 0 HvO
+endgate
+} def
+
+/HvR {
+% 4 0 23 26 bbox
+begingate
+1  1.00 4 0 4 26 17 26 21 22 21 18 17 14 4 14 7 polygon
+1  1.00 12 14 23 0 2 polygon
+endgate
+} def
+
+/HvS {
+% 4 0 22 26 bbox
+begingate
+1  1.00 4 6 6 2 10 0 16 0 20 2 22 6 22 8 18 12 6 18 4 20 4 22 6 24 10 26 16 26 
+20 24 15 polygon
+endgate
+} def
+
+/HvT {
+% 4 0 22 26 bbox
+begingate
+1  1.00 13 0 13 26 2 polygon
+1  1.00 4 26 22 26 2 polygon
+endgate
+} def
+
+/HvU {
+% 4 0 25 26 bbox
+begingate
+1  1.00 4 26 4 8 6 4 8 2 12 0 17 0 21 2 23 4 25 8 25 26 10 polygon
+endgate
+} def
+
+/HvV {
+% 4 0 26 26 bbox
+begingate
+1  1.00 4 26 15 0 26 26 3 polygon
+endgate
+} def
+
+/HvW {
+% 4 0 36 26 bbox
+begingate
+1  1.00 4 26 12 0 20 26 28 0 36 26 5 polygon
+endgate
+} def
+
+/HvX {
+% 4 0 24 26 bbox
+begingate
+1  1.00 4 0 24 26 2 polygon
+1  1.00 4 26 24 0 2 polygon
+endgate
+} def
+
+/HvY {
+% 4 0 24 26 bbox
+begingate
+1  1.00 4 26 14 14 14 0 3 polygon
+1  1.00 24 26 14 14 2 polygon
+endgate
+} def
+
+/HvZ {
+% 4 0 22 26 bbox
+begingate
+1  1.00 4 26 22 26 4 0 22 0 4 polygon
+endgate
+} def
+
+/Hvlbracket {
+% 4 -2 5 30 bbox
+begingate
+1  1.00 10 -2 4 -2 4 28 10 28 4 polygon
+endgate
+} def
+
+/Hvbackslash {
+% 4 0 10 26 bbox
+begingate
+1  1.00 14 0 4 26 2 polygon
+endgate
+} def
+
+/Hvrbracket {
+% 4 -2 6 30 bbox
+begingate
+1  1.00 4 -2 10 -2 10 28 4 28 4 polygon
+endgate
+} def
+
+/Hvcaret {
+% 4 20 12 6 bbox
+begingate
+1  1.00 4 20 10 26 16 20 3 polygon
+endgate
+} def
+
+/Hvunderscore {
+% 4 0 20 0 bbox
+begingate
+1  1.00 4 0 24 0 2 polygon
+endgate
+} def
+
+/Hva {
+% 4 0 18 16 bbox
+begingate
+1  1.00 20 0 18 2 18 12 14 16 8 16 6 14 6 polygon
+1  1.00 18 2 14 0 8 0 4 2 4 4 8 8 18 8 7 polygon
+endgate
+} def
+
+/Hvb {
+% 4 0 16 26 bbox
+begingate
+1  1.00 4 0 4 26 2 polygon
+1  1.00 4 2 8 0 12 0 16 2 18 6 18 10 16 14 12 16 8 16 4 14 10 polygon
+endgate
+} def
+
+/Hvc {
+% 4 0 16 16 bbox
+begingate
+1  1.00 18 2 14 0 10 0 6 2 4 6 4 10 6 14 10 16 14 16 18 14 10 polygon
+endgate
+} def
+
+/Hvd {
+% 4 0 16 26 bbox
+begingate
+1  1.00 18 2 14 0 10 0 6 2 4 6 4 10 6 14 10 16 14 16 18 14 10 polygon
+1  1.00 18 0 18 26 2 polygon
+endgate
+} def
+
+/Hve {
+% 4 0 18 16 bbox
+begingate
+1  1.00 18 2 14 0 10 0 6 2 4 6 4 10 6 14 10 16 14 16 18 14 10 polygon
+1  1.00 4 8 20 8 20 10 18 14 4 polygon
+endgate
+} def
+
+/Hvf {
+% 4 0 12 26 bbox
+begingate
+1  1.00 8 0 8 24 10 26 14 26 4 polygon
+1  1.00 4 18 12 18 2 polygon
+endgate
+} def
+
+/Hvg {
+% 4 -6 16 22 bbox
+begingate
+1  1.00 18 2 14 0 10 0 6 2 4 6 4 10 6 14 10 16 14 16 18 14 10 polygon
+1  1.00 6 -4 8 -6 14 -6 18 -4 18 16 5 polygon
+endgate
+} def
+
+/Hvh {
+% 4 0 16 26 bbox
+begingate
+1  1.00 4 0 4 26 2 polygon
+1  1.00 4 14 8 16 14 16 18 12 18 0 5 polygon
+endgate
+} def
+
+/Hvi {
+% 6 0 2 22 bbox
+begingate
+1  1.00 6 0 6 16 2 polygon
+1  1.00 6 21 6 22 2 polygon
+endgate
+} def
+
+/Hvj {
+% 1 -6 10 28 bbox
+begingate
+1  1.00 1 -6 4 -6 6 -4 6 16 4 polygon
+1  1.00 6 21 6 22 2 polygon
+endgate
+} def
+
+/Hvk {
+% 4 0 16 26 bbox
+begingate
+1  1.00 4 0 4 26 2 polygon
+1  1.00 4 8 16 16 2 polygon
+1  1.00 18 0 8 10 2 polygon
+endgate
+} def
+
+/Hvl {
+% 3 0 6 26 bbox
+begingate
+1  1.00 3 0 3 26 2 polygon
+endgate
+} def
+
+/Hvm {
+% 4 0 30 16 bbox
+begingate
+1  1.00 4 0 4 16 2 polygon
+1  1.00 4 14 9 16 14 16 17 14 17 0 5 polygon
+1  1.00 17 14 22 16 27 16 30 14 30 0 5 polygon
+endgate
+} def
+
+/Hvn {
+% 4 0 16 16 bbox
+begingate
+1  1.00 4 0 4 16 2 polygon
+1  1.00 4 14 8 16 14 16 18 12 18 0 5 polygon
+endgate
+} def
+
+/Hvo {
+% 4 0 16 16 bbox
+begingate
+1  1.00 10 0 6 2 4 6 4 10 6 14 10 16 12 16 16 14 18 10 18 6 16 2 12 0 10 0 
+13 polygon
+endgate
+} def
+
+/Hvp {
+% 4 -6 16 22 bbox
+begingate
+1  1.00 4 2 8 0 12 0 16 2 18 6 18 10 16 14 12 16 8 16 4 14 10 polygon
+1  1.00 4 16 4 -6 2 polygon
+endgate
+} def
+
+/Hvq {
+% 4 -6 17 22 bbox
+begingate
+1  1.00 18 2 14 0 10 0 6 2 4 6 4 10 6 14 10 16 14 16 18 14 10 polygon
+1  1.00 18 16 18 -6 2 polygon
+endgate
+} def
+
+/Hvr {
+% 4 0 12 16 bbox
+begingate
+1  1.00 4 0 4 16 2 polygon
+1  1.00 4 14 8 16 12 16 14 14 4 polygon
+endgate
+} def
+
+/Hvs {
+% 4 0 16 16 bbox
+begingate
+1  1.00 4 2 8 0 14 0 18 2 18 4 16 6 6 10 4 12 4 14 8 16 14 16 18 14 12 polygon
+endgate
+} def
+
+/Hvt {
+% 4 0 10 26 bbox
+begingate
+1  1.00 4 18 12 18 2 polygon
+1  1.00 8 26 8 2 10 0 12 0 4 polygon
+endgate
+} def
+
+/Hvu {
+% 4 0 16 16 bbox
+begingate
+1  1.00 4 16 4 4 8 0 14 0 18 2 5 polygon
+1  1.00 18 0 18 16 2 polygon
+endgate
+} def
+
+/Hvv {
+% 4 0 18 16 bbox
+begingate
+1  1.00 4 16 12 0 20 16 3 polygon
+endgate
+} def
+
+/Hvw {
+% 4 0 26 16 bbox
+begingate
+1  1.00 4 16 10 0 16 16 22 0 28 16 5 polygon
+endgate
+} def
+
+/Hvx {
+% 4 0 16 16 bbox
+begingate
+1  1.00 4 0 18 16 2 polygon
+1  1.00 4 16 18 0 2 polygon
+endgate
+} def
+
+/Hvy {
+% 4 -6 16 22 bbox
+begingate
+1  1.00 4 16 12 1 2 polygon
+1  1.00 18 16 10 -4 8 -6 6 -6 4 polygon
+endgate
+} def
+
+/Hvz {
+% 4 0 16 16 bbox
+begingate
+1  1.00 4 16 18 16 4 0 18 0 4 polygon
+endgate
+} def
+
+/Hvlbrace {
+% 4 -4 11 32 bbox
+begingate
+1  1.00 10 -4 8 -4 6 -2 6 10 4 12 6 14 6 26 8 28 10 28 9 polygon
+endgate
+} def
+
+/Hvvbar {
+% 6 -2 5 30 bbox
+begingate
+1  1.00 6 -2 6 28 2 polygon
+endgate
+} def
+
+/Hvrbrace {
+% 4 -4 9 32 bbox
+begingate
+1  1.00 4 -4 6 -4 8 -2 8 10 10 12 8 14 8 26 6 28 4 28 9 polygon
+endgate
+} def
+
+/Hvtilde {
+% 2 12 19 2 bbox
+begingate
+1  1.00 4 12 6 14 10 14 14 12 18 12 20 14 6 polygon
+endgate
+} def
+
+/Hvupexclam {
+% 5 0 8 29 bbox
+begingate
+1.00 -181 0 28 Hvexclam
+endgate
+} def
+
+/Hvcent {
+% 4 -6 17 28 bbox
+begingate
+1  1.00 4 -6 18 22 2 polygon
+1.00 0 0 0 Hvc
+endgate
+} def
+
+/Hvlb {
+% 4 0 18 26 bbox
+begingate
+1  1.00 22 2 20 0 17 0 12 2 7 2 4 0 6 polygon
+1  1.00 5 14 15 14 2 polygon
+1  1.00 7 2 10 4 11 9 9 18 9 21 12 25 16 26 18 25 20 23 9 polygon
+endgate
+} def
+
+/Hvaslash {
+% 4 0 14 26 bbox
+begingate
+1  1.00 4 0 18 26 2 polygon
+endgate
+} def
+
+/Hvyen {
+% 2 0 20 26 bbox
+begingate
+1.00 0 -2 0 HvY
+1  1.00 4 8 20 8 2 polygon
+1  1.00 4 14 20 14 2 polygon
+endgate
+} def
+
+/Hvitf {
+% 0 -6 18 32 bbox
+begingate
+1  1.00 4 18 14 18 2 polygon
+1  1.00 0 -6 4 -6 6 -4 10 24 12 26 14 26 16 24 7 polygon
+endgate
+} def
+
+/Hvsy1 {
+% 4 -6 12 32 bbox
+begingate
+1  1.00 4 -2 6 -6 10 -6 14 -2 14 0 6 8 4 12 4 14 8 18 9 polygon
+1  1.00 12 2 16 6 16 8 14 12 6 20 6 22 10 26 14 26 16 22 9 polygon
+endgate
+} def
+
+/Hvsy2 {
+% 4 0 16 16 bbox
+begingate
+1  1.00 12 8 8 0.00 360.00 xcarc
+1  1.00 4 16 6 14 2 polygon
+1  1.00 18 2 20 0 2 polygon
+1  1.00 4 0 6 2 2 polygon
+1  1.00 18 14 20 16 2 polygon
+endgate
+} def
+
+/Hvapos2 {
+% 8 24 2 8 bbox
+begingate
+240  1.00 10 32 10 28 9 24 8 28 8 32 5 polygon
+endgate
+} def
+
+/Hvlqt {
+% 6 22 12 7 bbox
+begingate
+1.00 180 12 49 Hvapostrophe
+1.00 180 18 49 Hvapostrophe
+endgate
+} def
+
+/Hvlgqt {
+% 4 4 14 14 bbox
+begingate
+1  1.00 10 4 4 11 10 18 3 polygon
+1  1.00 16 4 10 11 16 18 3 polygon
+endgate
+} def
+
+/Hvlsang {
+% 4 4 8 14 bbox
+begingate
+1  1.00 10 4 4 11 10 18 3 polygon
+endgate
+} def
+
+/Hvrsang {
+% 6 4 8 14 bbox
+begingate
+1  1.00 6 4 12 11 6 18 3 polygon
+endgate
+} def
+
+/Hvfi {
+% 2 0 26 26 bbox
+begingate
+1.00 0 0 0 Hvf
+1.00 0 10 0 Hvi
+endgate
+} def
+
+/Hvfl {
+% 4 0 26 26 bbox
+begingate
+1.00 0 0 0 Hvf
+1.00 0 12 0 Hvl
+endgate
+} def
+
+/Hvdag {
+% 4 0 12 24 bbox
+begingate
+1  1.00 10 0 10 24 2 polygon
+1  1.00 4 18 16 18 2 polygon
+endgate
+} def
+
+/Hvddag {
+% 4 0 12 24 bbox
+begingate
+1  1.00 10 0 10 24 2 polygon
+1  1.00 4 18 16 18 2 polygon
+1  1.00 4 6 16 6 2 polygon
+endgate
+} def
+
+/Hvdot {
+% 8 22 3 3 bbox
+begingate
+1.00 0 4 22 Hvperiod
+endgate
+} def
+
+/Hvpara {
+% 4 0 15 26 bbox
+begingate
+1  1.00 11 0 11 26 2 polygon
+1  1.00 16 0 16 26 2 polygon
+1  1.00 11 26 19 26 2 polygon
+240  1.00 11 19 7 90.00 270.00 xcarc
+endgate
+} def
+
+/Hvbullet {
+% 4 11 8 8 bbox
+begingate
+241  1.00 8 15 4 0.00 360.00 xcarc
+endgate
+} def
+
+/Hvcomma2 {
+% 6 -4 3 7 bbox
+begingate
+1.00 0 3 -24 Hvapostrophe
+endgate
+} def
+
+/Hvrqt2 {
+% 6 -4 12 7 bbox
+begingate
+1.00 0 3 -24 Hvapostrophe
+1.00 0 9 -24 Hvapostrophe
+endgate
+} def
+
+/Hvrqt {
+% 7 20 12 7 bbox
+begingate
+1.00 0 1 24 Hvrqt2
+endgate
+} def
+
+/Hvrgqt {
+% 4 4 14 14 bbox
+begingate
+1  1.00 4 4 10 11 4 18 3 polygon
+1  1.00 10 4 16 11 10 18 3 polygon
+endgate
+} def
+
+/Hvdots {
+% 6 0 30 3 bbox
+begingate
+1.00 0 2 0 Hvperiod
+1.00 0 14 0 Hvperiod
+1.00 0 26 0 Hvperiod
+endgate
+} def
+
+/Hvperzer {
+% 1 0 26 25 bbox
+begingate
+1  1.00 20 0 18 2 18 6 20 8 22 8 24 6 24 2 22 0 20 0 9 polygon
+1.00 0 -2 0 Hvpercent
+endgate
+} def
+
+/Hvuqest {
+% 4 0 16 26 bbox
+begingate
+1.00 180 22 26 Hvquestion
+endgate
+} def
+
+/Hvgrave {
+% 6 27 8 5 bbox
+begingate
+0  1.00 6 32 12 27 9 32 3 polygon
+endgate
+} def
+
+/Hvacute {
+% 8 27 6 5 bbox
+begingate
+1.00 -1 20 0 Hvgrave
+endgate
+} def
+
+/Hvhat {
+% 6 28 8 4 bbox
+begingate
+1  1.00 6 28 10 32 14 28 3 polygon
+endgate
+} def
+
+/Hvtilchar {
+% 6 29 8 3 bbox
+begingate
+1  1.00 6 29 8 32 9 32 11 29 12 29 14 32 6 polygon
+endgate
+} def
+
+/Hvbar {
+% 6 30 8 0 bbox
+begingate
+1  1.00 6 30 14 30 2 polygon
+endgate
+} def
+
+/Hvuu {
+% 5 29 10 3 bbox
+begingate
+1  1.00 5 32 7 30 10 29 13 30 15 32 5 polygon
+endgate
+} def
+
+/Hvumlaut {
+% 5 29 11 3 bbox
+begingate
+1.00 0 1 29 Hvperiod
+1.00 0 9 29 Hvperiod
+endgate
+} def
+
+/Hvcirc {
+% 6 26 8 8 bbox
+begingate
+1  1.00 10 30 4 0.00 360.00 xcarc
+endgate
+} def
+
+/Hvcedilla {
+% 7 -6 4 6 bbox
+begingate
+1  1.00 9 0 7 -2 11 -4 9 -6 4 polygon
+endgate
+} def
+
+/Hvuml2 {
+% 4 27 12 5 bbox
+begingate
+0  1.00 8 32 4 27 10 32 3 polygon
+0  1.00 14 32 10 27 16 32 3 polygon
+endgate
+} def
+
+/Hvced2 {
+% 6 -5 4 5 bbox
+begingate
+1  1.00 7 0 6 -3 8 -5 10 -4 4 polygon
+endgate
+} def
+
+/Hvvee {
+% 6 28 8 4 bbox
+begingate
+1  1.00 6 32 10 28 14 32 3 polygon
+endgate
+} def
+
+/HvOslash {
+% 4 0 22 26 bbox
+begingate
+1  1.00 4 0 24 26 2 polygon
+1.00 0 0 0 HvO
+endgate
+} def
+
+/Hvosl {
+% 4 0 14 16 bbox
+begingate
+1  1.00 4 0 18 16 2 polygon
+1.00 0 0 0 Hvo
+endgate
+} def
+
+/Hvsset {
+% 4 0 14 26 bbox
+begingate
+1  1.00 4 0 4 20 6 25 9 26 13 26 16 24 17 21 16 18 12 15 9 polygon
+1  1.00 12 15 16 12 18 8 18 3 14 0 10 0 7 3 7 polygon
+endgate
+} def
+
+/HvAgrave {
+% 4 0 20 33 bbox
+begingate
+1.00 0 0 0 HvA
+1.00 0 4 1 Hvgrave
+endgate
+} def
+
+/HvAacute {
+% 4 0 22 34 bbox
+begingate
+1.00 0 0 0 HvA
+1.00 0 4 2 Hvacute
+endgate
+} def
+
+/HvAcircum {
+% 4 0 22 33 bbox
+begingate
+1.00 0 0 0 HvA
+1.00 0 4 1 Hvhat
+endgate
+} def
+
+/HvAtilde {
+% 4 0 22 33 bbox
+begingate
+1.00 0 0 0 HvA
+1.00 0 4 1 Hvtilchar
+endgate
+} def
+
+/HvAdier {
+% 4 0 22 33 bbox
+begingate
+1.00 0 0 0 HvA
+1.00 0 4 1 Hvumlaut
+endgate
+} def
+
+/HvAring {
+% 4 0 22 36 bbox
+begingate
+1.00 0 0 0 HvA
+1.00 0 4 2 Hvcirc
+endgate
+} def
+
+/HvEgrave {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 HvE
+1.00 0 2 2 Hvgrave
+endgate
+} def
+
+/HvEacute {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 HvE
+1.00 0 1 2 Hvacute
+endgate
+} def
+
+/HvEcircum {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 HvE
+1.00 0 3 2 Hvhat
+endgate
+} def
+
+/HvEdier {
+% 4 0 20 33 bbox
+begingate
+1.00 0 0 0 HvE
+1.00 0 2 1 Hvumlaut
+endgate
+} def
+
+/HvCcedil {
+% 4 -6 24 32 bbox
+begingate
+1.00 0 0 0 HvC
+1.00 0 6 0 Hvcedilla
+endgate
+} def
+
+/HvIgrave {
+% -8 0 30 34 bbox
+begingate
+1.00 0 0 0 HvI
+1.00 0 -4 2 Hvgrave
+endgate
+} def
+
+/HvIacute {
+% -4 0 20 34 bbox
+begingate
+1.00 0 4 0 HvI
+1.00 0 -1 2 Hvacute
+endgate
+} def
+
+/HvIcircum {
+% -4 0 20 33 bbox
+begingate
+1.00 0 4 0 HvI
+1.00 0 0 1 Hvhat
+endgate
+} def
+
+/HvIdier {
+% -4 0 20 33 bbox
+begingate
+1.00 0 4 0 HvI
+1.00 0 -1 1 Hvumlaut
+endgate
+} def
+
+/HvOtilde {
+% 4 0 24 33 bbox
+begingate
+1.00 0 0 0 HvO
+1.00 0 5 1 Hvtilchar
+endgate
+} def
+
+/HvUgrave {
+% 4 0 23 33 bbox
+begingate
+1.00 0 0 0 HvU
+1.00 0 5 1 Hvgrave
+endgate
+} def
+
+/HvUacute {
+% 4 0 23 32 bbox
+begingate
+1.00 0 0 0 HvU
+1.00 0 4 0 Hvacute
+endgate
+} def
+
+/HvUcircum {
+% 5 0 23 33 bbox
+begingate
+1.00 0 1 0 HvU
+1.00 0 5 1 Hvhat
+endgate
+} def
+
+/HvUdier {
+% 4 0 23 32 bbox
+begingate
+1.00 0 0 0 HvU
+1.00 0 4 0 Hvumlaut
+endgate
+} def
+
+/HvOgrave {
+% 4 0 24 36 bbox
+begingate
+1.00 0 0 0 HvO
+1.00 0 4 4 Hvgrave
+endgate
+} def
+
+/HvOacute {
+% 4 0 24 36 bbox
+begingate
+1.00 0 0 0 HvO
+1.00 0 4 4 Hvacute
+endgate
+} def
+
+/HvOcircum {
+% 4 0 24 34 bbox
+begingate
+1.00 0 0 0 HvO
+1.00 0 4 2 Hvhat
+endgate
+} def
+
+/HvOdier {
+% 4 0 24 33 bbox
+begingate
+1.00 0 0 0 HvO
+1.00 0 5 1 Hvumlaut
+endgate
+} def
+
+/HvNtilde {
+% 4 0 22 32 bbox
+begingate
+1.00 0 0 0 HvN
+1.00 0 4 0 Hvtilchar
+endgate
+} def
+
+/HvAE {
+% 4 0 36 26 bbox
+begingate
+1.00 0 16 0 HvE
+1  1.00 20 26 4 0 2 polygon
+1  1.00 20 10 11 10 2 polygon
+endgate
+} def
+
+/HvEth {
+% 4 0 26 26 bbox
+begingate
+1.00 0 4 0 HvD
+1  1.00 12 12 4 12 2 polygon
+endgate
+} def
+
+/HvYacute {
+% 4 0 22 32 bbox
+begingate
+1.00 0 0 0 HvY
+1.00 0 4 0 Hvacute
+endgate
+} def
+
+/Hvagrave {
+% 4 0 18 24 bbox
+begingate
+1.00 0 0 0 Hva
+1.00 0 2 -8 Hvgrave
+endgate
+} def
+
+/Hvaacute {
+% 4 0 18 24 bbox
+begingate
+1.00 0 0 0 Hva
+1.00 0 2 -8 Hvacute
+endgate
+} def
+
+/Hvacircum {
+% 4 0 18 24 bbox
+begingate
+1.00 0 0 0 Hva
+1.00 0 2 -8 Hvhat
+endgate
+} def
+
+/Hvatilde {
+% 4 0 18 24 bbox
+begingate
+1.00 0 0 0 Hva
+1.00 0 2 -8 Hvtilchar
+endgate
+} def
+
+/Hvadier {
+% 4 0 18 24 bbox
+begingate
+1.00 0 0 0 Hva
+1.00 0 2 -8 Hvumlaut
+endgate
+} def
+
+/Hvaring {
+% 4 0 18 28 bbox
+begingate
+1.00 0 0 0 Hva
+1.00 0 2 -6 Hvcirc
+endgate
+} def
+
+/Hvntilde {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvn
+1.00 0 0 -8 Hvtilchar
+endgate
+} def
+
+/Hvegrave {
+% 4 0 18 24 bbox
+begingate
+1.00 0 0 0 Hve
+1.00 0 2 -8 Hvgrave
+endgate
+} def
+
+/Hveacute {
+% 4 0 18 24 bbox
+begingate
+1.00 0 0 0 Hve
+1.00 0 2 -8 Hvacute
+endgate
+} def
+
+/Hvecircum {
+% 4 0 18 24 bbox
+begingate
+1.00 0 0 0 Hve
+1.00 0 2 -8 Hvhat
+endgate
+} def
+
+/Hvedier {
+% 4 0 18 24 bbox
+begingate
+1.00 0 0 0 Hve
+1.00 0 2 -8 Hvumlaut
+endgate
+} def
+
+/Hvae {
+% 4 0 30 16 bbox
+begingate
+1.00 0 12 0 Hve
+1  1.00 18 2 14 0 8 0 4 2 4 4 8 8 18 8 7 polygon
+1  1.00 6 14 8 16 14 16 17 13 4 polygon
+endgate
+} def
+
+/Hvigrave {
+% 2 0 8 24 bbox
+begingate
+1.00 0 -4 -8 Hvgrave
+1  1.00 6 16 6 0 2 polygon
+endgate
+} def
+
+/Hviacute {
+% -8 -8 20 26 bbox
+begingate
+1.00 0 -8 -8 Hvacute
+1  1.00 2 16 2 0 2 polygon
+endgate
+} def
+
+/Hvicircum {
+% -8 -8 20 26 bbox
+begingate
+1.00 0 -8 -8 Hvhat
+1  1.00 2 16 2 0 2 polygon
+endgate
+} def
+
+/Hvidier {
+% -8 -8 20 26 bbox
+begingate
+1.00 0 -8 -8 Hvumlaut
+1  1.00 2 16 2 0 2 polygon
+endgate
+} def
+
+/Hvydier {
+% 4 -6 16 30 bbox
+begingate
+1.00 0 0 0 Hvy
+1.00 0 0 -8 Hvumlaut
+endgate
+} def
+
+/Hvyacute {
+% 4 -6 16 30 bbox
+begingate
+1.00 0 0 0 Hvy
+1.00 0 0 -8 Hvacute
+endgate
+} def
+
+/Hvograve {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvo
+1.00 0 2 -8 Hvgrave
+endgate
+} def
+
+/Hvoacute {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvo
+1.00 0 0 -8 Hvacute
+endgate
+} def
+
+/Hvocircum {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvo
+1.00 0 0 -8 Hvhat
+endgate
+} def
+
+/Hvotilde {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvo
+1.00 0 0 -8 Hvtilchar
+endgate
+} def
+
+/Hvodier {
+% 4 0 16 22 bbox
+begingate
+1.00 0 0 0 Hvo
+1.00 0 0 -10 Hvumlaut
+endgate
+} def
+
+/Hveth {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvo
+1  1.00 16 14 10 22 4 24 3 polygon
+1  1.00 12 24 6 20 2 polygon
+endgate
+} def
+
+/Hvugrave {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvu
+1.00 0 2 -8 Hvgrave
+endgate
+} def
+
+/Hvuacute {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvu
+1.00 0 0 -8 Hvacute
+endgate
+} def
+
+/Hvucircum {
+% 4 0 16 24 bbox
+begingate
+1.00 0 0 0 Hvu
+1.00 0 0 -8 Hvhat
+endgate
+} def
+
+/Hvudier {
+% 4 0 16 22 bbox
+begingate
+1.00 0 0 0 Hvu
+1.00 0 0 -10 Hvumlaut
+endgate
+} def
+
+/Hvccedil {
+% 4 -6 16 22 bbox
+begingate
+1.00 0 2 0 Hvcedilla
+1.00 0 0 0 Hvc
+endgate
+} def
+
+/Hvordfem {
+% 6 20 13 9 bbox
+begingate
+0.60 0 4 20 Hva
+endgate
+} def
+
+/HvLslash {
+% 4 0 26 26 bbox
+begingate
+1.00 0 4 0 HvL
+1  1.00 16 20 4 12 2 polygon
+endgate
+} def
+
+/Hvordmasc {
+% 4 18 12 9 bbox
+begingate
+0.60 0 2 18 Hvo
+endgate
+} def
+
+/Hvlslash {
+% 6 0 11 26 bbox
+begingate
+1.00 0 6 0 Hvl
+1  1.00 12 16 6 12 2 polygon
+endgate
+} def
+
+/HvOE {
+% 6 0 34 26 bbox
+begingate
+1  1.00 38 0 24 0 24 26 38 26 4 polygon
+1  1.00 36 14 24 14 2 polygon
+1.00 0 2 0 Hvzero
+endgate
+} def
+
+/Hvoe {
+% 8 0 34 16 bbox
+begingate
+1.00 0 18 0 Hve
+1.00 0 4 0 Hvo
+endgate
+} def
+
+/Hvemdash {
+% 2 10 30 0 bbox
+begingate
+1  1.00 2 10 30 10 2 polygon
+endgate
+} def
+
+/Hvpm {
+% 6 6 14 15 bbox
+begingate
+1.00 0 2 3 Hvplus
+1.00 0 2 -6 Hvminus
+endgate
+} def
+
+/Hvonesup {
+% 7 18 5 15 bbox
+begingate
+0.60 0 4 18 Hvone
+endgate
+} def
+
+/Hvtwosup {
+% 4 18 13 15 bbox
+begingate
+0.60 0 2 18 Hvtwo
+endgate
+} def
+
+/Hvthreesup {
+% 4 18 12 15 bbox
+begingate
+0.60 0 2 18 Hvthree
+endgate
+} def
+
+/Hvquarter {
+% 5 0 24 27 bbox
+begingate
+0.60 0 12 0 Hvfour
+0.60 0 2 12 Hvone
+1  1.00 6 0 22 24 2 polygon
+endgate
+} def
+
+/Hvhalf {
+% 3 0 28 27 bbox
+begingate
+0.60 0 0 12 Hvone
+0.60 0 14 0 Hvtwo
+1  1.00 4 0 20 24 2 polygon
+endgate
+} def
+
+/Hvthreeq {
+% 4 0 27 27 bbox
+begingate
+0.60 0 2 12 Hvthree
+0.60 0 14 0 Hvfour
+1  1.00 8 0 24 24 2 polygon
+endgate
+} def
+
+/Hvcopy {
+% 4 4 26 24 bbox
+begingate
+0.60 0 7 8 HvC
+1  1.00 16 16 12 0.00 360.00 xcarc
+endgate
+} def
+
+/Hvregis {
+% 4 4 26 24 bbox
+begingate
+0.55 0 9 9 HvR
+1  1.00 16 16 12 0.00 360.00 xcarc
+endgate
+} def
+
+/Hvmu {
+% 6 -8 18 24 bbox
+begingate
+1.00 0 2 0 Hvu
+1  1.00 6 -8 6 4 2 polygon
+endgate
+} def
+
+/Hvlognot {
+% 6 8 18 8 bbox
+begingate
+1  1.00 6 16 22 16 22 8 3 polygon
+endgate
+} def
+
+/Hvtimes {
+% 6 6 14 12 bbox
+begingate
+1  1.00 6 6 18 18 2 polygon
+1  1.00 6 18 18 6 2 polygon
+endgate
+} def
+
+/Hvdivide {
+% 5 5 18 14 bbox
+begingate
+1  1.00 5 12 21 12 2 polygon
+1.00 0 8 16 Hvperiod
+1.00 0 8 5 Hvperiod
+endgate
+} def
+
+/Hvthorn {
+% 4 -6 18 30 bbox
+begingate
+1.00 0 0 0 Hvp
+1  1.00 4 16 4 24 2 polygon
+endgate
+} def
+
+/HvThorn {
+% 4 0 15 26 bbox
+begingate
+1.00 0 -2 0 HvI
+1  1.00 4 8 12 8 16 10 17 14 16 18 12 20 4 20 7 polygon
+endgate
+} def
+
+/Hvonesmall {
+% 7 4 6 19 bbox
+begingate
+0.75 0 4 4 Hvone
+endgate
+} def
+
+/Hvdash {
+% 4 12 20 0 bbox
+begingate
+1  1.00 4 12 18 12 2 polygon
+endgate
+} def
+
+% EndLib

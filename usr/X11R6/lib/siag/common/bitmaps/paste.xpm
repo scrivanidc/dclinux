@@ -1,0 +1,23 @@
+/* XPM */
+static char * paste_xpm[] = {
+"16 16 4 1",
+" 	c None",
+".	c #000000000000",
+"X	c #FFFFFFFFFFFF",
+"o	c #00000000FFFF",
+"                ",
+"     ....       ",
+"     .XX.       ",
+" ....XXXX....   ",
+" .XXXXXXXXXX.   ",
+" .XXXXXooooo.   ",
+" .XXXXXoXXXoo   ",
+" .XXXXXoXXXoXo  ",
+" .XXXXXoXXXoooo ",
+" .XXXXXoXXXXXXo ",
+" .XXXXXoXXXXXXo ",
+" .XXXXXoXXXXXXo ",
+" .XXXXXoXXXXXXo ",
+" ......oXXXXXXo ",
+"       oooooooo ",
+"                "};

@@ -1,0 +1,22 @@
+/* XPM */
+static char * fld_open_xpm[] = {
+"16 16 3 1",
+" 	c None",
+".	c #000000000000",
+"X	c #FFFFFFFF0000",
+"                ",
+"         ....   ",
+"        .XXXX.  ",
+"       .XXXXXX. ",
+"   ....XXXXXXX. ",
+"   .XXXXXXXXXX. ",
+" ...........XX. ",
+" .XXXXXXXXX.XX. ",
+" .XXXXXXXXX.XX. ",
+"  .XXXXXXXXX.X. ",
+"  .XXXXXXXXX.X. ",
+"  .XXXXXXXXX.X. ",
+"   .XXXXXXXXX.. ",
+"   .XXXXXXXXX.. ",
+"   ............ ",
+"                "};

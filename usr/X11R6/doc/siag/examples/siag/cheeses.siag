@@ -1,0 +1,158 @@
+# Creator: Siag (Scheme In A Grid) 3.1.0beta2. No Warranty.
+.sw 80
+.sh 20
+.style 0
+name Default
+fmt %d
+type 0
+end
+.ft 0
+size 100
+end
+.nsf 0
+.sheet 0 Sheet 1
+# /home/ulric/siag/siag/examples/cheeses.siag
+# 16 lines
+#
+.cw 1 96
+.cw 2 126
+# Line 1
+.ft 8
+size 140
+bold 1
+fg Brown
+bg Light Salmon1
+end
+1 1 8	"Takeover bid
+.style 10
+name Currency
+fmt $%.2f
+type 2
+end
+.ft 9
+size 140
+fg Brown
+bg Light Salmon1
+hadj 12288
+style 10
+end
+1 2 9	==11000000000
+# Line 2
+2 1 8	"Per share
+2 2 9	==90
+# Line 3
+.ft 11
+size 140
+bold 1
+italic 1
+fg Brown
+bg Light Salmon1
+end
+3 1 11	"# of shares
+.style 2
+name Integer
+fmt %d
+type 1
+end
+.ft 12
+size 140
+italic 1
+fg Brown
+bg Light Salmon1
+hadj 12288
+style 2
+end
+3 2 12	==b1/b2
+# Line 4
+# Line 5
+.ft 14
+font New Century Schoolbook
+fg Blue Violet
+bg Light Pink1
+end
+5 1 14	"        NEW YORK-- Kraft Foods, Inc. announced today that its board of
+.ft 15
+size 100
+bg Light Pink1
+end
+5 2 15	#
+5 3 15	#
+5 4 15	#
+.style 1
+name Invisible
+fmt %d
+type 4
+end
+.ft 16
+size 100
+bg Light Pink1
+style 1
+end
+5 5 16	"q
+# Line 6
+6 1 14	"directors unanimously rejected the $11 billion takeover bid by Philip
+6 2 15	#
+6 3 15	#
+6 4 15	#
+6 5 16	"q
+# Line 7
+7 1 14	"Morris and Co. A Kraft spokesman stated in a press conference that the
+7 2 15	#
+7 3 15	#
+7 4 15	#
+7 5 16	"q
+# Line 8
+8 1 14	"offer was rejected because the $90-per-share bid did not reflect the
+8 2 15	#
+8 3 15	#
+8 4 15	#
+8 5 16	"q
+# Line 9
+9 1 14	"true value of the company.
+9 2 15	#
+9 3 15	#
+9 4 15	#
+9 5 16	"q
+# Line 10
+10 1 14	"        Wall Street insiders, however, tell quite a different story.
+10 2 15	#
+10 3 15	#
+10 4 15	#
+10 5 16	"q
+# Line 11
+11 1 14	"Apparently, the Kraft board of directors had all but signed the takeover
+11 2 15	#
+11 3 15	#
+11 4 15	#
+11 5 16	"q
+# Line 12
+12 1 14	"agreement when they learned of Philip Morris' marketing plans for one of
+12 2 15	#
+12 3 15	#
+12 4 15	#
+12 5 16	"q
+# Line 13
+13 1 14	"their major Middle East subsidiaries.  To a person, the board voted to
+13 2 15	#
+13 3 15	#
+13 4 15	#
+13 5 16	"q
+# Line 14
+14 1 14	"reject the bid when they discovered that the tobacco giant intended to
+14 2 15	#
+14 3 15	#
+14 4 15	#
+14 5 16	"q
+# Line 15
+15 1 14	"reorganize Israeli Cheddar, Ltd., and name the new company Cheeses of
+15 2 15	#
+15 3 15	#
+15 4 15	#
+15 5 16	"q
+# Line 16
+16 1 14	"Nazareth.
+16 2 15	#
+16 3 15	#
+16 4 15	#
+16 5 16	"q
+# End of file /home/ulric/siag/siag/examples/cheeses.siag

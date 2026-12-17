@@ -1,0 +1,43 @@
+% XCircuit Font encoding (XFE) file
+name:     MyFont	% Font name
+file:     myfont.lps	% Font object file
+family:   MyFont
+weight:	  normal
+shape:	  normal
+scale:	  0.085
+type:     vectored	% Font type (PostScript or vectored)
+encoding: special	% Encoding (Standard, ISOLatin1, or special)
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+myspace  nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar myA	  myB	   myC	    myD	     myE      myF      myG
+myH	 myI	  myJ	   myK	    myL	     myM      myN      myO
+myP	 myQ	  myR	   myS	    myT	     myU      myV      myW
+myX	 myY	  myZ	   nullchar nullchar nullchar nullchar nullchar
+nullchar mya	  myb	   myc	    myd	     mye      myf      myg
+myh	 myi	  myj	   myk	    myl	     mym      myn      myo
+myp	 myq	  myr	   mys	    myt	     myu      myv      myw
+myx	 myy	  myz	   nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+
+derived:   MyFont-Slant    normal   italic    Special

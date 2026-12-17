@@ -1,0 +1,104 @@
+This is Info file libtool.info, produced by Makeinfo version 1.67 from
+the input file libtool.texi.
+
+INFO-DIR-SECTION GNU programming tools
+START-INFO-DIR-ENTRY
+* Libtool: (libtool).           Generic shared library support script.
+END-INFO-DIR-ENTRY
+
+INFO-DIR-SECTION Individual utilities
+START-INFO-DIR-ENTRY
+* libtoolize: (libtool)Invoking libtoolize.     Adding libtool support.
+END-INFO-DIR-ENTRY
+
+   This file documents GNU Libtool 1.2
+
+   Copyright (C) 1996-1998 Free Software Foundation, Inc.
+
+   Permission is granted to make and distribute verbatim copies of this
+manual provided the copyright notice and this permission notice are
+preserved on all copies.
+
+   Permission is granted to copy and distribute modified versions of
+this manual under the conditions for verbatim copying, provided that the
+entire resulting derived work is distributed under the terms of a
+permission notice identical to this one.
+
+   Permission is granted to copy and distribute translations of this
+manual into another language, under the above conditions for modified
+versions, except that this permission notice may be stated in a
+translation approved by the Foundation.
+
+
+Indirect:
+libtool.info-1: 1162
+libtool.info-2: 48851
+libtool.info-3: 97210
+
+Tag Table:
+(Indirect)
+Node: Top1162
+Node: Introduction6189
+Node: Motivation8010
+Node: Issues9340
+Node: Other implementations10804
+Node: Postmortem11371
+Node: Libtool paradigm12999
+Node: Using libtool13933
+Node: Creating object files15997
+Node: Linking libraries18224
+Node: Linking executables21312
+Node: Debugging executables25379
+Node: Installing libraries28142
+Node: Installing executables30684
+Node: Static libraries31474
+Node: Invoking libtool32706
+Node: Compile mode34618
+Node: Link mode35534
+Node: Execute mode38718
+Node: Install mode39493
+Node: Finish mode39944
+Node: Uninstall mode40374
+Node: Integrating libtool40777
+Node: Makefile rules41469
+Node: Using Automake42540
+Node: Configuring44029
+Node: Invoking ltconfig45274
+Node: ltconfig example47116
+Node: AM_PROG_LIBTOOL48851
+Node: Distributing51702
+Node: Invoking libtoolize52620
+Node: Autoconf .o macros54027
+Node: Static-only libraries55231
+Node: Versioning56662
+Node: Interfaces58031
+Node: Libtool versioning58659
+Node: Updating version info60867
+Node: Release numbers62745
+Node: Library tips64631
+Node: C header files66947
+Node: Inter-library dependencies70244
+Node: Dlopened modules72504
+Node: Building modules74602
+Node: Dlpreopening75811
+Node: Finding the dlname78684
+Node: Dlopen issues80038
+Node: Other languages81367
+Node: C++ libraries81999
+Node: Troubleshooting83125
+Node: Libtool test suite83657
+Node: Test descriptions84383
+Node: When tests fail86122
+Node: Reporting bugs87006
+Node: Maintaining88751
+Node: New ports89396
+Node: Tested platforms90458
+Node: Platform quirks93204
+Node: References94116
+Node: Compilers94527
+Node: Reloadable objects96382
+Node: Archivers96718
+Node: libtool script contents97210
+Node: Index103735
+
+End Tag Table

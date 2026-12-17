@@ -1,0 +1,28 @@
+#!/bin/sh
+
+DAEMON=/usr/bin/nfsdreampi
+ARGS=""
+
+case "$1" in
+  start)
+    echo "Starting DreamPi NFS+Swap: nfsdreampi."
+    $DAEMON $ARGS >/dev/null 2>&1
+    ;;
+  stop)
+    echo "Stopping DreamPi NFS+Swap: nfsdreampi."
+    umount /netfs 2>/dev/null
+    umount /tmp 2>/dev/null
+    swapoff -a 2>/dev/null
+    ;;
+  restart)
+    $0 stop
+    sleep 1
+    $0 start
+    ;;
+  *)
+    echo "Usage: $0 {start|stop|restart}"
+    exit 1
+esac
+
+exit 0
+

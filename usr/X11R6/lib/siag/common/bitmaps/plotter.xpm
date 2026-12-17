@@ -1,0 +1,23 @@
+/* XPM */
+static char * plotter_xpm[] = {
+"16 16 4 1",
+" 	c None",
+".	c #000000000000",
+"X	c #00000000FFFF",
+"o	c #FFFF00000000",
+"                ",
+" .              ",
+" . XXXX         ",
+" .X    X        ",
+" .      XX    X ",
+" .        XXXX  ",
+" . o            ",
+" . o            ",
+" . o     o      ",
+" . o o   o      ",
+" . o o o o      ",
+" . o o o o o o  ",
+" . o o o o o o  ",
+" . o o o o o o  ",
+" .............. ",
+"                "};

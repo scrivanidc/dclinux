@@ -21,3 +21,5 @@ umask 022
 
 test -x /netfs/profile && . /netfs/profile
 
+# OpenSSL CA bundle
+export SSL_CERT_FILE=/usr/ssl/certs/ca-certificates.crt

@@ -1,0 +1,411 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# File: SKMapPanel.cpp, line: 33
+# File: SMessageBar.cpp, line: 50
+# File: SMessageBar.cpp, line: 60
+# File: SMessageLabel.cpp, line: 38
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2001-03-17 14:39+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: ENCODING\n"
+#
+# File: ../swidget/SDialog.cpp, line: 36
+# File: ../swidget/SDialog.cpp, line: 54
+# File: ../swidget/SDialog.cpp, line: 58
+# File: ../swidget/SDialog.cpp, line: 62
+# File: ../swidget/SDialog.cpp, line: 66
+msgid "No"
+msgstr ""
+#
+# File: ../swidget/SDialog.cpp, line: 55
+# File: ../swidget/SDialog.cpp, line: 59
+# File: ../swidget/SDialog.cpp, line: 63
+# File: ../swidget/SDialog.cpp, line: 71
+# File: ../swidget/SFileDialog.cpp, line: 60
+msgid "OK"
+msgstr ""
+#
+# File: ../swidget/SDialog.cpp, line: 67
+msgid "Yes"
+msgstr ""
+#
+# File: ../swidget/SDialog.cpp, line: 70
+# File: ../swidget/SFileDialog.cpp, line: 72
+msgid "Cancel"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 45
+msgid "Show Hidden"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 50
+msgid "Home"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 64
+msgid "CD to"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 68
+msgid "Make Folder"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 79
+msgid "Folder"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 82
+msgid "File"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 85
+msgid "File Type"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 90
+msgid "File:"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 98
+msgid "Folder:"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 103
+msgid "Filter:"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 113
+msgid "Best File Type"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 480
+msgid ""
+"Will not create\n"
+"specified folder\n"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 487
+msgid ""
+"Folders can be created\n"
+"in current directory only."
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 494
+msgid ""
+"Specified folder\n"
+"already exists.\n"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 505
+msgid ""
+"Can not create\n"
+"specified folder\n"
+msgstr ""
+#
+# File: ../swidget/SFileDialog.cpp, line: 521
+msgid ""
+"Can not go to\n"
+"specified folder.\n"
+msgstr ""
+#
+# File: SKMapPanel.cpp, line: 30
+msgid "Current KMap:"
+msgstr ""
+#
+# File: SKMapPanel.cpp, line: 32
+msgid "Characters:"
+msgstr ""
+#
+# File: SKMapPanel.cpp, line: 34
+msgid "Available KMaps"
+msgstr ""
+#
+# File: SKMapPanel.cpp, line: 39
+msgid "F-Key"
+msgstr ""
+#
+# File: SKMapPanel.cpp, line: 40
+msgid "Current KMaps"
+msgstr ""
+#
+# File: SKMapPanel.cpp, line: 44
+msgid "Key Input"
+msgstr ""
+#
+# File: SKMapPanel.cpp, line: 45
+msgid "Output"
+msgstr ""
+#
+# File: SMessageBar.cpp, line: 45
+msgid "Glyph Info:"
+msgstr ""
+#
+# File: SMessageBar.cpp, line: 55
+msgid "Font Size:"
+msgstr ""
+#
+# File: SMessageBar.cpp, line: 65
+msgid "Line:"
+msgstr ""
+#
+# File: SMessageBar.cpp, line: 75
+msgid "Column:"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 76
+msgid "Unix"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 78
+msgid "DOS"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 80
+msgid "MAC"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 82
+msgid "LS"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 84
+msgid "PS"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 382
+msgid "__O__pen"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 383
+msgid "Find(__Q__)"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 384
+msgid "__G__o To"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 388
+msgid "__S__ave (needed)"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 392
+msgid "__S__ave"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 398
+msgid "__P__rint (pending job)"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 402
+msgid "__P__rint"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 407
+msgid "Print Previe__w__ (pending job)"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 411
+msgid "Print Previe__w__"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 413
+msgid "__U__ndo"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 414
+msgid "__R__edo"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 415
+msgid "Text __D__irection"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 416
+msgid "Smaller(__A__)"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 417
+msgid "Bigger(__Z__)"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 418
+msgid "Font"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 421
+msgid "Input"
+msgstr ""
+#
+# File: SToolBar.cpp, line: 424
+msgid "Line Break"
+msgstr ""
+#
+# File: SYudit.cpp, line: 316
+msgid ""
+"Unsaved changes.\n"
+"Exit anyway?\n"
+msgstr ""
+#
+# File: SYudit.cpp, line: 329
+msgid ""
+"Pending printing job.\n"
+"Exit anyway?\n"
+msgstr ""
+#
+# File: SYudit.cpp, line: 373
+msgid ""
+"Unsaved changes.\n"
+"Open anyway?\n"
+msgstr ""
+#
+# File: SYudit.cpp, line: 402
+# File: SYudit.cpp, line: 1394
+msgid "Unsaved changes. Enter discards!"
+msgstr ""
+#
+# File: SYudit.cpp, line: 408
+# File: SYudit.cpp, line: 1402
+msgid "open -yes -e encoding file"
+msgstr ""
+#
+# File: SYudit.cpp, line: 432
+msgid ""
+"File exists.\n"
+"Save anyway?"
+msgstr ""
+#
+# File: SYudit.cpp, line: 451
+msgid "save -e encoding file"
+msgstr ""
+#
+# File: SYudit.cpp, line: 458
+msgid "find string"
+msgstr ""
+#
+# File: SYudit.cpp, line: 464
+msgid "go line [column]"
+msgstr ""
+#
+# File: SYudit.cpp, line: 470
+msgid "print -o file -p printer -break"
+msgstr ""
+#
+# File: SYudit.cpp, line: 478
+msgid "print -e program"
+msgstr ""
+#
+# File: SYudit.cpp, line: 488
+msgid "Nothing to undo."
+msgstr ""
+#
+# File: SYudit.cpp, line: 496
+msgid "Nothing to redo."
+msgstr ""
+#
+# File: SYudit.cpp, line: 508
+msgid "Direction of selected text has been set."
+msgstr ""
+#
+# File: SYudit.cpp, line: 607
+msgid "Unsaved changes. Enter quits!"
+msgstr ""
+#
+# File: SYudit.cpp, line: 615
+msgid "Pending printing job. Enter quits!"
+msgstr ""
+#
+# File: SYudit.cpp, line: 725
+msgid "usage: print [-o file] [-p printer] [-e exec] [-break] [-hsize header-font-size]"
+msgstr ""
+#
+# File: SYudit.cpp, line: 770
+msgid "Printing..."
+msgstr ""
+#
+# File: SYudit.cpp, line: 786
+#, c-format
+msgid "Printed %d page(s)."
+msgstr ""
+#
+# File: SYudit.cpp, line: 927
+msgid "usage: open -e utf-8 -yes filename"
+msgstr ""
+#
+# File: SYudit.cpp, line: 935
+msgid "Unsaved changes. Try -yes option"
+msgstr ""
+#
+# File: SYudit.cpp, line: 941
+msgid "Pending printing job. Try -yes option"
+msgstr ""
+#
+# File: SYudit.cpp, line: 950
+# File: SYudit.cpp, line: 1080
+msgid "Unknown encoding: "
+msgstr ""
+#
+# File: SYudit.cpp, line: 970
+msgid "Can not read: "
+msgstr ""
+#
+# File: SYudit.cpp, line: 1007
+msgid "Opened: "
+msgstr ""
+#
+# File: SYudit.cpp, line: 1009
+msgid " Line Break:"
+msgstr ""
+#
+# File: SYudit.cpp, line: 1062
+msgid "usage: save -e utf-8 -yes filename"
+msgstr ""
+#
+# File: SYudit.cpp, line: 1071
+msgid "File exists. Use -yes option."
+msgstr ""
+#
+# File: SYudit.cpp, line: 1089
+msgid "Can not write: "
+msgstr ""
+#
+# File: SYudit.cpp, line: 1118
+msgid "Error while writing: "
+msgstr ""
+#
+# File: SYudit.cpp, line: 1129
+msgid "Wrote: "
+msgstr ""
+#
+# File: SYudit.cpp, line: 1131
+msgid " Completed last line."
+msgstr ""
+#
+# File: SYudit.cpp, line: 1148
+msgid "usage: go line [column] "
+msgstr ""
+#
+# File: SYudit.cpp, line: 1172
+msgid "usage: find text"
+msgstr ""
+#
+# File: SYudit.cpp, line: 1178
+# File: SYudit.cpp, line: 1201
+msgid "search string not found."
+msgstr ""
+#
+# File: SYudit.cpp, line: 1195
+msgid "usage: replace original new"
+msgstr ""
+#
+# File: SYudit.cpp, line: 1374
+msgid "unsupported text/uri: "
+msgstr ""

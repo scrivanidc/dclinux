@@ -14,7 +14,7 @@ library_names='libSDL_mixer-1.2.so.0.0.0 libSDL_mixer-1.2.so.0 libSDL_mixer.so'
 old_library='libSDL_mixer.a'
 
 # Libraries that this one depends upon.
-dependency_libs=' -lSDL -lpthread -lsmpeg -lSDL -lpthread -lSDL -lpthread -lsmpeg -lSDL -lpthread -lSDL -lpthread -lsmpeg -lSDL -lpthread'
+dependency_libs=' -L/usr/lib -lSDL -lpthread -lSDL -lpthread -lSDL -lpthread'
 
 # Version information for libSDL_mixer.
 current=0

@@ -1,0 +1,12 @@
+#!/bin/sh
+# scrivani xmtoolbar launcher
+
+cd /usr/X11R6/share/xmtoolbar
+
+if [ ! -f /root/.toolbar ]; then
+    cp .toolbar /root/
+fi
+
+./xmtoolbar "$@" &
+
+exit 0

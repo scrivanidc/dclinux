@@ -1,0 +1,53 @@
+.\" maint-buggy.6 - automatically created from maintman.in
+.\" maintman.in - template for the "maint-buggy.6" manual page
+.\" Copyright 1999, 2000  Jochen Voss
+.\" $Id: maintman.in,v 1.4.2.1 2000/05/07 10:35:36 voss Exp $
+.\"
+.TH maint-buggy 6 "May 2 2000" "moon-buggy 0.5.1"
+.SH NAME
+maint-buggy \- maintain the moon-buggy installation
+.SH SYNOPSIS
+maint-buggy [--help] [--uninstall] [--version]
+.SH DESCRIPTION
+The
+.B maint-buggy
+script is part of the
+.B moon-buggy
+package.  It helps to maintain your moon-buggy installation and
+is only useful for the system administrator.
+.SH OPTIONS
+The script understands the following options.
+.TP
+.B --help
+shows a short usage message.
+.TP
+.B --uninstall
+removes the
+.B moon-buggy
+installation from the system.  As this includes the
+.B maint-buggy
+script itself, this step cannot easily be undone.  Use with
+caution!
+.IP
+Note: If you installed
+.B moon-buggy
+with the help of a package manager (like rpm) you probably
+should use the same program for deinstallation.
+.TP
+.B --version
+prints moon-buggy's version string to standard output and exits.
+.SH SEE ALSO
+.BR moon-buggy (6)
+.SH COPYING
+Copyright \(co 1999, 2000  Jochen Voss
+.PP
+.B Moon-buggy
+is free software.  Read the file
+.I COPYING
+of the source code distribution for details or press `c' at
+.BR moon-buggy 's
+title screen.
+.SH AUTHOR
+The program
+.B moon-buggy
+was implemented by Jochen Voss (voss@mathematik.uni-kl.de).

@@ -1,0 +1,22 @@
+/* XPM */
+static char * info_xpm[] = {
+"16 16 3 1",
+" 	c None",
+".	c #FFFF00000000",
+"X	c #000000000000",
+"                ",
+"       ..       ",
+"      ....      ",
+"      ....      ",
+"       ..       ",
+"                ",
+"    XXXXXX      ",
+"    XXXXXX      ",
+"      XXXX      ",
+"      XXXX      ",
+"      XXXX      ",
+"      XXXX      ",
+"   XXXXXXXXXX   ",
+"   XXXXXXXXXX   ",
+"   XXXXXXXXXX   ",
+"                "};

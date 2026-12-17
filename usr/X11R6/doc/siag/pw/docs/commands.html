@@ -1,0 +1,248 @@
+<html>
+<head>
+<title>Pathetic Writer - Menu Commands</title>
+</head>
+<body>
+<h1>Menu Commands</h1>
+<ul>
+	<li><a href="#mnuFileMenu">File Menu Commands</a>
+	<ul>
+		<li><a href="#mnuNew">New</a>
+		<li><a href="#mnuOpen">Open</a>
+		<li><a href="#mnuSave">Save</a>
+		<li><a href="#mnuSaveAs">Save As</a>
+		<li><a href="#mnuPreview">Preview</a>
+		<li><a href="#mnuPrint">Print</a>
+		<li><a href="#mnuExit">Exit</a>
+	</ul>
+	<li><a href="#mnuEditMenu">Edit Menu Commands</a>
+	<ul>
+		<li><a href="#mnuDelete">Delete</a>
+		<li><a href="#mnuInsertLine">Insert Line</a>
+		<li><a href="#mnuLabel">Label</a>
+		<li><a href="#mnuExpression">Expression</a>
+	</ul>
+	<li><a href="#mnuBlockMenu">Block Menu Commands</a>
+	<ul>
+		<li><a href="#mnuSetBlock">Set Block</a>
+		<li><a href="#mnuSetMark">Set Mark</a>
+		<li><a href="#mnuCopyBlock">Copy Block</a>
+		<li><a href="#mnuDeleteBlock">Delete Block</a>
+		<li><a href="#mnuBorders">Borders</a>
+		<li><a href="#mnuGrid">Grid</a>
+		<li><a href="#mnuNoBorders">No Borders</a>
+	</ul>
+	<li><a href="#mnuFormatMenu">Format Menu Commands</a>
+	<ul>
+		<li><a href="#mnuColumnWidth">Column Width</a>
+		<li><a href="#mnuRowHeight">Row Height</a>
+		<li><a href="#mnuCellFormat">Cell Format</a>
+		<li><a href="#mnuBlockFormat">Block Format</a>
+	</ul>
+	<li><a href="#mnuWindowMenu">Window Menu Commands</a>
+	<ul>
+		<li><a href="#mnuChangeBuffer">Change Buffer</a>
+		<li><a href="#mnuDeleteBuffer">Delete Buffer</a>
+		<li><a href="#mnuSplitWindow">Split Window</a>
+		<li><a href="#mnuRemoveWindow">Remove Window</a>
+		<li><a href="#mnuOneWindow">One Window</a>
+		<li><a href="#mnuChangeWindow">Change Window</a>
+	</ul>
+	<li><a href="#mnuHelpMenu">Help Menu Commands</a>
+	<ul>
+		<li><a href="#mnuContents">Contents</a>
+		<li><a href="#mnuSearch">Search</a>
+		<li><a href="#mnuCopying">Copying</a>
+		<li><a href="#mnuHelpForHelp">Help for Help</a>
+		<li><a href="#mnuAboutSiag">About Pathetic Writer</a>
+	</ul>
+</ul>
+<hr>
+<a name="mnuFileMenu">
+<h2>File Menu</h2>
+The File menu contains commands for opening and saving
+documents, as well as starting new instances of Pathetic Writer
+and exiting running ones.
+<a name="mnuNew">
+<h3>New</h3>
+Opens a new empty Pathetic Writer window.
+<a name="mnuOpen">
+<h3>Open</h3>
+Asks for a file name and opens the file with that name as a
+Pathetic Writer document.
+<a name="mnuSave">
+<h3>Save</h3>
+Saves the currently open document
+using the most recently used filename. If no name has been
+given to the document, the name "noname" is used.
+<a name="mnuSaveAs">
+<h3>Save As</h3>
+Asks for a filename and saves the currently open document
+using that filename.
+<a name="mnuPreview">
+<h3>Preview</h3>
+Preview the contents of the current buffer.
+<a name="mnuPrint">
+<h3>Print</h3>
+Prints the current buffer using the <b>lpr</b> command.
+<a name="mnuExit">
+<h3>Exit</h3>
+Quits from Pathetic Writer. If there are any changes that have not
+been saved, PAthetic Writer asks if they should be saved.
+<hr>
+<a name="mnuEditMenu">
+<h2>Edit Menu</h2>
+The Edit menu contains commands for deleting, cutting and
+pasting, as well as for inserting and removing lines
+and columns.
+<a name="mnuDelete">
+<h3>Delete</h3>
+Delete the contents of the current cell.
+<a name="mnuInsertLine">
+<h3>Insert Line</h3>
+Insert a line into the document, shifting the rest of the document
+down.
+<a name="mnuLabel">
+<h3>Label</h3>
+Asks for a label to insert into the current cell.
+<a name="mnuExpression">
+<h3>Expression</h3>
+Asks for an expression to insert into the current cell.
+<hr>
+<a name="mnuBlockMenu">
+<h2>Block Menu</h2>
+The block menu contains commands to manipulate the rectangular
+area of the document which is called the <em>block</em>.
+<a name="mnuSetMark">
+<h3>Set Mark</h3>
+Moves the mark to the current cell.
+<a name="mnuSetBlock">
+<h3>Set Block</h3>
+Sets the block to be the rectangular area between the mark and
+the current cell.
+<a name="mnuCopyBlock">
+<h3>Copy Block</h3>
+Copies the contents of the block to the area to the right and
+below the current cell.
+<a name="mnuDeleteBlock">
+<h3>Delete Block</h3>
+Deletes all the cells in the block.
+<a name="mnuBorders">
+<h3>Borders</h3>
+Puts borders around the block.
+<a name="mnuGrid">
+<h3>Grid</h3>
+Puts borders around every cell in the block.
+<a name="mnuNoBorders">
+<h3>No Borders</h3>
+Removes borders from every cell in the block.
+<hr>
+<a name="mnuFormatMenu">
+<h2>Format Menu</h2>
+The format menu contain commands that control the appearance of the cells,
+on the screen as well
+as on paper.
+<a name="mnuColumnWidth">
+<h3>Column Width</h3>
+Sets the width in pixels of the current column.
+<a name="mnuRowHeight">
+<h3>Row Height</h3>
+Sets the height in pixels of the current row.
+<a name="mnuCellFormat">
+<h3>Cell Format</h3>
+Displays a dialog which allows setting a number of options for the current
+cell.
+<ul>
+<li>Font
+	<ul>
+	<li>Courier
+	<li>Helvetica
+	<li>New Century Schoolbook
+	<li>Times
+	</ul>
+<li>Borders
+	<ul>
+	<li>Top
+	<li>Bottom
+	<li>Left
+	<li>Right
+	</ul>
+<li>Size
+	<ul>
+	<li>8
+	<li>10
+	<li>12
+	<li>14
+	<li>18
+	<li>24
+	<li>20
+	<li>30
+	</ul>
+<li>Vertical adjustment
+	<ul>
+	<li>Top	(not implemented)
+	<li>Center
+	<li>Bottom (not implemented)
+	</ul>
+<li>Horizontal adjustment
+	<ul>
+	<li>Left
+	<li>Center (not implemented)
+	<li>Right (not implemented)
+	</ul>
+<li>Attributes
+	<ul>
+	<li>Bold
+	<li>Italic
+	</ul>
+</ul>
+<a name="mnuBlockFormat">
+<h3>Block Format</h3>
+Allows setting display options for the entire block.
+<hr>
+<a name="mnuWindowMenu">
+<h2>Window Menu</h2>
+Pathetic Writer can handle multiple windows and buffers.
+The Window menu contains commands for manipulating buffers and windows.
+<a name="mnuChangeBuffer">
+<h3>Change Buffer</h3>
+Change which buffer is displayed in the current window.
+<a name="mnuDeleteBuffer">
+<h3>Delete Buffer</h3>
+Delete the current buffer.
+<a name="mnuSplitWindow">
+<h3>Split Window</h3>
+Split the current buffer in two.
+<a name="mnuRemoveWindow">
+<h3>Remove Window</h3>
+Remove the current window and give its space to its neighbors.
+<a name="mnuOneWindow">
+<h3>One Window</h3>
+Remove all windows except the current one.
+<a name="mnuChangeWindow">
+<h3>Change Window</h3>
+Make the next window current.
+<hr>
+<a name="mnuHelpMenu">
+<h2>Help Menu</h2>
+The Help menu contains commands for displaying online help for Pathetic Writer.
+<a name="mnuContents">
+<h3>Contents</h3>
+Displays the Pathetic Writer online documentation.
+<a name="mnuSearch">
+<h3>Search</h3>
+This command does nothing.
+<a name="mnuCopying">
+<h3>Copying</h3>
+Displays the GNU public licence.
+<a name="mnuHelpForHelp">
+<h3>Help for Help</h3>
+Displays help for using the online help.
+<a name="mnuAboutSiag">
+<h3>About Pathetic Writer</h3>
+Displays the current version string.
+<hr>
+<address>Ulric Eriksson - February 1997 - ulric@edu.stockholm.se</address>
+</body>
+</html>
+

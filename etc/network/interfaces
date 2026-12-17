@@ -8,4 +8,4 @@ iface lo inet loopback
 # like, in the |iface| stanza, |<TAB>pre-up mii-tool -A 10baseT-HD eth0|
 auto eth0
 iface eth0 inet dhcp
-	hostname sadie
+	hostname dreamcast

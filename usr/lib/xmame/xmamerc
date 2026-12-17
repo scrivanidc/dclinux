@@ -71,7 +71,7 @@ analogstick             0
 mouse                   1
 
 ### Fileio Related ###
-rompath                 /var/lib/xmame
+rompath                 /var/lib/xmame:/var/lib/xmame/MORE
 spooldir                /var/lib/xmame
 screenshotdir           .
 cheatfile               /var/lib/xmame/cheat.dat

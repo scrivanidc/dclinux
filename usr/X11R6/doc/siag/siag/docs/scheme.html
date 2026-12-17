@@ -1,0 +1,279 @@
+<html>
+<head>
+<title>Siag - Scheme</title>
+</head>
+
+<body>
+<h1>Scheme</h1>
+
+Siag uses Scheme for commands and expressions. This means that the program
+can be easily extended with new functions. When Load is chosen from the
+File menu, for instance, the Lisp function (load-buffer) is called.
+It is thus possible to make File - Load do something completely different
+by writing a new load-buffer function, perhaps adding the ability to
+read other file formats.
+<p>
+<a href="../../siod/docs/siod.html">
+Documentation for Siod, the Scheme interpreter used in Siag
+</a>
+<p>
+<h2>Cell references</h2>
+References to cells in the sheet can be done using r1c1 notation.
+Note that this is a nonstandard extension to the Scheme language
+which means that symbols cannot have names that start with an 'r',
+continues with one or more digits, a 'c', and finishes with
+one or more digits.
+<p>
+When lines and columns are inserted or removed, the references
+are automatically updated.
+<p>
+There is also a functional interface to the spreadsheet contents.
+<dl>
+<dt><b>(get-cell row column)</b>
+	<dd>Returns the value of the cell.
+<dt><b>(x-get-cell row column buffer)</b>
+	<dd>Cross-references between buffers are possible by
+	specifying the buffer name. The buffer must be loaded.
+<dt><b>(get-string row column)</b>
+	<dd>Returns the value of the cell in the form of a string,
+	regardless of what's actually there: a string, a number,
+	a label, an error or nothing.
+<dt><b>(x-get-string row column buffer)</b>
+	<dd>The same as get-string, but references another buffer.
+<dt><b>(href n)</b>
+	<dd>Refers to a cell n columns to the right (left for
+	negative n) of the current cell.
+<dt><b>(vref n)</b>
+	<dd>Refers to a cell n rows below (above for
+	negative cell) the current cell.
+<dt><b>(area-sum r1 c1 r2 c2)</b>
+	<dd>The sum of all cells from (r1,c1) to (r2,c2)
+<dt><b>(area-min r1 c1 r2 c2)</b>
+	<dd>The minimum of all cells from (r1,c1) to (r2,c2)
+<dt><b>(area-max r1 c1 r2 c2)</b>
+	<dd>The maximum of all cells from (r1,c1) to (r2,c2)
+<dt><b>(area-avg r1 c1 r2 c2)</b>
+	<dd>The average of all cells from (r1,c1) to (r2,c2)
+</dl>
+Additional functions can be defined in $SIAGHOME/siag/siag.scm,
+where they will be available for all users, or in
+$HOME/.siagrc, where they will be available for one user only.
+
+<h3>Ranges</h3>
+
+Certain functions can handle not only numbers and references, but whole
+ranges of cells. Such ranges are written as, for example, r1c1..r2c3.
+In this case,
+the range consists of all cells from row 1, column 1 to row 2, column 3
+(6 cells altogether). Not all fuctions can handle ranges.
+<p>
+Ranges update when lines and columns are inserted or deleted, just
+like the references described above.
+
+<h2>Functions</h2>
+
+Siag adds the following functions to those defined by SIOD:
+<dl>
+<dt><b>(backward-cell)</b>
+	<dd>Move point one cell to the left.
+<dt><b>(forward-cell)</b>
+	<dd>Move point one cell to the right.
+<dt><b>(next-line)</b>
+	<dd>Move point one line down.
+<dt><b>(previous-line)</b>
+	<dd>Move point one line up.
+<dt><b>(beginning-of-line)</b>
+	<dd>Move point to column 1.
+<dt><b>(end-of-line)</b>
+	<dd>Move point to the last used cell in the current line.
+<dt><b>(beginning-of-buffer)</b>
+	<dd>Move point to column 1, line 1.
+<dt><b>(end-of-buffer)</b>
+	<dd>Move point to the last used cell in the last used line.
+<dt><b>(top-of-buffer)</b>
+	<dd>Move point to line 1 without changing the column.
+<dt><b>(bottom-of-buffer)</b>
+	<dd>Move point to the last used line without changing the column.
+<dt><b>(scroll-up)</b>
+	<dd>Move the window up one windowful.
+<dt><b>(scroll-cell-up)</b>
+	<dd>Move the window up one line.
+<dt><b>(scroll-down)</b>
+	<dd>Move the window down one windowful.
+<dt><b>(scroll-cell-down)</b>
+	<dd>Move the window down one line.
+<dt><b>(scroll-left)</b>
+	<dd>Move the window left one windowful.
+<dt><b>(scroll-cell-left)</b>
+	<dd>Move the window left one column.
+<dt><b>(scroll-right)</b>
+	<dd>Move the window right one windowful.
+<dt><b>(scroll-cell-right)</b>
+	<dd>Move the window right one column.
+<dt><b>(what-cursor-position)</b>
+	<dd>Prints information about the contents of the current cell
+	on the status bar.
+<dt><b>(delete-cell)</b>
+	<dd>Delete the contents of the current cell.
+<dt><b>(insert-line)</b>
+	<dd>Insert an empty line, moving the rest of the document down.
+<dt><b>(edit-label)</b>
+	<dd>Create a label in the current cell.
+<dt><b>(edit-expression)</b>
+	<dd>Create an expression in the current cell.
+<dt><b>(set-mark-command)</b>
+	<dd>Move mark to the current cell.
+<dt><b>(exchange-point-and-mark)</b>
+	<dd>Swap point and mark.
+<dt><b>(kill-region)</b>
+	<dd>Should delete everything between point and mark for compatibility
+	with Emacs, but currently does nothing. Block commands are available
+	for that purpose.
+<dt><b>(copy-block)</b>
+	<dd>Copy the block to the rectangular area with its top left corner
+	in the current cell. If the block overlaps the destination area,
+	useful fill operations can be achieved.
+<dt><b>(intelligent-copy-block)</b>
+	<dd>Copies the block in such a way that overlapping areas are handled
+	correctly.
+<dt><b>(delete-block)</b>
+	<dd>Deletes all the cells in block.
+<dt><b>(print-block)</b>
+	<dd>Dumps the block to a text file.
+<dt><b>(set-block)</b>
+	<dd>Sets the block to be the area between mark and point.
+<dt><b>(save-block-file)</b>
+	<dd>What does this do?
+<dt><b>(new-siag)</b>
+	<dd>Loads a new Siag window.
+<dt><b>(load-buffer)</b>
+	<dd>Loads a Siag document into a new buffer.
+<dt><b>(save-buffer)</b>
+	<dd>Saves the current buffer as a Siag document.
+<dt><b>(save-buffer-as)</b>
+	<dd>Saves the current buffer using a new file name.
+<dt><b>(print-version)</b>
+	<dd>Prints version information on the status bar.
+<dt><b>(help-contents)</b>
+	<dd>Starts the Chimera program with siag.html as argument.
+<dt><b>(help-search)</b>
+	<dd>Search for keyword. Currently not implemented.
+<dt><b>(help-for-help)</b>
+	<dd>Starts the Chimera program with siaghelp.html as argument.
+<dt><b>(recenter)</b>
+	<dd>Redraws the screen.
+<dt><b>(recalc-matrix)</b>
+	<dd>Recalculates all the cells once. If the are circular references,
+	this may need to be repeated.
+<dt><b>(execute-extended-command)</b>
+	<dd>Read and execute a Scheme command.
+<dt><b>(keyboard-quit)</b>
+	<dd>Abort a multi-key command sequence.
+<dt><b>(quit-siag)</b>
+	<dd>Exit from Siag. If there are any unsaved changes, asks if they
+	should be saved.
+<dt><b>(no-op)</b>
+	<dd>Does nothing. Sometimes useful for debugging.
+</dl>
+
+<h3>Functions available for expressions</h3>
+
+There are also bindings to a number of standard floating-point functions.
+<ul>
+	<li>acos
+	<li>acosh
+	<li>asin
+	<li>asinh
+	<li>atan
+	<li>ceil
+	<li>cos
+	<li>cosh
+	<li>exp
+	<li>fabs
+	<li>floor
+	<li>log
+	<li>log10
+	<li>pow2
+	<li>pow10
+	<li>sin
+	<li>sinh
+	<li>sqrt
+	<li>tan
+	<li>tanh
+	<li>erf
+	<li>erfc
+	<li>j0
+	<li>j1
+	<li>lgamma
+	<li>y0
+	<li>y1
+	<li>expm1
+	<li>log1p
+	<li>cbrt
+	<li>atan2
+	<li>drem
+	<li>fmod
+	<li>hypot
+	<li>pow
+</ul>
+There are three ways to execute Scheme code:
+<ol>
+	<li>Enter it as an expression in a cell
+	<li>Pressing ( and typing it in the input window
+	<li>Loading it from a file using 
+		<b>(load </b><i>"filename"</i><b>)</b>
+</ol>
+A file can be loaded on startup by giving the option <b>-iFilename</b>
+on the command line. A useful file to load is siod.scm which adds
+common functions like caar, cadr and the like.
+<p>
+There is no difference between functions that are intended for commands
+and those that are intended for expressions. It is quite possible to
+enter the function (forward-cell) into a cell, making the point move
+forward every time the sheet is recalculated (a command cannot be
+entered directly as it returns nil and an expression must return
+a number, but it can be entered as <b>(begin (forward-cell) 0)</b>,
+which returns 0).
+<p>
+It is also possible
+to make the program compute the sum (+ 1 2) every time a certain key
+is pressed. Not very useful (except for debugging), but possible.
+This is done by changing the keybindings in the resource file.
+
+<h2>Examples</h2>
+<dl>
+<dt><b>123.4</b>
+	<dd>The constant 123.4
+<dt><b>(- (+ 1 2) 3)</b>
+	<dd>This evaluates to 0
+<dt><b>(get-cell 3 4)</b>
+	<dd>The contents of the cell in row 3, column 4
+<dt><b>(get-cell R (- C 1))</b>
+	<dd>The contents of the cell immediately to the left of the
+		current cell
+<dt><b>(href -1)</b>
+	<dd>The same as above
+<dt><b>(+ r2c3 r2c4)</b>
+	<dd>The sum of the value in row 2, column 3 and the value
+	in row 2, column 4
+<dt><b>(acos r3c1)</b>
+	<dd>Arc cosine of the value in row 3, column 1.
+<dt><b>(tan r2c2)</b>
+	<dd>Tangent of r2c2.
+<dt><b>(/ (sin r2c2) (cos r2c2))</b>
+	<dd>Also tangent of r2c2.
+<dt><b>(pow temp 0.25)</b>
+	<dd>The variable temp raised to the power of 1/4.
+<dt><b>(pow temp (/ 1 4))</b>
+	<dd>The same as above.
+<dt><b>(asin (sin 1.59))</b>
+	<dd>This evaluates to 1.59
+<dt><b>(r_sum r2c2..r5c6 r1c1 12)</b>
+	<dd>The sum of all numbers between row 2, column 2 and row 5,
+	column 6; the number in row 1, column 1; and the number 12.
+</dl>
+<hr>
+<address>Ulric Eriksson - October 1997 - ulric@edu.stockholm.se</address>
+</body>
+</html>
+

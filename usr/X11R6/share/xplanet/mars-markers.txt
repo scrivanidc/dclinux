@@ -1,0 +1,3 @@
+ 22.27     47.97       "Viking 1 Lander"
+ 47.67     225.74      "Viking 2 Lander"
+ 19.33     33.55       "Mars Pathfinder"

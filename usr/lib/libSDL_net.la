@@ -14,7 +14,7 @@ library_names='libSDL_net-1.2.so.0.0.0 libSDL_net-1.2.so.0 libSDL_net.so'
 old_library='libSDL_net.a'
 
 # Libraries that this one depends upon.
-dependency_libs=' -lSDL -lpthread'
+dependency_libs=' -L/usr/lib -lSDL -lpthread'
 
 # Version information for libSDL_net.
 current=0

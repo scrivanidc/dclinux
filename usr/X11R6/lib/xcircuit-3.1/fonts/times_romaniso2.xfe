@@ -1,0 +1,40 @@
+% XCircuit Font encoding (XFE) file
+name:     Times-RomanISO2
+file:	  times_romaniso2.lps
+family:	  Times-Roman
+weight:	  normal
+shape:    normal
+type:     PostScript
+encoding: ISOLatin2
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+TRspace TRexclam TRquote TRpound TRdollar TRpercent TRampersand TRapostrophe 
+TRlparen TRrparen TRasterisk TRplus TRcomma TRminus TRperiod TRslash TRzero 
+TRone TRtwo TRthree TRfour TRfive TRsix TRseven TReight TRnine TRcolon TRsemi 
+TRless TRequal TRmore TRquestion TRat TRA TRB TRC TRD TRE TRF TRG TRH TRI TRJ 
+TRK TRL TRM TRN TRO TRP TRQ TRR TRS TRT TRU TRV TRW TRX TRY TRZ TRlbracket 
+TRbackslash TRrbracket TRcaret TRunderscore TRapostrophe TRa TRb TRc TRd TRe 
+TRf TRg TRh TRi TRj TRk TRl TRm TRn TRo TRp TRq TRr TRs TRt TRu TRv TRw TRx 
+TRy TRz TRlbrace TRvbar TRrbrace TRtilde nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar
+TRAogonek TRuu TRLslash TRsy2 TRLcaron TRSacute TRsy1
+TRumlaut TRScaron TRScedil TRTcaron TRZacute TRdash TRZcaron TRZdot TRcirc
+TRaogonek TRced2 TRlslash TRacute TRlcaron TRsacute TRvee TRcedilla
+TRscaron TRscedil TRtcaron TRzacute TRuml2 TRzcaron TRzdot
+TRRacute TRAacute TRAcircum TRAbreve TRAdier TRLacute TRCacute TRCcedil
+TRCcaron TREacute TREogonek TREdier TREcaron TRIacute TRIcircum TRDcaron
+TREth TRNacute TRNcaron TROacute TROcircum TROuml2 TROdier TRtimes
+TRRcaron TRUcirc TRUacute TRUuml2 TRUdier TRYacute TRTcedil TRsset
+TRracute TRaacute TRacircum TRabreve TRadier TRlacute TRcacute TRccedil
+TRecaron TReacute TReogonek TRedier TRecaron TRiacute TRicircum TRdcaron
+TRdbar TRnacute TRncaron TRoacute TRocircum TRouml2 TRodier TRdivide
+TRrcaron TRucirc TRuacute TRuuml2 TRudier TRyacute TRtcedil TRdotacc
+
+derived:   Times-BoldISO2       bold     normal     PostScript
+derived:   Times-ItalicISO2     normal   italic     PostScript
+derived:   Times-BoldItalicISO2 bold     italic     PostScript

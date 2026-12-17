@@ -1,0 +1,12 @@
+Siag is a spreadsheet based on X and Scheme. It is copyrighted by its
+author, Ulric Eriksson, under the Gnu Public License. See Copying
+for details.
+
+To compile: See the files INSTALL and README.install. With a bit of luck,
+"sh INSTALL" will automatically compile and install everything.
+
+A few test examples are in the "examples" subdirectory.
+
+The program is designed for the Xaw3d widget set, but works fine with
+vanilla Athena widgets if -lXaw3d is deleted from the Imakefile.
+

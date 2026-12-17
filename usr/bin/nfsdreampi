@@ -1,0 +1,123 @@
+#!/bin/sh
+#
+# Mount NFS + Swap
+# Scrivani - 2025
+#
+dmesg -n 3
+#Classic BBA_Mode Standard IP/host to /etc/hosts
+echo "192.168.2.1 dreampi" > /etc/hosts
+
+# Defaults
+nfs_server="dreampi"
+path="/srv/netfs/dreamcast"
+size="4096"
+swap=1
+
+#CA CERTs
+cert_file=/usr/ssl/certs/ca-certificates.crt
+export SSL_CERT_FILE=$cert_file
+export CURL_CA_BUNDLE=$cert_file
+export WGET_CA_BUNDLE=$cert_file
+
+show_help() {
+    echo "Usage: $0 [options]"
+    echo ""
+    echo "Options:"
+    echo "  -nfsserver=IP       Set the NFS server IP or hostname (default: dreampi)"
+    echo "  -path=path         Set the path of NFS (default: /srv/netfs/dreamcast)"
+    echo "  -size=BYTES         Set NFS rsize/wsize (default: 4096)"
+    echo "  -noswap             Disable swap setup (default: enabled)"
+    echo "  -help              Show this help message"
+    echo ""
+    echo "Examples:"
+    echo "  $0 -nfsserver=192.168.0.10"
+    echo "  $0 -nfsserver=192.168.0.10 --noswap"
+    exit 1
+}
+
+# Parse arguments
+for arg in "$@"; do
+    case "$arg" in
+        -nfsserver=*)
+            nfs_server="${arg#*=}"
+            ;;
+        -path=*)
+            path="${arg#*=}"
+            ;;
+        -size=*)
+            size="${arg#*=}"
+            ;;
+        -noswap)
+            swap=0
+            ;;
+        -help)
+            show_help
+            ;;
+        *)
+            echo "Invalid argument: $arg"
+            show_help
+            ;;
+    esac
+done
+
+echo ">> mountnfs start"
+
+###############################################
+# 1. Test: check if NFS hostname is reachable
+###############################################
+echo ">> Testing connectivity to NFS server: $nfs_server"
+
+ping -c1 "$nfs_server" > /dev/null 2>&1
+if [ $? -ne 0 ]; then
+    echo "!! Host '$nfs_server' is unreachable."
+    #echo "Please type the NFS server IP or hostname:"
+    #read -r nfs_server
+
+    # Test again
+    echo ">> Retesting connectivity to: $nfs_server"
+    ping -c1 "$nfs_server" > /dev/null 2>&1
+    if [ $? -ne 0 ]; then
+        echo "!! Server is still unreachable. Aborting."
+        exit 1
+    fi
+fi
+
+echo ">> NFS server reachable: $nfs_server"
+echo ""
+
+###############################################
+# 2. Mount NFS volumes
+###############################################
+echo ">> Trying: Mount NFS - server > $nfs_server"
+
+mount -t nfs -o rw,hard,intr,rsize="$size",wsize="$size" "$nfs_server:$path/linux" /netfs
+mount -t nfs -o rw,hard,intr,rsize="$size",wsize="$size" "$nfs_server:$path/tmp" /tmp
+
+echo ">> Check NFS > running 'mount | grep nfs'"
+mount | grep nfs
+echo ""
+
+###############################################
+# 3. Swap over NFS
+###############################################
+if [ "$swap" -eq 1 ]; then
+    echo ">> Trying: Enable Swap over NFS - server > $nfs_server"
+
+    mkswap /netfs/swapfile
+    /etc/init.d/nfsswap.sh start
+
+    echo ">> Check SWAP Status > running 'free'"
+    free
+    echo ""
+
+    echo ">> Check SWAP Status > running 'cat /proc/swaps'"
+    cat /proc/swaps
+    echo ""
+fi
+
+echo ">> mountnfs finish"
+echo "We are done. Run '$0 -help' if needed."
+echo ""
+
+exit 0
+

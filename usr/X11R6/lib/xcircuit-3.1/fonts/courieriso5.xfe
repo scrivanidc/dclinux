@@ -1,0 +1,41 @@
+% XCircuit Font encoding (XFE) file
+name:     CourierISO5
+% file:     courier.lps
+file:     courieriso5.lps
+family:   Courier
+weight:   normal
+shape:    normal
+type:     PostScript
+encoding: ISOLatin5
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+Crspace Crexclam Crquote Crpound Crdollar Crpercent Crampersand Crapostrophe 
+Crlparen Crrparen Crasterisk Crplus Crcomma Crminus Crperiod Crslash Crzero 
+Crone Crtwo Crthree Crfour Crfive Crsix Crseven Creight Crnine Crcolon Crsemi 
+Crless Crequal Crmore Crquestion Crat CrA CrB CrC CrD CrE CrF CrG CrH CrI CrJ 
+CrK CrL CrM CrN CrO CrP CrQ CrR CrS CrT CrU CrV CrW CrX CrY CrZ Crlbracket 
+Crbackslash Crrbracket Crcaret Crunderscore Crapostrophe Cra Crb Crc Crd Cre 
+Crf Crg Crh Cri Crj Crk Crl Crm Crn Cro Crp Crq Crr Crs Crt Cru Crv Crw Crx 
+Cry Crz Crlbrace Crvbar Crrbrace Crtilde nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar Cronesmall Crgrave Cracute
+Crhat Crtilde Crbar Cruu Crdot Crumlaut nullchar Crcirc Crcedilla nullchar
+Cruml2 Crced2 Crvee Crspace
+Crupexclam Crcent Crlb Crsy2 Cryen Crvbar Crsy1 Crumlaut Crcopy
+Crordfem Crlgqt Crlognot Crdash Crregis Crbar Crcirc Crpm Crtwosup
+Crthreesup Cracute Crmu Crpara Crdot Crcedilla Cronesup Crordmasc
+Crrgqt Crquarter Crhalf Crthreeq Cruqest
+CrAgrave CrAacute CrAcircum CrAtilde CrAdier CrAring CrAE CrCcedil
+CrEgrave CrEacute CrEcircum CrEdier CrIgrave CrIacute CrIcircum CrIdier
+CrGuu CrNtilde CrOgrave CrOacute CrOcircum CrOtilde CrOdier Crtimes
+CrOslash CrUgrave CrUacute CrUcircum CrUdier CrIdot CrScedil Crsset
+Cragrave Craacute Cracircum Cratilde Cradier Craring Crae Crccedil
+Cregrave Creacute Crecircum Credier Crigrave Criacute Cricircum Cridier
+Crguu Crntilde Crograve Croacute Crocircum Crotilde Crodier Crdivide
+Crosl Crugrave Cruacute Crucircum Crudier Crdotlessi Crscedil Crydier
+
+derived:   Courier-BoldISO5       bold     normal     PostScript
+derived:   Courier-ItalicISO5     normal   italic     PostScript
+derived:   Courier-BoldItalicISO5 bold     italic     PostScript

@@ -1,0 +1,131 @@
+#!/bin/bash
+
+printf "Collecting..."
+
+# ===== COLORS COMPATIVEIS =====
+RESET="$(printf '\033[0m')"
+BOLD="$(printf '\033[1m')"
+
+# cores estilo neofetch
+CYAN="$(printf '\033[36m')"       # titulos em verde agua
+YELLOW="$(printf '\033[33m')"     # valores amarelo padrao compativel Dreamcast
+RED="$(printf '\033[31m')"        # vermelho para titulo principal
+
+LABEL="${BOLD}${CYAN}"
+INFO="${YELLOW}"
+TITLE="${BOLD}${RED}"
+
+# ===== SYSTEM INFO =====
+user="$USER"
+host="$(hostname)"
+os="$(uname -s)"
+kernel="$(uname -r)"
+arch="$(uname -m)"
+uptime="$(uptime | sed 's/.*up //' | sed 's/,.*//' | sed 's/^[[:space:]]*//')"
+shell="$(basename "$SHELL")"
+
+mem_total="$(free -m | awk '/Mem:/ {print $2}')"
+mem_used="$(free -m | awk '/Mem:/ {print $3}')"
+
+# ===== NETWORK via ifconfig (para Dreamcast) =====
+iface="$(ifconfig | grep 'Link encap' | head -n1 | awk '{print $1}')"
+ipaddr="$(ifconfig "$iface" 2>/dev/null | awk '/inet addr:/ {print $2}' | cut -d: -f2)"
+
+# ===== ADICIONAR (BBA Mode) SE IP == 192.168.2.2 =====
+if [ "$ipaddr" = "192.168.2.2" ]; then
+    ip_display="$ipaddr (BBA Mode)"
+else
+    ip_display="$ipaddr"
+fi
+
+timezone="$(date +%Z)"
+time_now="$(date +%H:%M:%S)"
+date_now="$(date +%Y-%m-%d)"
+
+# ===== NFS MOUNTED =====
+nfs_mounts="$(grep ' nfs ' /proc/mounts | awk '{print $1 " on " $2}')"
+if [ -z "$nfs_mounts" ]; then
+    nfs_mounts="None"
+fi
+
+# ===== SWAP STATUSS =====
+swap_total="$(free -m | awk '/Swap:/ {print $2}')"
+swap_used="$(free -m | awk '/Swap:/ {print $3}')"
+
+# ===== RESOLUTION, CPU, GPU =====
+#resolution="$(dmesg | grep 'fb0: Mode' | awk '{print $3}' | cut -d'-' -f1)"
+cable="$(dmesg | grep 'cable: ' | awk '{print $8}' | head -n 1)"
+#cpu="$(dmesg | grep 'CPU: ' | awk '{print $2}' | head -n 1)"
+cpu_clock="$(dmesg | grep 'CPU clock: ' | awk '{print $3}' | head -n 1)"
+#gpu="$(dmesg | grep 'fb0: ' | sed -n 's/fb0: \([a-zA-Z0-9 ]*\) frame buffer.*/\1/p' | head -n 1)"
+
+
+# ===== spacing =====
+printf "\n"
+
+# ===== TITULO =====
+printf "    %sWelcome to LinuxDC Fetch%s\n\n" "${TITLE}" "${RESET}"
+
+# ===== PRINT INFO =====
+printf "     .--.          ${LABEL}USER:${RESET}       ${INFO}%s@%s${RESET}\n" "$user" "$host"
+printf "    |o_o |         ${LABEL}OS:${RESET}         ${INFO}%s${RESET}\n" "$os"
+printf "    |:_/ |         ${LABEL}KERNEL:${RESET}     ${INFO}%s${RESET}\n" "$kernel"
+printf "   //   \\\\ \\        ${LABEL}ARCH:${RESET}       ${INFO}%s${RESET}\n" "$arch"
+printf "  (|     | )       ${LABEL}UPTIME:${RESET}     ${INFO}%s${RESET}\n" "$uptime"
+printf " /'_   _/'\\        ${LABEL}SHELL:${RESET}      ${INFO}%s${RESET}\n" "$shell"
+printf " \\___)=(___/       ${LABEL}GUI:${RESET}        ${INFO}XFree86 3.3.6 (X11)${RESET}\n"
+printf "                   ${LABEL}NET IFACE:${RESET}  ${INFO}%s${RESET}\n" "$iface"
+printf "                   ${LABEL}IP:${RESET}         ${INFO}%s${RESET}\n" "$ip_display"
+printf "                   ${LABEL}DATE:${RESET}       ${INFO}%s${RESET}\n" "$date_now"
+printf "                   ${LABEL}TIME:${RESET}       ${INFO}%s - %s${RESET}\n" "$timezone" "$time_now"
+
+# ===== RESOLUTION, CPU, GPU =====
+printf "                   ${LABEL}SYSTEM:${RESET}     ${INFO}Sega Dreamcast${RESET}\n"
+printf "                   ${LABEL}CPU:${RESET}        ${INFO}SH7750/SH7751 %s${RESET}\n" "$cpu_clock"
+printf "                   ${LABEL}GPU:${RESET}        ${INFO}NEC PowerVR2 8MB${RESET}\n" "$gpu"
+printf "                   ${LABEL}MEMORY:${RESET}     ${INFO}%sMB / %sMB${RESET}\n" "$mem_used" "$mem_total"
+printf "                   ${LABEL}RESOLUTION:${RESET} ${INFO}640x480 - %s${RESET}\n" "$cable"
+
+# ===== SWAP STATUS =====
+printf "                  ${LABEL} SWAP USED:${RESET}  ${INFO}%sMB / %sMB${RESET}\n" "$swap_used" "$swap_total"
+
+# ===== NFS MOUNTED =====
+printf "                  ${LABEL} NFS MOUNTS:${RESET}\n"
+# imprimir cada linha separadamente com alinhamento
+echo "$nfs_mounts" | while IFS= read -r line; do
+    printf "                   ${INFO}%s${RESET}\n" "$line"
+done
+
+# ===== GET A JOKE ONLY IF IP IS SET =====
+if [ -n "$ip_display" ] && [ "$iface" == "eth0" ]; then
+    # Gerar um número aleatório de 1 a 3 usando expr
+    joke_type=$(expr $(( $(date +%s) % 2 + 1 )))
+    #joke_type=$(( $(date +%s) % 2 + 1 ))
+
+    # Escolher a URL com base no número aleatório gerado   )"
+    case $joke_type in
+        1)
+            joke_json=$(carl https://official-joke-api.appspot.com/jokes/programming/random | tr -d '[]')  # programming joke
+            category="Programming"
+            ;;
+        2) 
+            joke_json=$(carl https://official-joke-api.appspot.com/random_joke | tr -d '[]')  # random joke (outra categoria)
+            category="Random"
+            ;;
+        *)
+            joke_json=$(carl https://official-joke-api.appspot.com/random_joke | tr -d '[]')  # default caso
+            category="Random"
+            ;;
+    esac
+
+    # Parse the joke from the JSON response
+    joke_setup=$(echo "$joke_json" | awk -F'"setup":"' '{print $2}' | awk -F'","punchline"' '{print $1}')
+    joke_punchline=$(echo "$joke_json" | awk -F'"punchline":"' '{print $2}' | awk -F'","id"' '{print $1}')
+
+    # Print the joke
+    printf "    ${TITLE}Online %s Joke:${RESET} %s - %s\n" "$category" "$joke_setup" "$joke_punchline"
+else
+    printf "\n"
+fi
+
+exit 0

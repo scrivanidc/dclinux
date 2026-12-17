@@ -1,0 +1,71 @@
+%include "default.mgp"
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%page
+%FORE "white", SIZE 8
+%center
+
+A Historia do Dreamcast
+%SIZE 4, FORE "yellow"
+1998 - 2001
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%page
+%FORE "cyan", SIZE 7
+%center
+
+Lancamento no Japao
+
+
+%left
+%SIZE 6, FORE "white"
+- 27 de novembro de 1998
+- Primeiro console da 6a geracao
+- Hardware SH-4 + PowerVR2
+- Vendas iniciais muito fortes
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%page
+%FORE "green", SIZE 7
+%center
+Inovacoes do Dreamcast
+
+%left
+%SIZE 6, FORE "white"
+- Primeiro console com modem embutido
+- Jogos online oficiais
+- VMU com tela LCD
+- Baseado na placa arcade NAOMI
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%page
+%FORE "red", SIZE 7
+%center
+O Declinio
+
+%left
+%SIZE 6, FORE "white"
+- Competicao acirrada com o PlayStation 2
+- Problemas financeiros da Sega
+- Fraca adesao de third-parties
+- Producao encerrada em 2001
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%page
+%FORE "orange", SIZE 7
+%center
+Legado
+
+%left
+%SIZE 6, FORE "white"
+- Considerado um dos consoles mais inovadores
+- Comunidade ativa ate hoje
+- Homebrew e mods continuam surgindo
+- Marco inicial do jogo online em consoles
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+

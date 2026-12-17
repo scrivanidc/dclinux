@@ -1,0 +1,27 @@
+.TH TZCOORD.PL 1
+.\" NAME should be all caps, SECTION should be 1-8, maybe w/ subsection
+.\" other parms are allowed: see man(7), man(1)
+.SH NAME
+tzcoord.pl \- script that prints coordinates of a named timezone
+.SH "DESCRIPTION"
+.\"This manual page documents briefly the 
+.\".BR tzcoord.pl
+.\"script.
+.\"This manual page was written for the Debian GNU/Linux distribution
+.\"because the original program does not have a manual page.
+.\".PP
+.B tzcoord.pl
+prints coordinates of a named timezone in the same
+format that xplanet (see 
+.BR xplanet(1)
+manual page) uses in the
+argument of its `-observer' option.
+
+The first argument is a substring matching the name field of the
+file, the second argument is the path to the zone.tab file.
+
+.SH AUTHOR
+.B tzcoord.pl 
+was written by Marcus Harnisch <marcus.harnisch@gmx.net>. This manual
+page was written by Gopal Narayanan <gopal@debian.org>, for the Debian
+GNU/Linux system (but may be used by others).

@@ -1,0 +1,56 @@
+%! PostScript set of library objects for XCircuit
+%  Library name is: courieriso5
+%  Version: 2.0
+%
+%
+
+% XCircuitLib library built-in objects
+/CrGuu {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrG
+1.00 0 0 2 Cruu
+endgate
+} def
+
+/CrIdot {
+% 4 0 20 37 bbox
+begingate
+1.00 0 0 0 CrI
+1.00 0 1 12 Crdot
+endgate
+} def
+
+/CrScedil {
+% 4 -6 20 32 bbox
+begingate
+1.00 0 0 0 CrS
+1.00 0 1 0 Crcedilla
+endgate
+} def
+
+/Crscedil {
+% 4 -6 20 22 bbox
+begingate
+1.00 0 0 0 Crs
+1.00 0 4 0 Crcedilla
+endgate
+} def
+
+/Crguu {
+% 4 -6 20 30 bbox
+begingate
+1.00 0 0 0 Crg
+1.00 0 2 -8 Cruu
+endgate
+} def
+
+/Crdotlessi {
+% 6 0 18 24 bbox
+begingate
+1  1.00 6 0 18 0 2 polygon
+1  1.00 12 0 12 18 8 18 3 polygon
+endgate
+} def
+
+% EndLib

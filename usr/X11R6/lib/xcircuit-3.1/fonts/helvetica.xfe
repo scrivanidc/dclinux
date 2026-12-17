@@ -1,0 +1,39 @@
+% XCircuit Font encoding (XFE) file
+name:     Helvetica
+file:     helvetica.lps
+family:	  Helvetica
+weight:	  normal
+shape:    normal
+type:     PostScript
+encoding: Standard
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+Hvspace Hvexclam Hvquote Hvpound Hvdollar Hvpercent Hvampersand Hvapostrophe 
+Hvlparen Hvrparen Hvasterisk Hvplus Hvcomma Hvminus Hvperiod Hvslash Hvzero 
+Hvone Hvtwo Hvthree Hvfour Hvfive Hvsix Hvseven Hveight Hvnine Hvcolon Hvsemi 
+Hvless Hvequal Hvmore Hvquestion Hvat HvA HvB HvC HvD HvE HvF HvG HvH HvI HvJ 
+HvK HvL HvM HvN HvO HvP HvQ HvR HvS HvT HvU HvV HvW HvX HvY HvZ Hvlbracket 
+Hvbackslash Hvrbracket Hvcaret Hvunderscore Hvapostrophe Hva Hvb Hvc Hvd Hve 
+Hvf Hvg Hvh Hvi Hvj Hvk Hvl Hvm Hvn Hvo Hvp Hvq Hvr Hvs Hvt Hvu Hvv Hvw Hvx 
+Hvy Hvz Hvlbrace Hvvbar Hvrbrace Hvtilde nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar Hvupexclam Hvcent Hvlb 
+Hvaslash Hvyen Hvitf Hvsy1 Hvsy2 Hvapos2 Hvlqt Hvlgqt Hvlsang Hvrsang Hvfi 
+Hvfl nullchar Hvdash Hvdag Hvddag Hvdot nullchar Hvpara Hvbullet Hvcomma2 
+Hvrqt2 Hvrqt Hvrgqt Hvdots Hvperzer nullchar Hvuqest nullchar Hvgrave Hvacute 
+Hvhat Hvtilchar Hvbar Hvuu Hvdot Hvumlaut nullchar Hvcirc Hvcedilla nullchar 
+Hvuml2 Hvced2 Hvvee Hvemdash nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar HvAE nullchar Hvordfem nullchar nullchar 
+nullchar nullchar HvLslash HvOslash HvOE Hvordmasc nullchar nullchar 
+nullchar nullchar nullchar Hvae nullchar nullchar nullchar Hvonesup
+nullchar nullchar Hvlslash Hvosl Hvoe Hvsset nullchar nullchar nullchar 
+nullchar
+
+derived:   Helvetica-Bold         bold     normal     PostScript
+derived:   Helvetica-Oblique      normal   italic     PostScript
+derived:   Helvetica-BoldOblique  bold     italic     PostScript

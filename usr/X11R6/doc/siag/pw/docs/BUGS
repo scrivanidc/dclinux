@@ -1,0 +1,11 @@
+
+Hscroll doesn't do anything.
+
+Vscroll always thinks the document has 100000 lines.
+
+Images deleted if no text after.
+
+Images are not loaded when the document is saved and reopened.
+
+The ruler is redrawn with the most recently used colour, not black.
+

@@ -1,0 +1,41 @@
+% XCircuit Font encoding (XFE) file
+name:     CourierISO2
+% file:     courier.lps
+file:	  courieriso2.lps
+family:	  Courier
+weight:	  normal
+shape:    normal
+type:     PostScript
+encoding: ISOLatin2
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+Crspace Crexclam Crquote Crpound Crdollar Crpercent Crampersand Crapostrophe 
+Crlparen Crrparen Crasterisk Crplus Crcomma Crminus Crperiod Crslash Crzero 
+Crone Crtwo Crthree Crfour Crfive Crsix Crseven Creight Crnine Crcolon Crsemi 
+Crless Crequal Crmore Crquestion Crat CrA CrB CrC CrD CrE CrF CrG CrH CrI CrJ 
+CrK CrL CrM CrN CrO CrP CrQ CrR CrS CrT CrU CrV CrW CrX CrY CrZ Crlbracket 
+Crbackslash Crrbracket Crcaret Crunderscore Crapostrophe Cra Crb Crc Crd Cre 
+Crf Crg Crh Cri Crj Crk Crl Crm Crn Cro Crp Crq Crr Crs Crt Cru Crv Crw Crx 
+Cry Crz Crlbrace Crvbar Crrbrace Crtilde nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar
+nullchar nullchar nullchar nullchar nullchar nullchar
+CrAogonek Cruu CrLslash Crsy2 CrLcaron CrSacute Crsy1
+Crumlaut CrScaron CrScedil CrTcaron CrZacute Crdash CrZcaron CrZdot Crcirc
+Craogonek Crced2 Crlslash Cracute Crlcaron Crsacute Crvee Crcedilla
+Crscaron Crscedil Crtcaron Crzacute Cruml2 Crzcaron Crzdot
+CrRacute CrAacute CrAcircum CrAbreve CrAdier CrLacute CrCacute CrCcedil
+CrCcaron CrEacute CrEogonek CrEdier CrEcaron CrIacute CrIcircum CrDcaron
+CrEth CrNacute CrNcaron CrOacute CrOcircum CrOuml2 CrOdier Crtimes
+CrRcaron CrUcirc CrUacute CrUuml2 CrUdier CrYacute CrTcedil Crsset
+Crracute Craacute Cracircum Crabreve Cradier Crlacute Crcacute Crccedil
+Crecaron Creacute Creogonek Credier Crecaron Criacute Cricircum Crdcaron
+Crdbar Crnacute Crncaron Croacute Crocircum Crouml2 Crodier Crdivide
+Crrcaron Crucirc Cruacute Cruuml2 Crudier Cryacute Crtogonek Crdotacc
+
+derived:   Courier-BoldISO2       bold     normal     PostScript
+derived:   Courier-ItalicISO2     normal   italic     PostScript
+derived:   Courier-BoldItalicISO2 bold     italic     PostScript

@@ -1,0 +1,23 @@
+/* XPM */
+static char * printer_xpm[] = {
+"16 16 4 1",
+" 	c None",
+".	c #000000000000",
+"X	c #FFFFFFFFFFFF",
+"o	c #FFFFFFFF0000",
+"                ",
+"    ..........  ",
+"   .XXXXXXX.XX. ",
+"   .X....X..XX. ",
+"  .XXXXXXX.XXX. ",
+"  .X..X..X..... ",
+"  .XXXXXXX.     ",
+" ............   ",
+" .oooooooooo.   ",
+" .oooo..o..o..  ",
+" .oooooooooo..  ",
+" .oooooooooo..  ",
+" .oooooooooo..  ",
+" .oooooooooo.   ",
+" ............   ",
+"                "};

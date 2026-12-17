@@ -1,0 +1,56 @@
+<html>
+<head>
+<title>Interpreters</title>
+</head>
+
+<body>
+<h1>Interpreters</h1>
+
+It is pretty common for applications to offer extension capabilities
+by means of a simple "extension language". Usually this language is
+invented for the particular application, rather than simply picking
+one of the many available interpreters. This forces users to learn
+a new language just to be able to use the program.
+<p>
+In contrast, early versions of Siag used Scheme as its interpreter.
+The implementation chosen was SIOD by George Carrette. This concept
+has now been taken even further by adding support for multiple
+interpreters.
+<p>
+The supporting code for each language resides in its own module.
+As an example, Siag can currently be linked with support for these
+interpreters:
+<dl>
+<dt><b>SIOD</b>
+<dd>An extremely small Scheme interpreter which cooperates
+exceptionally well with C.
+<dt><b>Guile</b>
+<dd>Another Scheme interpreter. This one follows the R4RS more closely
+than SIOD, which can be important if external Scheme programs are to
+be used in Siag.
+<dt><b>Tcl</b>
+<dd>Tcl is another popular embeddable scripting language.
+<dt><b>C</b>
+<dd>Expressions in Siag can also be written in a simple C-like
+syntax.
+</dl>
+
+Pathetic Writer and Egon Animator can be linked with SIOD, Guile
+and Tcl.
+
+<h2>Cross-calling</h2>
+
+One interpreter can call another using a string-based interface.
+In SIOD, a call to make Tcl beep can look like this:
+<pre>
+(exec-expr 'Tcl "puts \\a")
+</pre>
+And Tcl can tell Guile to collect garbage in the following fashion:
+<pre>
+exec-expr Guile "(gc)"
+</pre>
+<hr>
+<address>Ulric Eriksson - July 1997 - ulric@edu.stockholm.se</address>
+</body>
+</html>
+

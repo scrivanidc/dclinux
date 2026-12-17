@@ -1,0 +1,899 @@
+%% Sample mmaker input file.
+%% Mark Allman (mallman@grc.nasa.gov)
+%%
+%% (any line starting with a '%' is just passed along to magicpoint
+%% -- if it is not a command then it is a comment)
+%% DEFINE: bgrad 0 0 128 90 1 "black" "blue"
+%% DEFINE: lfooter Sept. 2002
+%% DEFINE: rfooter Allman
+%% DEFINE: cfooter Foo Conference
+%deffont "standard" xfont "helvetica-medium-r", tfont "standard.ttf", tmfont "hoso6.ttf"
+%deffont "thick" xfont "helvetica-bold-r", tfont "thick.ttf", tmfont "hoso6.ttf"
+%deffont "typewriter" xfont "courier-medium-r", tfont "typewriter.ttf", tmfont "hoso6.ttf"
+%deffont "italics" xfont "helvetica-medium-r", tfont "standard.ttf", tmfont "hoso6.ttf"
+%deffont "boldit" xfont "helvetica-medium-r", tfont "standard.ttf", tmfont "hoso6.ttf"
+%default 1 center, size 2, fore "black", back "white", font "standard", hgap 0
+%default 2 size 6, vgap 10, prefix " ", fore "black", font "thick"
+%default 3 size 1, bar "black" 5, vgap 0, leftfill, font "standard"
+%default 4 size 5, fore "black", vgap 30, prefix " ", font "standard"
+%tab 1 vgap 15, prefix "  ", icon arc "black" 35, hgap 0
+%tab 2 size 4, vgap 15, prefix "    ", icon delta3 "black" 40, hgap 0
+%tab 3 size 4, vgap 15, prefix "      ", icon box "black" 35, hgap 0
+%tab 4 size 4, vgap 15, prefix "        ", icon dia "black" 40, hgap 0
+%page, size 4, vgap 15, fore "black", back "white"
+%nodefault
+%font "standard", back "white", fore "black", size 4, vgap 15
+
+
+
+%area 100 100, leftfill
+%center
+%size 8
+%font "thick"
+
+
+
+mmaker Example
+
+
+%font "standard"
+%size 6
+Mark Allman
+mallman@grc.nasa.gov
+%size 4
+%ccolor "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Setting Up
+
+%size 4
+
+Lines at the beginning of the file that start with "DEFINE:" (case \
+insensative) set various defaults for the set of slides (e.g., \
+background color).  If you look in this file you'll see the \
+defaults re-defined at the beginning of the time (except for the \
+defines that are commented out -- which have no defaults and are \
+presented as exmaples only).
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+A Slide
+
+%size 4
+
+The title of the slide is given on the first line of the slide.
+
+Everything after the first line is the body of the slides.
+
+The first slide had a blank first line (after the comments and \
+the defines) -- which means it had no title. 
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+A Slide (cont.)
+
+%size 4
+
+If the title of a slide is a "+" the title of the last slide \
+is used (with "(cont.)" tacked on the end).
+
+As you can see, the "\" at the end of a line is used to continue \
+a line, in the unix tradition of how things Should Work.
+
+Also, you'll note that "---" on a line by itself separates one \
+slide from the next.
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Bullets
+
+%size 4
+
+	Some number of spaces and then a "." at the beginning of a line \
+ indicate a bullet item (zero is a number).
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+		The number of spaces before the bullet defines the level of the \
+  item.
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+			See, this is the third level.
+
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+				And, this is the fourth.
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Commands
+
+%size 4
+
+	mmaker treats lines beginning with a "*" as commands.
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	The next few slides show some examples of these commands.
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Alignment
+
+%size 4
+
+You can format things, like so...
+
+
+%center
+This is centered.
+
+%right
+This is right justified.
+
+%leftfill
+Back to normal.
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Fonts
+
+%size 4
+
+	There are three out-of-the-box fonts (if you follow the directions \
+ from the README):
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+		Normal
+%font "thick"
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+		A bold font.
+%font "typewriter"
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+		A "typewriter" or courier font.
+%font "italics"
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+		An italics font
+%font "standard"
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+		Back to normal.
+
+The fonts don't work right when generating postscript.  There are \
+ways to fix this, but I haven't yet bothered to figure them out.
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Fonts (cont.)
+
+%size 4
+
+You can also change fonts in the middle of lines like 
+%font "thick"
+%cont
+this!
+%font "standard"
+
+Or:
+
+   For our simulations we used the 
+%font "typewriter"
+%cont
+ns 
+%font "standard"
+%cont
+network simulator.
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Font Sizes
+
+%size 4
+
+	Also, you can change the size of the text...
+
+%size 7
+Size 7 type
+%size 6
+
+Size 6 type
+%size 4
+
+Normal size type (the "-" means return the the default on many of \
+the mmaker commands).
+
+The font size is preserved across slide boundaries.
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Prefix
+
+%size 4
+
+	You can use the "*PS x" command to set the default prefix for \
+ each line to x spaces.
+
+%prefix "        "
+For instance, the text is now being indented by eight spaces.  \
+And, this is a long line to show that when the text wraps around \
+the new lines are indeed indented as appropriate.
+
+%prefix "    "
+Now things are indented 4 spaces.
+
+%prefix ""
+Now we're back to the default.
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Numbered Lists
+
+%size 4
+
+You can make mmaker number lists for you, like so:
+
+%prefix "   "
+1.  Item 1
+%prefix " "
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+%prefix "   "
+2.  Item 2
+%prefix " "
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+%prefix "     "
+10.  And, you can make it start with a given number, like so.
+%prefix " "
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+%prefix "     "
+11.  Second level-2 bullet
+%prefix " "
+
+When you start a new list you really should explicitly give the \
+number of the first item, so...
+
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+%prefix "   "
+1.  first
+%prefix " "
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+%prefix "   "
+2.  second
+%prefix " "
+ 
+is more appropriate.
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+LaTeX
+
+%size 4
+
+You can inline LaTex, like so:
+%newimage -yscrzoom 7 "MGP-LATEX-example.mm-1.ps"
+
+All consecutive lines that start with a ")" are handed to LaTeX \
+together. 
+
+Also note that the "*Ilt x" command is required after the \
+embedded LaTeX stuff to actually suck the LaTeX image into the \
+MGP file (The "*Ilt" command always sucks in the most recent latex \
+produced bit).  The "x" is the percentage of screen the image will \
+take up.  Or, more accurately the percentage of the space on the \
+y-axis the image will take (the equation will be scaled \
+appropriately along the x-axis).
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Pausing
+
+%size 4
+
+	You can make mgp print a slide in sections with pause commands \
+ like so.
+%pause
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	This bullet will show up after the "next" command (space, etc.) \
+ is given by the user.
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Spacing Between Lines
+
+%size 4
+
+You can adjust the spacing between lines (the "vertical gap") using \
+the "*V x" command -- where x is some integer (a percentage of the \
+current font size, actually).  Some examples:
+
+B
+%vgap 10
+B
+%vgap 20
+B
+%vgap 50
+B
+%vgap 100
+B
+%vgap 15
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Spacing Between Lines (cont.)
+
+%size 4
+
+You can use the "*tight", "*Tight" and "*TIGHT" commands to crunch \
+more things on each slide without fiddling with the "*V" command.  \
+The next 4 slides are examples:
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Spacing Between Lines (cont.)
+
+%size 4
+
+	1
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	2
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	3
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	4
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	5
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	6
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	7
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	8
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	9
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	10
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	11
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	12
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	13
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	14
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	15
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	16
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	17
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	18
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	19
+%size 1, vgap 0
+
+
+%size 4, vgap 15
+	20
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Spacing Between Lines (cont.)
+
+%size 4
+
+%vgap 11
+	1
+%size 1, vgap 0
+
+%size 4, vgap 15
+	2
+%size 1, vgap 0
+
+%size 4, vgap 15
+	3
+%size 1, vgap 0
+
+%size 4, vgap 15
+	4
+%size 1, vgap 0
+
+%size 4, vgap 15
+	5
+%size 1, vgap 0
+
+%size 4, vgap 15
+	6
+%size 1, vgap 0
+
+%size 4, vgap 15
+	7
+%size 1, vgap 0
+
+%size 4, vgap 15
+	8
+%size 1, vgap 0
+
+%size 4, vgap 15
+	9
+%size 1, vgap 0
+
+%size 4, vgap 15
+	10
+%size 1, vgap 0
+
+%size 4, vgap 15
+	11
+%size 1, vgap 0
+
+%size 4, vgap 15
+	12
+%size 1, vgap 0
+
+%size 4, vgap 15
+	13
+%size 1, vgap 0
+
+%size 4, vgap 15
+	14
+%size 1, vgap 0
+
+%size 4, vgap 15
+	15
+%size 1, vgap 0
+
+%size 4, vgap 15
+	16
+%size 1, vgap 0
+
+%size 4, vgap 15
+	17
+%size 1, vgap 0
+
+%size 4, vgap 15
+	18
+%size 1, vgap 0
+
+%size 4, vgap 15
+	19
+%size 1, vgap 0
+
+%size 4, vgap 15
+	20
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Spacing Between Lines (cont.)
+
+%size 4
+
+%vgap 7
+	1
+%size 1, vgap 0
+%size 4, vgap 15
+	2
+%size 1, vgap 0
+%size 4, vgap 15
+	3
+%size 1, vgap 0
+%size 4, vgap 15
+	4
+%size 1, vgap 0
+%size 4, vgap 15
+	5
+%size 1, vgap 0
+%size 4, vgap 15
+	6
+%size 1, vgap 0
+%size 4, vgap 15
+	7
+%size 1, vgap 0
+%size 4, vgap 15
+	8
+%size 1, vgap 0
+%size 4, vgap 15
+	9
+%size 1, vgap 0
+%size 4, vgap 15
+	10
+%size 1, vgap 0
+%size 4, vgap 15
+	11
+%size 1, vgap 0
+%size 4, vgap 15
+	12
+%size 1, vgap 0
+%size 4, vgap 15
+	13
+%size 1, vgap 0
+%size 4, vgap 15
+	14
+%size 1, vgap 0
+%size 4, vgap 15
+	15
+%size 1, vgap 0
+%size 4, vgap 15
+	16
+%size 1, vgap 0
+%size 4, vgap 15
+	17
+%size 1, vgap 0
+%size 4, vgap 15
+	18
+%size 1, vgap 0
+%size 4, vgap 15
+	19
+%size 1, vgap 0
+%size 4, vgap 15
+	20
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Spacing Between Lines (cont.)
+
+%size 4
+
+%vgap 2
+	1
+%size 1, vgap 0
+%size 4, vgap 15
+	2
+%size 1, vgap 0
+%size 4, vgap 15
+	3
+%size 1, vgap 0
+%size 4, vgap 15
+	4
+%size 1, vgap 0
+%size 4, vgap 15
+	5
+%size 1, vgap 0
+%size 4, vgap 15
+	6
+%size 1, vgap 0
+%size 4, vgap 15
+	7
+%size 1, vgap 0
+%size 4, vgap 15
+	8
+%size 1, vgap 0
+%size 4, vgap 15
+	9
+%size 1, vgap 0
+%size 4, vgap 15
+	10
+%size 1, vgap 0
+%size 4, vgap 15
+	11
+%size 1, vgap 0
+%size 4, vgap 15
+	12
+%size 1, vgap 0
+%size 4, vgap 15
+	13
+%size 1, vgap 0
+%size 4, vgap 15
+	14
+%size 1, vgap 0
+%size 4, vgap 15
+	15
+%size 1, vgap 0
+%size 4, vgap 15
+	16
+%size 1, vgap 0
+%size 4, vgap 15
+	17
+%size 1, vgap 0
+%size 4, vgap 15
+	18
+%size 1, vgap 0
+%size 4, vgap 15
+	19
+%size 1, vgap 0
+%size 4, vgap 15
+	20
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Images
+
+%size 4
+
+To slurp in an image you can use the "*I f x" command -- where \
+f is the name of the file and x is the percentage of the y-axis \
+the image will occupy.
+
+%center
+%newimage -yscrzoom 60 "tcp-bug.ps"
+
+This will suck in any sort of commands that magicpoint knows about.
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Images (cont.)
+
+%size 4
+
+Note: sucking in non-encapsulated postscript causes all sorts of \
+headaches.  Either generate eps figures or get to know ps2eps.
+%ccolor "black"
+%fore "black"
+%page, size 4, vgap 15, fore "black", back "white"
+
+Footers
+
+%size 4
+
+We have a way to place footers on every slide.  For example:
+
+%ccolor "black"
+%fore "black"
+%area 100 3 0 96, size 90, left
+left footer
+%area 100 3 34 96, size 90, center
+center footer
+%area 100 3 68 96, size 90, right
+right footer  
+%page, size 4, vgap 15, fore "black", back "white"
+
+Footers (cont.)
+
+%size 4
+
+Footers can be overridden on subsequent slides, for instance:
+
+Using a "%d" in any footer places the current slide number in \
+the footer in place of the %d.
+
+Also, note that there are 3 defines for setting footers at the \
+beginning of your file.
+%ccolor "black"
+%fore "black"
+%area 100 3 0 96, size 90, left
+left footer
+%area 100 3 34 96, size 90, center
+center footer
+%area 100 3 68 96, size 90, right
+slide 24  
+%page, size 4, vgap 15, fore "black", back "white"
+
+Setting Parameters
+
+%size 4
+
+All settings except the *S, *Bl, *Br and *Bc settings are reset \
+at the beginning of each new slide.  
+%ccolor "black"
+%fore "black"
+%area 100 3 0 96, size 90, left
+left footer
+%area 100 3 34 96, size 90, center
+center footer
+%area 100 3 68 96, size 90, right
+slide 25  
+%page, size 4, vgap 15, fore "black", back "white"
+
+Connecting Slide Sets
+
+%size 4
+
+Sometimes it is handy to collect input from a number of mmaker \
+input files to present as one talk.  A few notes to help \
+facilitate that:
+
+The mmaker script leaves a ".mmaker-last-slide" file containing \
+the number of the last slide processed when it is done.
+
+When adding the second (third, etc.) mmaker input file to a \
+talk use the "-a" option to append to the output file.  \
+(This prevents a bunch of preamble stuff from being put 
+into the middle of the generated .mgp file.)
+%ccolor "black"
+%fore "black"
+%area 100 3 0 96, size 90, left
+left footer
+%area 100 3 34 96, size 90, center
+center footer
+%area 100 3 68 96, size 90, right
+slide 26  
+%page, size 4, vgap 15, fore "black", back "white"
+
+Connecting Slide Sets (cont.)
+
+%size 4
+
+You'll also want to start slide numbering at something besides \
+1.  So, you'll need to use the "-n X" option which sets the first \
+slide to number X+1.  A valid way to do this might be:
+
+    mmaker -n `cat .mmaker-last-slide` -a input2 output
+%ccolor "black"
+%fore "black"
+%area 100 3 0 96, size 90, left
+left footer
+%area 100 3 34 96, size 90, center
+center footer
+%area 100 3 68 96, size 90, right
+slide 27  
+%page, size 4, vgap 15, fore "black", back "white"
+
+Other Options
+
+%size 4
+
+Use "-p" to make output suitable for running through mgp2ps for \
+making postscript slides.  This shouldn't be necessary, but there \
+is a bug in the footer stuff that makes the PS output different \
+than the screen output.  The "-p" hack fixes this (in a way that \
+looks fine in the PS, but not on the screen).
+%ccolor "black"
+%fore "black"
+%area 100 3 0 96, size 90, left
+left footer
+%area 100 3 34 96, size 90, center
+center footer
+%area 100 3 68 96, size 90, right
+slide 28  
+%page, size 4, vgap 15, fore "black", back "white"
+
+MagicPoint Commands
+
+%size 4
+
+You can freely use raw magicpoint commands in your input.  A \
+line that begins with a "%" is simply passed 
+to mgp.
+%ccolor "black"
+%fore "black"
+%area 100 3 0 96, size 90, left
+left footer
+%area 100 3 34 96, size 90, center
+center footer
+%area 100 3 68 96, size 90, right
+slide 29  
+%page, size 4, vgap 15, fore "black", back "white"
+
+Makefile
+
+%size 4
+
+In the Example/ directory there is a Makefile that should be \
+pretty generic.  If you tweak the location of mmaker and the name \
+of the input file you should be able to use it for your own slides \
+pretty easily.
+%ccolor "black"
+%fore "black"
+%area 100 3 0 96, size 90, left
+left footer
+%area 100 3 34 96, size 90, center
+center footer
+%area 100 3 68 96, size 90, right
+slide 30  
+%page, size 4, vgap 15, fore "black", back "white"
+
+Summary
+
+%size 4
+
+I hope this pre-processor helps you out.  If you have problems \
+or add something cool let me know.
+
+I could hope to have better documentation in the future...
+%ccolor "black"
+%fore "black"
+%area 100 3 0 96, size 90, left
+left footer
+%area 100 3 34 96, size 90, center
+center footer
+%area 100 3 68 96, size 90, right
+slide 31  

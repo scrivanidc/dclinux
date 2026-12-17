@@ -1,0 +1,414 @@
+%! PostScript set of library objects for XCircuit
+%  Library name is: courieriso2
+%  Version: 2.0
+%
+
+% XCircuitLib font library
+/CrAogonek {
+% 4 -5 20 31 bbox
+begingate
+1.00 0 0 0 CrA
+1.00 0 12 0 Crced2
+endgate
+} def
+
+/CrLcaron {
+% 4 0 20 27 bbox
+begingate
+1.00 0 12 0 Crapostrophe
+1.00 0 0 0 CrL
+endgate
+} def
+
+/CrScedil {
+% 4 -6 20 32 bbox
+begingate
+1.00 0 0 0 CrS
+1.00 0 4 0 Crcedilla
+endgate
+} def
+
+/CrSacute {
+% 4 0 20 36 bbox
+begingate
+1.00 0 0 0 CrS
+1.00 0 4 4 Cracute
+endgate
+} def
+
+/CrScaron {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrS
+1.00 0 4 2 Crvee
+endgate
+} def
+
+/CrZacute {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrZ
+1.00 0 2 2 Cracute
+endgate
+} def
+
+/CrZcaron {
+% 4 0 20 34 bbox
+begingate
+1.00 0 4 2 Crvee
+1.00 0 0 0 CrZ
+endgate
+} def
+
+/CrZdot {
+% 4 0 20 35 bbox
+begingate
+1.00 0 0 0 CrZ
+1.00 0 8 32 Crperiod
+endgate
+} def
+
+/Craogonek {
+% 4 -5 20 21 bbox
+begingate
+1.00 0 0 0 Cra
+1.00 0 8 0 Crced2
+endgate
+} def
+
+/Crlcaron {
+% 3 0 21 27 bbox
+begingate
+1.00 0 0 0 Crl
+1.00 0 4 0 Crapostrophe
+endgate
+} def
+
+/Crsacute {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Crs
+1.00 0 0 -8 Cracute
+endgate
+} def
+
+/Crzacute {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Crz
+1.00 0 0 -8 Cracute
+endgate
+} def
+
+/Crzcaron {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 -8 Crvee
+1.00 0 0 0 Crz
+endgate
+} def
+
+/Crzdot {
+% 4 0 20 25 bbox
+begingate
+1.00 0 2 22 Crperiod
+1.00 0 0 0 Crz
+endgate
+} def
+
+/Crtcaron {
+% 4 0 20 27 bbox
+begingate
+1.00 0 0 0 Crt
+1.00 0 12 0 Crapostrophe
+endgate
+} def
+
+/Crscedil {
+% 4 -6 20 22 bbox
+begingate
+1.00 0 2 0 Crcedilla
+1.00 0 0 0 Crs
+endgate
+} def
+
+/CrRcaron {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrR
+1.00 0 2 2 Crvee
+endgate
+} def
+
+/CrRacute {
+% 4 0 20 36 bbox
+begingate
+1.00 0 0 0 CrR
+1.00 0 0 4 Cracute
+endgate
+} def
+
+/CrAbreve {
+% 4 0 20 32 bbox
+begingate
+1.00 0 0 0 CrA
+1.00 0 4 0 Cruu
+endgate
+} def
+
+/CrLacute {
+% 4 0 20 36 bbox
+begingate
+1.00 0 0 0 CrL
+1.00 0 -4 4 Cracute
+endgate
+} def
+
+/CrCacute {
+% 4 0 20 36 bbox
+begingate
+1.00 0 0 0 CrC
+1.00 0 8 4 Cracute
+endgate
+} def
+
+/CrCcaron {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrC
+1.00 0 4 2 Crvee
+endgate
+} def
+
+/CrEogonek {
+% 4 -5 20 31 bbox
+begingate
+1.00 0 0 0 CrE
+1.00 0 8 0 Crced2
+endgate
+} def
+
+/CrEcaron {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrE
+1.00 0 4 2 Crvee
+endgate
+} def
+
+/CrDcaron {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrD
+1.00 0 2 2 Crvee
+endgate
+} def
+
+/CrNcaron {
+% 4 0 20 32 bbox
+begingate
+1.00 0 0 0 CrN
+1.00 0 0 0 Crvee
+endgate
+} def
+
+/CrNacute {
+% 4 0 20 32 bbox
+begingate
+1.00 0 0 0 CrN
+1.00 0 4 0 Cracute
+endgate
+} def
+
+/CrOuml2 {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrO
+1.00 0 2 2 Cruml2
+endgate
+} def
+
+/CrUcirc {
+% 4 0 20 38 bbox
+begingate
+1.00 0 0 0 CrU
+1.00 0 4 4 Crcirc
+endgate
+} def
+
+/CrUuml2 {
+% 4 0 20 34 bbox
+begingate
+1.00 0 0 0 CrU
+1.00 0 6 2 Cruml2
+endgate
+} def
+
+/CrTcedil {
+% 4 -6 20 32 bbox
+begingate
+1.00 0 0 0 CrT
+1.00 0 4 0 Crcedilla
+endgate
+} def
+
+/Crracute {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Crr
+1.00 0 0 -8 Cracute
+endgate
+} def
+
+/Crrcaron {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Crr
+1.00 0 0 -8 Crvee
+endgate
+} def
+
+/Crabreve {
+% 4 0 20 23 bbox
+begingate
+1.00 0 0 0 Cra
+1.00 0 2 -9 Cruu
+endgate
+} def
+
+/Crlacute {
+% 3 0 21 36 bbox
+begingate
+1.00 0 0 0 Crl
+1.00 0 -4 4 Cracute
+endgate
+} def
+
+/Crcacute {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Crc
+1.00 0 4 -8 Cracute
+endgate
+} def
+
+/Crccaron {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Crc
+1.00 0 2 -8 Crvee
+endgate
+} def
+
+/Creogonek {
+% 4 -5 20 21 bbox
+begingate
+1.00 0 2 0 Crced2
+1.00 0 0 0 Cre
+endgate
+} def
+
+/Crecaron {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Cre
+1.00 0 2 -8 Crvee
+endgate
+} def
+
+/Crdcaron {
+% 4 0 20 27 bbox
+begingate
+1.00 0 0 0 Crd
+1.00 0 10 0 Crapostrophe
+endgate
+} def
+
+/Crdbar {
+% 4 0 20 26 bbox
+begingate
+1.00 0 0 0 Crd
+1.00 0 8 -8 Crbar
+endgate
+} def
+
+/Crncaron {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Crn
+1.00 0 0 -8 Crvee
+endgate
+} def
+
+/Crnacute {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Crn
+1.00 0 2 -8 Cracute
+endgate
+} def
+
+/Crucirc {
+% 4 0 20 26 bbox
+begingate
+1.00 0 0 0 Cru
+1.00 0 2 -8 Crcirc
+endgate
+} def
+
+/Cruuml2 {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Cru
+1.00 0 4 -8 Cruml2
+endgate
+} def
+
+/Crtcedil {
+% 4 -6 20 32 bbox
+begingate
+1.00 0 0 0 Crt
+1.00 0 4 0 Crcedilla
+endgate
+} def
+
+/Crtogonek {
+% 4 -5 20 31 bbox
+begingate
+1.00 0 0 0 Crt
+1.00 0 5 0 Crced2
+endgate
+} def
+
+/Crouml2 {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Cro
+1.00 0 4 -8 Cruml2
+endgate
+} def
+
+/Crscaron {
+% 4 0 20 24 bbox
+begingate
+1.00 0 0 0 Crs
+1.00 0 0 -8 Crvee
+endgate
+} def
+
+/CrTcaron {
+% 4 0 20 33 bbox
+begingate
+1.00 0 0 0 CrT
+1.00 0 3 1 Crvee
+endgate
+} def
+
+/Crdotacc {
+% 8 30 16 3 bbox
+begingate
+1.00 0 4 30 Crperiod
+endgate
+} def
+
+% EndLib

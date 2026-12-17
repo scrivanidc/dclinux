@@ -1,0 +1,235 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+<html>
+
+<!-- $Id: Xlt.html,v 1.14 2001/06/25 14:12:46 amai Exp $ -->
+
+<!-- BEGINNING of header -->
+<head>
+<title>Xlt widget set</title>
+</head>
+<body bgcolor="#ffffff" text="#000000">
+
+<!-- BEGINNING of content -->
+
+<H1 ALIGN=CENTER>
+The Xlt Widget Set
+</h1>
+
+<p>
+The Xlt widget set is a group of larger and smaller
+<strong>utility widgets</strong>,
+authored by <em>Rick Scott</em> unless stated otherwise.
+In addition the Xlt library also suppplied a couple of
+convenience functions (and macros) to help with certain tasks
+while programming with the Motif API.
+
+
+<H2 ALIGN=CENTER>
+Xlt widget list
+</H2>
+
+<p>
+These are the widgets currently available :
+<p>
+
+<table border=1>
+
+<tr>
+<th>
+Widget Name
+<th>
+Widget Description
+
+<tr>
+<td>
+<A HREF="Lessdox/XltAnimatedButton.3.html">XltAnimatedButton</A>
+<td>
+XltBubbleButton sub-class for displaying a sequence of
+Pixmaps, or XmStrings, as an animation.
+
+
+<tr>
+<td>
+<A HREF="Lessdox/XltAppShell.3.html">XltAppShell</A>
+<td>
+A drop-in replacement for Xt's applicationShell
+which makes supporting private colormaps and non-default visual a no-brainer.
+
+
+<tr>
+<td>
+<A HREF="Lessdox/XltBubbleButton.3.html">XltBubbleButton</A>
+<td>
+XmPushButton sub-class with tool-tips, bubble-help, annoying
+clutter on the screen, or what ever it's called these days.
+
+
+<tr>
+<td>
+XltEntrySB
+<td>
+A combination of an XmScale and XmTextField for numeric entry.
+
+<tr>
+<td>
+XltFilePicker
+<td>
+A combination XmLabel, XmTextField, and XltBubbleButton that
+pops up an XmFileSelectionDialog and displays the selection.
+
+<tr>
+<td>
+XltHost
+<td>
+An object sub-class that opens a TCP/IP stream and returns the data
+from the stream with callbacks.
+
+<tr>
+<td>
+XltNumEntry
+<td>
+An XmLabel, XmTextField and a couple of XmArrowButtons for
+numeric data entry.  This has a built in calculator, so you can enter "4 *
+sin(PI)" as "4 * sin(PI)" instead of ".2192".  It's pretty cool, if I do say
+so myself.
+
+<tr>
+<td>
+Strokes
+<td>
+The next thing in UI design, available here first!  Beats "themes"
+hands down, this is actually useful!
+
+<tr>
+<td>
+XltDisplayFallbackResources
+<td>
+A function to print the compiled in FallBack
+resources to stderr in a resource file format.
+
+<tr>
+<td>
+XltDisplayOptions
+<td>
+A function to print the command line options to stderr.
+
+<tr>
+<td>
+XltHostTranscript
+<td>
+A function to create a dialog that displays all incoming
+data on a Host stream in an XmScrolledText widget.
+
+<tr>
+<td>
+XltRedirectStdErr
+<td>
+A function that captures stderr and displays it in a dialog.
+
+<tr>
+<td>
+XltSetClientIcon
+<td>
+A function to set the ApplicationShell iconPixmap and
+iconMask with the xpm data.
+
+<tr>
+<td>
+Sound
+<td>
+Easily add actions and resources to play sound files.
+
+<tr>
+<td>
+<A HREF="Lessdox/XltToolBarAddItem">XltToolBarAddItem</A>
+<td>
+A function that makes it easy to add XltBubbleButtons that
+display xpm icons to an XmRowColumn, for use as a tool bar.
+
+<tr>
+<td>
+<A HREF="Lessdox/XltWorking.3.html">XltWorking</A>
+<td>
+Pops up a dialog that displays the percentage of a task complete
+without having to convert the task to a WorkProc, and without having to worry
+about un-managing the dialog before it is actually mapped.
+
+<tr>
+<td>
+<A HREF="Lessdox/XltYesNo.3.html">XltYesNo</A>
+<td>
+An "in-line" dialog for simple questions.
+
+<tr>
+<td>
+<A HREF="Lessdox/SciPlot.html">SciPlot Widget</A>
+(by <em>Rob McMullen</em>)
+<td>
+A widget capable of plotting cartesian or polar graphs,
+including logarithmic axes in cartesian plots. Professional quality 2D graphs
+for free !
+
+<tr>
+<td>
+ListTree widget (also by <em>Rob McMullen</em>)
+<td>
+A small list widget capable of displaying lists of text strings
+(with an optional pixmap) in a hierarchal directory list sort of format.
+
+<tr>
+<td>
+FontChooser (by <em>Danny Backx</em>)
+<td>
+A widget which allows a user to select a font based on its XLFD name.
+
+<tr>
+<td>
+XltSelectionBox
+<td>
+Widget just like the XmSelectionBox except that the list scrolls
+to the closest match in the list as text is typed in the TextField
+
+</table>
+
+<H2 ALIGN=CENTER>
+Xlt functions/macros
+</H2>
+
+The
+<A HREF="Lessdox/Xlt.3.html">man page for Xlt</A> gives an overview
+about the convenience function which are provided. Note that the
+documentation is still work in progress and not yet complete.
+
+<H2 ALIGN=CENTER>
+Some remarks
+</H2>
+
+The Xlt widget set is part of the LessTif distributions, but installing it
+is optional.
+
+<p>
+Xlt widgets are <strong>not </strong>an implementation of some
+OSF/Motif&reg; API.
+
+<p>
+As such, their use in your applications is at your discretion (and totally
+free as in free speech and free beer), but beware that your application will
+only port to an environment with a commercial Motif implementation if you also
+provide the Xlt library.
+
+
+<!-- ++++++++++++++++++++ Generic HTML footer ++++++++++++++++++++++++++++ -->
+
+<HR>
+<address>                                                                              
+  <a href="http://validator.w3.org/check/referer"><img                                 
+     src="images/vh32.jpg" height=31 width=88                      
+     align=right border=0 alt="Valid HTML 3.2!"></a>                                   
+  <a href="feedback.html">Feedback</a><br>
+  <SMALL>
+  Last modified on $Date: 2001/06/25 14:12:46 $
+ </SMALL>
+</address>
+
+</BODY>
+</HTML>

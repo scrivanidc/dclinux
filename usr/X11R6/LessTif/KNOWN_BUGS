@@ -1,0 +1,31 @@
+This file contains the known bugs in this version of LessTif.
+Please do not send in a bug report on anything below -- we
+already know about it :)
+
+For a more up-to-date list of defects please visit our homepage
+at http://www.lesstif.org and follow the links to our
+Bugs Database!
+
+
+The two sections below break down defects according to whether
+they affect any application or only specific ones.
+
+--------------------------------------------------------------
+
+OPEN DEFECTS:
+-------------
+
+General Defects
+---------------
+
+1) Drag and drop is very incomplete (but getting better).
+
+2) TearOff menus are still flakey, especially with multiple cascades. Top
+   level ones are not too bad.
+
+3) Text still has some problems wrt selections.
+
+
+Application Specific Defects
+----------------------------
+

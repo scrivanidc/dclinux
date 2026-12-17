@@ -1,0 +1,56 @@
+%! PostScript set of library objects for XCircuit
+%  Library name is: times_romaniso5
+%  Version: 2.0
+%
+%
+
+% XCircuitLib library built-in objects
+/TRGuu {
+% 4 0 26 34 bbox
+begingate
+1.00 0 0 0 TRG
+1.00 0 4 2 TRuu
+endgate
+} def
+
+/TRIdot {
+% 4 0 7 37 bbox
+begingate
+1.00 0 0 0 TRI
+1.00 0 -3 12 TRdot
+endgate
+} def
+
+/TRScedil {
+% 4 -6 22 32 bbox
+begingate
+1.00 0 0 0 TRS
+1.00 0 4 0 TRcedilla
+endgate
+} def
+
+/TRscedil {
+% 4 -6 16 22 bbox
+begingate
+1.00 0 0 0 TRs
+1.00 0 2 0 TRcedilla
+endgate
+} def
+
+/TRguu {
+% 4 -6 19 30 bbox
+begingate
+1.00 0 0 0 TRg
+1.00 0 -2 -8 TRuu
+endgate
+} def
+
+/TRdotlessi {
+% 3 0 7 22 bbox
+begingate
+1  1.00 5 0 5 16 3 14 3 polygon
+1  1.00 3 0 7 0 2 polygon
+endgate
+} def
+
+% EndLib

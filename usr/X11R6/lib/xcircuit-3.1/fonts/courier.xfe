@@ -1,0 +1,40 @@
+% XCircuit Font encoding (XFE) file
+name:     Courier
+file:     courier.lps
+family:   Courier
+weight:	  normal
+shape:	  normal
+type:     PostScript
+encoding: Standard
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+Crspace Crexclam Crquote Crpound Crdollar Crpercent Crampersand Crapostrophe 
+Crlparen Crrparen Crasterisk Crplus Crcomma Crminus Crperiod Crslash Crzero 
+Crone Crtwo Crthree Crfour Crfive Crsix Crseven Creight Crnine Crcolon Crsemi 
+Crless Crequal Crmore Crquestion Crat CrA CrB CrC CrD CrE CrF CrG CrH CrI CrJ 
+CrK CrL CrM CrN CrO CrP CrQ CrR CrS CrT CrU CrV CrW CrX CrY CrZ Crlbracket 
+Crbackslash Crrbracket Crcaret Crunderscore Crapostrophe Cra Crb Crc Crd Cre 
+Crf Crg Crh Cri Crj Crk Crl Crm Crn Cro Crp Crq Crr Crs Crt Cru Crv Crw Crx 
+Cry Crz Crlbrace Crvbar Crrbrace Crtilde nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar Crupexclam Crcent Crlb 
+Craslash Cryen Critf Crsy1 Crsy2 Crapos2 Crlqt Crlgqt Crlsang Crrsang Crfi 
+Crfl nullchar Crminus Crdag Crddag Crdot nullchar Crpara Crbullet Crcomma2 
+Crrqt2 Crrqt Crrgqt Crdots Crperzer nullchar Cruqest nullchar Crgrave Cracute 
+Crhat Crtilchar Crbar Cruu Crdot Crumlaut nullchar Crcirc Crcedilla nullchar 
+Cruml2 Crced2 Crvee Cremdash nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar nullchar nullchar nullchar nullchar nullchar 
+nullchar nullchar nullchar CrAE nullchar Crordfem nullchar nullchar 
+nullchar nullchar CrLslash CrOslash CrOE Crordmasc nullchar nullchar 
+nullchar nullchar nullchar Crae nullchar nullchar nullchar Cronesup
+nullchar nullchar Crlslash Crosl Croe Crsset nullchar nullchar nullchar 
+nullchar
+
+derived:   Courier-Bold         bold     normal     PostScript
+derived:   Courier-Italic       normal   italic     PostScript
+derived:   Courier-BoldItalic   bold     italic     PostScript
+

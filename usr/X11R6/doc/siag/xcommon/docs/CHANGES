@@ -1,0 +1,16 @@
+
+981126	Press any key to pop down combo boxes without selecting.
+
+981126	Background colours in Table widget.
+
+981120	PS font selection was broken for fonts that should have Latin1
+	encoding.
+
+981104	Hsep and Vsep widgets removed. The same job can be done by
+	a thin Label (height or width = 2) with no text.
+
+981102	New Combo widget. Currently the widget only handles geometry
+	management for a Textfield widget and a Command widget.
+
+981016	Replaced my Textentry widget with Rob McMullen's TextField widget.
+
