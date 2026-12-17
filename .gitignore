@@ -1,0 +1,8 @@
+# ROM images: kept only in local trees (they still go into a locally built
+# CDI), never published. Bring your own ROMs.
+/usr/games/darnes_roms/
+/usr/games/gnuboy_roms/
+/usr/games/v2600_roms/
+/var/lib/xmame/*
+!/var/lib/xmame/xmame_commands
+!/var/lib/xmame/xmame_listgames

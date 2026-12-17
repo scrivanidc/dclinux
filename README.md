@@ -1,3 +1,45 @@
+# Dusted-off Dreamcast Linux + (DODCL+)
+
+**DODCL+** is an extended edition of [Dusted-off Dreamcast Linux](#dusted-off-dreamcast-linux-dodcl) (DODCL), the revival of the original 2001 Dreamcast Linux. DODCL+ is entirely the work of **Scrivani DC**, who carried the DODCL tools and software collection forward.
+
+Every new program and library in DODCL+ was compiled **natively on a Sega Dreamcast** running this very system (SH-4, 16 MB of RAM, gcc 3.1, swap over NFS). There was no cross-compiling.
+
+### What DODCL+ adds
+
+* **Internet:** OpenSSL 1.0.2u with an up-to-date CA bundle, curl 7.36.0, wget 1.15, Links (text and X11 graphics), Dillo, traceroute.
+* **Development:** Python 2.2, Lua 5.0.3, SQLite, flex, libtool, GLib/GTK+ 1.2.10, LessTif (Motif), libjpeg, libpng, Hermes, SDL_image, and rebuilt SDL_mixer and SDL_net.
+* **Applications:** Midnight Commander, AbiWord, NEdit, xpdf, Yudit, Siag Office, the sc spreadsheet, xcircuit, xplanet, xanim, and more.
+* **Games and emulators:** more than 20 games, plus Game Boy (gnuboy), NES (DarcNES) and Atari 2600 (Virtual 2600) emulators.
+* **System tools:** `nfsdreampi` (NFS and swap over NFS from a DreamPi at boot), the `dcfetch` system summary, and time zone switchers.
+* **Scrivani DC's own programs:** C, C++ and Python sources in `/usr/scrv`.
+* **Disc tools:** a bootstrap (`IP.BIN`) and disc artwork (`0GDTEX.PVR`) are included, and `CDI.sh` builds a CDI image for GDEMU and emulators.
+
+**[DODCL+.md](DODCL+.md) describes every addition, directory by directory.**
+
+### Making a disc image
+
+To build a self-booting CDI image (for GDEMU, other optical drive emulators, or emulators), run this on Linux from the root of the tree:
+
+```
+./CDI.sh                 # writes ../dclinux.cdi
+./CDI.sh /path/out.cdi   # or choose the output file
+```
+
+`CDI.sh` uses `genisoimage` (or `mkisofs`) and `cdi4dc`. If either is missing, it downloads, verifies and compiles it once into `~/.cache/dclinux-tools`. For that it needs only a C compiler, `make`, `cmake`, and `curl` or `wget`. The intermediate `.iso` is always deleted, and an existing output file is replaced.
+
+Use a Linux machine, because the tree is full of symbolic links. To burn a real CD-R, use `BURN.sh` as described below.
+
+### Credits
+
+* The original 2001 Dreamcast Linux and its maintainers.
+* DODCL, by [Old VCR](https://oldvcr.blogspot.com/2023/02/dusting-off-dreamcast-linux.html), the base of this edition.
+* `cdi4dc`, by SiZiOUS ([img4dc](https://github.com/sizious/img4dc)), in its [CMake edition by Kazade](https://github.com/Kazade/img4dc); `genisoimage`, from cdrkit.
+* Every program and library added in DODCL+ belongs to its own authors, under its own license. DODCL+ builds and packages them for the Dreamcast.
+
+The original DODCL documentation follows. Where DODCL+ changes a default (for example the time zone or the NFS startup), [DODCL+.md](DODCL+.md) says so.
+
+---
+
 # Dusted-off Dreamcast Linux (DODCL)
 
 [Another Old VCR Revival!](https://oldvcr.blogspot.com/2023/02/dusting-off-dreamcast-linux.html)
