@@ -57,19 +57,22 @@ The comparison base is DODCL as published upstream (commit `076ab92`). Versions 
 | `lib/modules/2.4.5/misc/lan_adapter.o` | Sega LAN Adapter (HIT-0300) driver: eth0 when there is no Broadband Adapter. |
 | `lib/modules/2.4.5/misc/mlcd.o` | VMU screen driver: `/dev/mlcd0..7`, Tux at boot. |
 | `lib/modules/2.4.5/misc/vmu_flash.o` | VMU memory card driver: `/dev/vmu0..7`, 128 KB each. |
+| `lib/modules/2.4.5/misc/aica_dsp.o` | Sound driver: OSS `/dev/dsp` and `/dev/mixer` on the AICA, for SDL programs such as PrBoom. |
 | `usr/bin/text2lcd` | Writes text (4 lines of 9 characters) as a VMU screen image. |
-| `etc/modules` | Loads the three drivers at boot. |
+| `usr/bin/aicaplay` | Plays test tones or a WAV file on `/dev/dsp`; `aicaplay -m` shows or sets the volume. |
+| `etc/modules` | Loads the four drivers at boot. |
 | `lib/modules/2.4.5/modules.dep` | Module dependencies, for when the read-only root keeps depmod from writing it. |
-| `usr/share/doc/dodcl-drivers/README` | How to use the three drivers and text2lcd: VMU messages, clock, backup and restore of saves. |
+| `usr/share/doc/dodcl-drivers/README` | How to use the four drivers, text2lcd and aicaplay: VMU messages, clock, backup and restore of saves, sound and volume. |
 
-The three modules above were built natively on the Dreamcast from these sources (`make` in each directory):
+The four modules above were built natively on the Dreamcast from these sources (`make` in each directory):
 
 | Directory | What it is |
 |---|---|
 | `usr/src/linux-2.4.5-dc/` | The Linux 2.4.5 kernel headers needed to build modules for the DODCL+ kernel, with its configuration. Includes `linux/maple.h`, the maple bus interface of this kernel rebuilt from its code (the kernel shipped without it), and `dodcl/maple_unit.h`, helpers to reach any maple unit. |
-| `usr/src/lan_adapter/` | Sega LAN Adapter driver 0.0.7 (Christian Berger), DODCL+ edition: built against headers that match the running kernel, which fixes the one-way traffic of the old module. |
+| `usr/src/lan_adapter/` | Sega LAN Adapter driver 0.0.8-dodcl1, based on 0.0.7 (Christian Berger): built against headers that match the running kernel, with a full chip setup and interrupt-driven sending, so DHCP works at boot. |
 | `usr/src/mlcd/` | VMU LCD driver mlcd 0.0.4 (Christian Berger), ported to this kernel: up to eight VMU screens as `/dev/mlcd0..7`, plus `text2lcd` (text to a 48x32 bitmap). |
 | `usr/src/vmu-flash/` | New VMU memory card driver: each card is a 128 KB file `/dev/vmu0..7`, for backing up and restoring saves with `dd`. Block protocol from the vmu-flash driver of Linux 2.6 (Adrian McMenamin). |
+| `usr/src/aica-dsp/` | New sound driver: `/dev/dsp` and `/dev/mixer` played by the AICA channels straight from sound RAM (no ARM7 firmware), plus `aicaplay`. |
 
 The kernel's maple core only sees the device plugged into each port, never a VMU in a controller slot, so mlcd and vmu-flash address the VMUs themselves.
 

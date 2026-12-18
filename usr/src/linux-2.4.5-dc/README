@@ -4,8 +4,8 @@ Kernel headers for building DODCL+ modules
 include/ holds the Linux 2.4.5 headers needed to build kernel modules for
 the DODCL+ kernel (boot/vmlinux: Linux 2.4.5 from the LinuxSH CVS tree,
 built May 31 2001 with gcc 3.1). Only the headers the DODCL+ modules use
-are here, not the whole tree. Used by ../lan_adapter, ../mlcd and
-../vmu-flash (KINC in their Makefiles).
+are here, not the whole tree. Used by ../lan_adapter, ../mlcd,
+../vmu-flash and ../aica-dsp (KINC in their Makefiles).
 
 Never build modules against /usr/include/linux: those are the 2.4.1
 headers of the C library, and some kernel structures differ (sk_buff has
@@ -19,6 +19,8 @@ Changes from vanilla Linux 2.4.5 (Scrivani DC, 2026):
   asm/semaphore.h       three stale rw-semaphore prototypes removed
   linux/maple.h         new: the maple bus interface of this kernel, rebuilt
                         from its code (the kernel shipped without it)
+  linux/soundcard.h, linux/poll.h, asm/poll.h
+                        unchanged 2.4.5 files, added for ../aica-dsp
   dodcl/maple_unit.h    new: helpers to send maple packets to any unit,
                         such as a VMU in a controller slot
 

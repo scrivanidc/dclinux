@@ -1,0 +1,83 @@
+aica_dsp - sound output (/dev/dsp, /dev/mixer) for the Dreamcast, DODCL+
+=========================================================================
+
+A Linux 2.4.5 kernel module that gives the Dreamcast an OSS /dev/dsp and
+/dev/mixer, the sound interface of Linux 2.4 programs (SDL 1.2, xmame,
+PrBoom and others). The DODCL+ kernel has no sound support at all; this
+module does not need any.
+
+Written by Scrivani DC (2026). GPL v2 or later.
+
+How it works
+------------
+
+The AICA, the Yamaha sound chip of the Dreamcast, has 64 channels that
+play samples straight from its own 2 MB of sound RAM. Its ARM7 processor is
+not needed for that, so the module keeps the ARM7 stopped and loads no
+firmware. One channel (mono, centred) or two (stereo, left and right) play
+a ring buffer of 16384 16-bit samples per channel in an endless loop:
+
+* write() converts the data to 16-bit samples and copies them into the ring
+  over the G2 bus, waiting for the G2 FIFO every 8 words with interrupts
+  off, like any Dreamcast program that plays sound next to a modem, BBA or
+  LAN adapter;
+* a kernel timer (100 times a second) reads where channel 0 is playing,
+  keeps silence after the written data, starts playback when enough data is
+  queued (or when no more comes) and stops it when everything was played.
+
+Formats: unsigned 8-bit (AFMT_U8, the OSS default), signed 8-bit and signed
+16-bit little endian; mono or stereo; 8000 to 48000 Hz (other rates are set
+with the AICA pitch, 44100 Hz is exact). No recording, no mmap.
+
+A program that sets fragments (SNDCTL_DSP_SETFRAGMENT; SDL asks for two)
+can queue only that much sound, but never less than aica_latency ms
+(default 200), so games hear their effects soon without running dry while
+the game keeps the CPU. Other programs (cat, aicaplay) may queue the whole
+ring, about 0.3 s.
+
+Building and loading (on the Dreamcast)
+---------------------------------------
+
+    make                          builds aica_dsp.o and aicaplay
+    insmod aica_dsp.o             creates /dev/dsp and /dev/mixer
+    insmod aica_dsp.o aica_volume=128     quieter (0-255, default 255),
+                                          on top of the mixer volume
+    insmod aica_dsp.o aica_latency=300    more sound queued for games (ms,
+                                          default 200): fewer crackles, later
+                                          effects
+    insmod aica_dsp.o aica_debug=1        log start/stop and unknown ioctls
+    insmod aica_dsp.o aica_debug=2        also the play position every second
+    make install                  module to /lib/modules/2.4.5/misc,
+                                  aicaplay to /usr/bin
+
+Testing
+-------
+
+    aicaplay -v                   test tones: 440 Hz left, 660 Hz right,
+                                  both, then 8-bit mono 22050 Hz
+    aicaplay song.wav             play a PCM WAV file
+    head -c 80000 /dev/urandom > /dev/dsp     10 s of noise (8 kHz, 8-bit)
+
+Only one program can have /dev/dsp open at a time (others get "Device or
+resource busy"). close() waits until the queued sound has been played.
+
+playwave (SDL_mixer) does not work yet: the SDL library on the CD reads
+WAV headers byte-swapped and answers "not WAVE". Programs that send their
+own sound to SDL (PrBoom, for example) are not affected.
+
+Volume (/dev/mixer)
+-------------------
+
+The mixer has two stereo controls, VOLUME (master) and PCM, 0 to 100 each,
+both 100 when the module is loaded. The sound is scaled by both, so either
+one can be used. Changes are heard at once, also during playback. The CD
+has no mixer program, so aicaplay sets the master volume:
+
+    aicaplay -m                   show VOLUME and PCM
+    aicaplay -m 60                both sides to 60
+    aicaplay -m 80,40             left 80, right 40
+    aicaplay -m 0                 mute
+
+Programs can use the usual SOUND_MIXER_READ_* and SOUND_MIXER_WRITE_*
+ioctls on /dev/mixer or on /dev/dsp. The volume is not kept when the
+module is unloaded.

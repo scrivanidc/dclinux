@@ -1,10 +1,10 @@
-DODCL+ drivers: LAN adapter, VMU screen, VMU memory card
-========================================================
+DODCL+ drivers: LAN adapter, VMU screen, VMU memory card, sound
+===============================================================
 
-Three kernel modules, loaded at boot from /etc/modules (files in
+Four kernel modules, loaded at boot from /etc/modules (files in
 /lib/modules/2.4.5/misc). Their sources are in /usr/src/lan_adapter,
-/usr/src/mlcd and /usr/src/vmu-flash. They are made for the DODCL+ kernel
-(Linux 2.4.5) only.
+/usr/src/mlcd, /usr/src/vmu-flash and /usr/src/aica-dsp. They are made for
+the DODCL+ kernel (Linux 2.4.5) only.
 
 To skip one at boot, remove its line from /etc/modules. To load one by
 hand:  modprobe mlcd     (or: insmod /lib/modules/2.4.5/misc/mlcd.o)
@@ -103,6 +103,27 @@ important first.
 
 Options: vmu_verify=0 (no read back), vmu_sync=0 (no "write done"
 command after each block, only for cards that refuse it), vmu_debug=1.
+
+
+4. Sound: aica_dsp and aicaplay
+-------------------------------
+
+/dev/dsp and /dev/mixer (OSS), used by SDL programs such as PrBoom.
+8 or 16 bit, mono or stereo, 8000 to 48000 Hz; output only.
+
+    aicaplay -v                   test tones (left, right, both)
+    aicaplay song.wav             play a PCM WAV file
+    aicaplay -m                   show the volume
+    aicaplay -m 60                set the volume (0-100)
+    aicaplay -m 80,40             left 80, right 40
+
+Only one program can play at a time. playwave (SDL_mixer) does not work
+yet; see /usr/src/aica-dsp/README.
+
+PrBoom needs a 16-bit screen. If it stops with a video mode error, run
+first:  fbset -depth 16
+
+Options: aica_volume=0-255 (default 255), aica_debug=1 or 2.
 
 
 Notes
