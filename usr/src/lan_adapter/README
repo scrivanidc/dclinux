@@ -1,0 +1,96 @@
+SEGA LAN adapter (HIT-0300) driver, DODCL+ edition
+==================================================
+
+Driver by Christian Berger (version 0.0.7, 2003), adapted by Scrivani DC for
+DODCL+ (Dreamcast Linux, kernel 2.4.5). The original README follows below.
+
+Why this edition exists
+-----------------------
+
+The driver code was fine, but every earlier build used the wrong kernel
+headers, so the module loaded, found the adapter and got an address, while
+the packets themselves were corrupted:
+
+* Headers of 2.4.10 or 2.4.18: struct net_device is 4 or 8 bytes off, so the
+  kernel calls the wrong driver functions (for example net_close() to send).
+* Headers of 2.4.1 (/usr/include/linux on DC Linux): struct sk_buff has no
+  data_len field, so skb->data, tail, end and protocol are all 4 bytes off.
+
+The Linux 2.4.5 headers this driver needs, with the Dreamcast kernel
+configuration, are in ../linux-2.4.5-dc/include (shared with ../mlcd and
+../vmu-flash). Their net_device and sk_buff layouts
+were checked field by field against the code of the running kernel
+(boot/vmlinux). The I/O address (0xa0600400) and IRQ (82, external 8-bit
+expansion event of the System ASIC) were checked the same way.
+
+Other changes: bad received packets are dropped instead of stalling the
+receiver, short frames are padded with zeros, trans_start is updated, and
+MODULE_LICENSE is only used when the kernel has it.
+
+Version 0.0.8-dodcl1 fixes the transmitter, which could stay dead from the
+first packet on (TX packets: 0, so neither DHCP nor a static address worked):
+
+* switch_bank() wrote back the value read from DLCR7. Bits 7-6 of DLCR7 read
+  the chip ID (binary 10 = MB86967) but select the encoder/decoder mode on
+  write, so every bank switch selected "encoder/decoder bypass". DLCR7 is now
+  written from constants only.
+* The chip is now programmed completely on every "ifconfig up", as the NetBSD
+  mb86960 + if_mbe_g2 drivers do for this adapter: 8-bit bus, slow SRAM,
+  32 KB buffer, loopback off, and a known value in every DLCR and BMPR,
+  instead of whatever the reset defaults or the boot loader left there.
+* Transmission is interrupt driven ("transmission complete" / "16
+  collisions"), and a 2 second watchdog restarts the chip if that interrupt
+  never comes. Before, the driver polled BMPR10 for 100 us and silently
+  dropped the packet when the chip still looked busy.
+* All multicast frames are let in (the IP stack filters them); promiscuous
+  mode follows IFF_PROMISC.
+
+Building and loading (on the Dreamcast)
+---------------------------------------
+
+    make
+    insmod lan_adapter.o              (no -f needed: built for 2.4.5)
+    insmod lan_adapter.o hit_debug=2  (with debug messages; 5 = every packet)
+    ifconfig eth0 192.168.1.2 up      (or use DHCP)
+
+Never build it against /usr/include or another kernel version.
+
+-------------------------------------------------------------------------------
+Original README
+-------------------------------------------------------------------------------
+
+This is a device driver for the SEGA LAN adapter (HIT-0300).
+
+Installation:
+
+You are here, so I'm assuming you know, what a toolchain is
+and you've set up yours for the Dreamcast.
+
+If you're ready, simply compile and install the driver with
+
+1.)	make all
+
+2.) 	Copy lan_adapter.o onto your initrd / CD-ROM image / whereever...
+
+3.)	Boot your Dreamcast and load the driver:
+    
+	insmod lan_adapter.o
+	
+	-Or, with debug messages-
+	
+	insmod lan_adapter.o hit_debug=2
+	
+4.)	Setup up your *new* ethernet device:
+
+	ifconfig eth0 192.168.1.2 up
+	
+	Your device name should be the same, or did you plug in two HIT-0300 :-) ?
+	
+
+A patch for recent kernels will (hopefully, I do my best :-) exist under
+
+http://www-public.tu-bs.de:8080/~y0018536/dc
+
+Have fun!
+
+    Christian Berger <c.berger@tu-braunschweig.de>

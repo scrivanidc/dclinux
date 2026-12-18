@@ -1,0 +1,21 @@
+2026-12-17  Scrivani DC (DODCL+)
+
+	* mlcd.c: 0.0.4-dodcl1. Ported to the maple core of the DODCL+
+	kernel (2.4.5, 2001); VMUs in controller slots addressed directly;
+	eight displays; leak and use-after-free fixes; mlcd_flip, mlcd_tux.
+
+	* mlcd.h: removed, contents moved into mlcd.c.
+
+	* Makefile: native build on the Dreamcast.
+
+2003-10-15  Christian Berger  <c.berger@tu-braunschweig.de>
+
+	* mlcd.h: First public release.
+
+	* mlcd.c: First public release.
+	
+	* SEGA_VMU_Display.java: First public release.
+	
+	* BitBlock2Hex.java: First public release.
+	
+	* text2lcd.c: First public release.

@@ -1,0 +1,62 @@
+SEGA VMU memory card driver (vmu_flash), DODCL+
+==============================================
+
+By Scrivani DC, 2026. GPL v2 or later.
+
+Gives raw access to the flash memory of the VMUs (or other maple memory
+cards) in the controller slots. Each card is a plain file of 128 KB on a
+standard VMU (256 blocks of 512 bytes), so saves can be backed up and
+restored with ordinary tools.
+
+Why not the vmu-flash driver of Linux 2.6
+-----------------------------------------
+
+The vmu-flash driver by Adrian McMenamin (drivers/mtd/maps/vmu-flash.c in
+Linux 2.6 and later) is an MTD driver built on the 2.6 maple bus API. The
+DODCL+ kernel (Linux 2.4.5, LinuxSH CVS of May 2001) has no MTD layer and an
+older maple core that only knows unit 0 of each port: a VMU in a controller
+slot is never even detected.
+
+So this driver keeps the block protocol of vmu-flash (block read, block
+write in phases, the meaning of the function data and of the media info)
+and talks to the VMU directly, with its own packets for port X, unit 1 or 2,
+queued with the kernel's exported maple_add_packet(). The packet code is
+shared with ../mlcd and lives in
+../linux-2.4.5-dc/include/dodcl/maple_unit.h; the kernel interface rebuilt
+from its code is ../linux-2.4.5-dc/include/linux/maple.h.
+
+Building and using (on the Dreamcast)
+-------------------------------------
+
+    make
+    insmod vmu_flash.o              (lists the cards it finds)
+
+    dd if=/dev/vmu0 of=/tmp/vmu0.bin bs=512      back up the card
+    dd if=/tmp/vmu0.bin of=/dev/vmu0 bs=512      restore it
+
+DODCL+ loads vmu_flash at boot (/etc/modules); see
+/usr/share/doc/dodcl-drivers/README for usage. /dev is devfs on DODCL+:
+the driver creates /dev/vmu0..7 itself (character major 241):
+
+    minor 0 = port A slot 1     minor 1 = port A slot 2
+    minor 2 = port B slot 1     ...     minor 7 = port D slot 2
+
+Writing compares every block with the card first and writes only the
+blocks that differ, then reads each written block back to check it. A full
+backup takes several seconds; a full restore of a different image takes
+about a minute (each block costs a read, 4 write phases, a BSYNC and a
+read back, and the maple bus runs 100 times a second).
+
+The card is checked on every open, so VMUs can be swapped while the module
+is loaded. A VMU image has the VMU file system (root block 255, FAT 254,
+directory 253-241, 200 user blocks): writing anything else makes the
+Dreamcast BIOS ask to format the card.
+
+Module parameters:
+
+    vmu_major=N    character major (default 241; 0 = any free one)
+    vmu_verify=0   do not read written blocks back
+    vmu_sync=0     do not send the "write done" (BSYNC) command after each
+                   block. The official library sends it; try this only if
+                   a card refuses it
+    vmu_debug=1    log every maple answer

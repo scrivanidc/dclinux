@@ -4,3 +4,8 @@
 # to be loaded at boot time, one per line.  Comments begin with
 # a `#', and everything on the line after them are ignored.
 
+
+# DODCL+ drivers (see /usr/share/doc/dodcl-drivers/README)
+lan_adapter
+mlcd
+vmu_flash

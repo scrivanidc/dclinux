@@ -1,0 +1,115 @@
+DODCL+ drivers: LAN adapter, VMU screen, VMU memory card
+========================================================
+
+Three kernel modules, loaded at boot from /etc/modules (files in
+/lib/modules/2.4.5/misc). Their sources are in /usr/src/lan_adapter,
+/usr/src/mlcd and /usr/src/vmu-flash. They are made for the DODCL+ kernel
+(Linux 2.4.5) only.
+
+To skip one at boot, remove its line from /etc/modules. To load one by
+hand:  modprobe mlcd     (or: insmod /lib/modules/2.4.5/misc/mlcd.o)
+To see what they found:  dmesg | tail
+
+
+1. Sega LAN Adapter (HIT-0300): lan_adapter
+-------------------------------------------
+
+Becomes eth0 when there is no Broadband Adapter, and comes up with DHCP
+like the BBA (/etc/network/interfaces). Without the adapter the module
+just does not load. A fixed address instead of DHCP:
+
+    ifconfig eth0 192.168.2.2 netmask 255.255.255.0 up
+    route add default gw 192.168.2.1 eth0
+    echo "nameserver 192.168.2.1" > /etc/resolv.conf
+
+Debug messages: insmod lan_adapter.o hit_debug=2
+
+
+2. VMU screen: mlcd and text2lcd
+--------------------------------
+
+Every VMU in a controller gets a display device; at boot each screen
+shows Tux:
+
+    /dev/mlcd0  port A slot 1        /dev/mlcd1  port A slot 2
+    /dev/mlcd2  port B slot 1        /dev/mlcd3  port B slot 2
+    ...                              /dev/mlcd7  port D slot 2
+
+The screen is 48x32 pixels. Writing to the device replaces the whole
+image: exactly 192 bytes, 6 bytes per row, top row first, most significant
+bit = leftmost pixel, 1 = dark.
+
+text2lcd turns text into such an image: 4 lines of 9 characters (letters,
+digits and . , : - _ + = / ! ? ( ) '). Longer text wraps every 9
+characters.
+
+    text2lcd "HELLO WORLD" > /dev/mlcd0         one message
+    text2lcd > /dev/mlcd0                       clear the screen
+    hostname | text2lcd - > /dev/mlcd0          from standard input:
+                                                one line of input per
+                                                screen line, up to 4
+
+A few ideas:
+
+    # IP address of eth0
+    { echo IP; ifconfig eth0 | sed -n 's/.*inet addr:\([0-9.]*\).*/\1/p'; } \
+        | text2lcd - > /dev/mlcd0
+
+    # a clock, updated every minute
+    while true; do date '+%H:%M%n%d/%m/%y' | text2lcd - > /dev/mlcd0
+                   sleep 60; done &
+
+    # your own picture: any 192-byte file in the format above
+    cat picture.lcd > /dev/mlcd0
+
+text2lcd -x also prints the bytes in hex on standard error.
+
+If images show upside down, reload the driver rotated:
+
+    rmmod mlcd; modprobe mlcd mlcd_flip=1
+
+Other options: mlcd_tux=0 (no Tux at load), mlcd_debug=5.
+
+
+3. VMU memory card: vmu_flash
+-----------------------------
+
+Each memory card in a controller is a file of 128 KB (256 blocks of 512
+bytes on a standard VMU), with the same numbering as the screens:
+/dev/vmu0 = port A slot 1 ... /dev/vmu7 = port D slot 2.
+
+Back up a VMU (keep the copy on NFS or another machine: /root and /tmp
+are lost when the Dreamcast is switched off):
+
+    dd if=/dev/vmu0 of=/netfs/vmu0-backup.bin bs=512
+
+Restore it, or copy a VMU image from a PC (for example a .bin VMU dump
+used by emulators, 131072 bytes):
+
+    dd if=/netfs/vmu0-backup.bin of=/dev/vmu0 bs=512
+
+Copy one VMU to another (slot 1 to slot 2 of controller A):
+
+    dd if=/dev/vmu0 of=/dev/vmu1 bs=512
+
+A backup takes a few seconds. When writing, only the blocks that differ
+are written, and each written block is read back and checked, so
+restoring an image to the same VMU is quick; a full write of a different
+image takes about a minute. Do not unplug the VMU while it is written.
+
+Only whole VMU file system images make sense: anything else makes the
+Dreamcast ask to format the card. Test with a VMU that holds nothing
+important first.
+
+Options: vmu_verify=0 (no read back), vmu_sync=0 (no "write done"
+command after each block, only for cards that refuse it), vmu_debug=1.
+
+
+Notes
+-----
+
+* The maple bus code of this kernel never sees a VMU in a controller slot;
+  these drivers talk to the VMUs themselves. VMUs can be swapped while the
+  drivers are loaded: each open looks at the slot again.
+* Unplugging a VMU while neither mlcd nor vmu_flash is loaded may upset the
+  kernel's maple thread (the kernel has no driver for VMUs of its own).

@@ -1,0 +1,122 @@
+SEGA VMU LCD display driver (mlcd), DODCL+ edition
+==================================================
+
+Driver by Christian Berger (mlcd 0.0.4, 2003), ported to the DODCL+ kernel
+by Scrivani DC. The original README follows below.
+
+Why this edition exists
+-----------------------
+
+mlcd 0.0.4 was written for a later maple bus API (2003) and does not build
+against the DODCL+ kernel (Linux 2.4.5, LinuxSH CVS of May 2001). Worse,
+that kernel's maple core only creates a device for unit 0 of each port: a
+VMU sitting in a controller slot is never detected, so registering a maple
+driver for it can never work.
+
+This edition talks to the VMU directly. It builds its own maple packets for
+port X, unit 1 or 2 (the two controller slots) and queues them with the
+kernel's exported maple_add_packet(). The interface of the running kernel
+was rebuilt from its code into ../linux-2.4.5-dc/include/linux/maple.h, and
+the packet code lives in ../linux-2.4.5-dc/include/dodcl/maple_unit.h (it is
+shared with ../vmu-flash).
+
+Other changes: up to eight displays, one minor number each; the display is
+checked on every open, so VMUs can be swapped while the module is loaded;
+fixed a memory leak on every write, a use after free and an unchecked
+copy_from_user.
+
+Building and using (on the Dreamcast)
+-------------------------------------
+
+    make
+    insmod mlcd.o                   (shows Tux on every VMU it finds)
+    text2lcd "HELLO WORLD" > /dev/mlcd0
+
+DODCL+ loads mlcd at boot (/etc/modules) and keeps text2lcd in
+/usr/bin; see /usr/share/doc/dodcl-drivers/README for usage.
+
+/dev is devfs on DODCL+: the driver creates /dev/mlcd0..7 itself
+(character major 65):
+
+    minor 0 = port A slot 1     minor 1 = port A slot 2
+    minor 2 = port B slot 1     ...     minor 7 = port D slot 2
+
+Each write must be exactly 192 bytes: a 48x32 image, 6 bytes per row, top
+row first, most significant bit = leftmost pixel (the output of text2lcd).
+
+Module parameters:
+
+    mlcd_major=N   character major (default 65; 0 = any free one)
+    mlcd_flip=1    rotate every image by 180 degrees. Use it if Tux shows
+                   upside down (a VMU in a controller is seen rotated)
+    mlcd_tux=0     do not draw Tux at load time
+    mlcd_debug=5   log every packet
+
+Files: mlcd.c (driver), text2lcd.c (text to bitmap: letters, digits and
+punctuation, 4 lines of 9 characters; "text2lcd -" reads standard input), SEGA_VMU_Display.java and BitBlock2Hex.java (the author's display
+emulator and font tool, unchanged), characters.matrix (font source).
+The original mlcd.h is gone: its contents moved into mlcd.c.
+
+-------------------------------------------------------------------------------
+Original README
+-------------------------------------------------------------------------------
+
+This package contains the device driver for the SEGA VMU LCD Display and a
+userspace tool for transforming a string into a bitmapped font.
+
+Installation:
+
+You are here, so I'm assuming you know, what a toolchain is
+and you've set up yours for the Dreamcast.
+
+If you're ready, simply compile and install the driver with
+
+1.)	make all
+
+2.)	Copy mlcd.o and text2lcd onto your initrd / CD-ROM image / whereever...
+	or simply execute:
+
+	make INITRD=/my/dreamcast/initrd install
+
+3.)	Boot your Dreamcast and load the driver:
+
+	insmod mlcd.o
+
+	-Or, with debug messages-
+
+	insmod mlcd.o mlcd_debug=2
+
+4.)	Setup up the necessary device node:
+
+	/bin/mknod /dev/mlcd0 c 65 0
+
+5.)	Now, you're ready to use your SEGA VMU LCD Display. Simply plug in
+	your VMU and try the following command:
+
+	/usr/bin/text2lcd "HELLO WORLD" > /dev/mlcd0
+
+	and take a look on your SEGA VMU LCD Display.
+
+If you don't own a SEGA VMU LCD Display, you can simply use the
+SEGA VMU LCD Display emulator. Therefore, you need at least Java 1.3
+and follow these steps:
+
+1.)	make all_with_emulator
+
+2.)	Create a named pipe using the following command:
+
+	mkfifo DEV_MLCD
+
+3.)	Start the SEGA VMU LCD Display emulator using the following command:
+
+	java SEGA_VMU_Display DEV_MLCD
+
+4.) Now, you can test the userspace tool like
+
+	text2lcd_native "HALLO WORLD" > DEV_MLCD
+
+	You should see the string printed on the SEGA VMU LCD Display emulator.
+
+Have fun!
+
+    Christian Berger <c.berger@tu-braunschweig.de>
