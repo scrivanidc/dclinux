@@ -52,6 +52,8 @@ The comparison base is DODCL as published upstream (commit `076ab92`). Versions 
 
 ### Kernel modules
 
+**Sound, for the first time.** The Dreamcast Linux 2.4.5 kernel was released in 2001 without any sound support, and no Dreamcast Linux release had sound since. DODCL+ adds `aica_dsp`, a new driver written for this kernel: it plays sound on the AICA chip straight from its sound RAM, without ARM7 firmware, and gives programs the standard `/dev/dsp` and `/dev/mixer`. It is loaded at boot, and SDL games such as PrBoom play their sound effects with it.
+
 | File | What it is |
 |---|---|
 | `lib/modules/2.4.5/misc/lan_adapter.o` | Sega LAN Adapter (HIT-0300) driver: eth0 when there is no Broadband Adapter. |

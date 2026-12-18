@@ -6,6 +6,8 @@ Every new program and library in DODCL+ was compiled **natively on a Sega Dreamc
 
 ### What DODCL+ adds
 
+* **Sound, for the first time:** Dreamcast Linux 2.4.5 has had no sound since it was released in 2001. DODCL+ adds a new driver for the AICA sound chip that gives it `/dev/dsp` and `/dev/mixer` (OSS), loaded at boot, so SDL games such as PrBoom play their sound effects. `aicaplay` plays WAV files and sets the volume.
+* **More drivers, loaded at boot:** the Sega LAN Adapter (HIT-0300) working with DHCP, the VMU screens (`/dev/mlcd0..7`, with `text2lcd`) and the VMU memory cards (`/dev/vmu0..7`, for backing up saves with `dd`). See `/usr/share/doc/dodcl-drivers/README`.
 * **Internet:** OpenSSL 1.0.2u with an up-to-date CA bundle, curl 7.36.0, wget 1.15, Links (text and X11 graphics), Dillo, traceroute.
 * **Development:** Python 2.2, Lua 5.0.3, SQLite, flex, libtool, GLib/GTK+ 1.2.10, LessTif (Motif), libjpeg, libpng, Hermes, SDL_image, and rebuilt SDL_mixer and SDL_net.
 * **Applications:** Midnight Commander, AbiWord, NEdit, xpdf, Yudit, Siag Office, the sc spreadsheet, xcircuit, xplanet, xanim, and more.
@@ -94,9 +96,9 @@ The aim with Dusted-off DC Linux is to maintain compatibility with older binarie
 
 Don't file issues about these.
 
-* No sound (`/dev/dsp` doesn't work)
+* No sound (`/dev/dsp` doesn't work) *(DODCL+: fixed, see above)*
 * No modem support
-* No VMU support, no memory card support, no rumble pack support
+* No VMU support, no memory card support, no rumble pack support *(DODCL+: VMU screens and memory cards now work; rumble packs still don't)*
 * No light gun support, no fishing controller support, no microphone support, no anything controller support other than the DC controllers
 * No 3D acceleration; 2D video performance isn't great
 * No PAL TV support (use VGA)
